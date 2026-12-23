@@ -119,6 +119,8 @@ def check_data():
 
 
 if __name__ == '__main__':
+    from verify_live import verify
     forms, files, starters = check_data()
-    print(f'PASS · 36 research profiles + 1 CN guide · {starters + 1} starters · '
+    print('Live publication', verify())
+    print(f'PASS · frozen 36 research profiles + 1 CN guide · {starters + 1} starters · '
           f'{forms} forms · {files} downloads · {check_site()} local HTML targets')

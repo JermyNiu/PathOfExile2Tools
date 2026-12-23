@@ -347,7 +347,7 @@
     <div class="bd-copy">
       <div class="bd-kicker">流放之路 2　/　1.0</div>
       <h2 id="bd-heading"><a href="builds/index.html">BD 研究台</a></h2>
-      <p>查技能联动、装备门槛和配装档位。36 套研究记录，另有 1 套国服冰喷攻略。</p>
+      <p>查技能联动、装备门槛和配装档位。<span id="bd-count">研究记录按赛季归档</span>，另有 1 套国服冰喷攻略。</p>
       <div class="cta-row">
         <a class="btn primary" href="builds/index.html">进入 BD 库 →</a>
         <a class="btn" href="builds/index.html#leveling">开荒路线</a>
@@ -403,6 +403,16 @@
 </main>
 <script src="assets/version-context.js?v=20260722-skill-catalog"></script>
 <script>
+  // The publication manifest is separate from the older season data packages.
+  fetch('builds/research/live/manifest.json?rev=' + Date.now(), { cache: 'no-store' })
+    .then((response) => response.ok ? response.json() : null)
+    .then((data) => {
+      const count = data?.counts?.profiles;
+      if (data?.schema === 1 && Number.isSafeInteger(count) && count > 0) {
+        document.getElementById('bd-count').textContent = count + ' 套研究记录';
+      }
+    })
+    .catch(() => {});
   let renderVersionSeq = 0;
 
   function esc(value) {

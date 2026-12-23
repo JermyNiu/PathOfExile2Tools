@@ -6,7 +6,7 @@
 
 在项目根目录运行 `npm start`，打开终端打印的本机网址。BD 页按需读取 JSON，请通过本地服务预览。
 
-- [BD 研究台](builds/research/README.md)收录 36 套研究记录和 1 套国服冰喷攻略。勾选“开荒”后，从第一章或 1 级配置看起。国际 PC 研究快照核对至 2026 年 12 月 22 日的 1.0.0c Hotfix 5。
+- [BD 研究台](builds/research/README.md)以 36 套研究记录和 1 套国服冰喷攻略为基准，新增与修订见[发布清单](builds/research/live/manifest.json)。勾选“开荒”后，从第一章或 1 级配置看起。国际 PC 初始研究快照核对至 2026 年 12 月 22 日的 1.0.0c Hotfix 5。
 - [冰喷剧情](builds/mercenary-ice-crossbow.html)按六章区分清图和首领。通关后接[异界进阶](builds/mercenary-ice-crossbow-endgame.html)，天赋盘可以切换 59、80、92 级和后期武器组。
 - [站点数据](data/versions.json)沿用生产站的 1.0 版本目录。原有 S05 攻略和数据保留在仓库，切勿用旧版校验流程改写当前版本。
 - [小游戏](games/index.html)和[打宝过滤器](game/poe2-filter/index.html)按本次同步的公开静态文件收录。过滤器的实时刷新依赖线上独立行情服务。本地预览读取随页面发布的行情快照。

@@ -1,10 +1,13 @@
+import { attachRelease } from './releases.js?v=26.1';
 import { ice, firstStage, starterCard, iceDetail } from './leveling.js?v=25.1';
 
 const $ = (id) => document.getElementById(id);
 const app = $('main');
 
+let updatedFiles = new Map();
 async function read(part) {
-  const response = await fetch('research/data/' + part + '.json?v=25.1', { credentials: 'same-origin' });
+  const route = part.startsWith('builds/') ? updatedFiles.get(part.slice(7)) : null;
+  const response = await fetch(route || 'research/data/' + part + '.json?v=25.1', { credentials: 'same-origin' });
   if (!response.ok) throw new Error('数据读取失败 ' + response.status);
   return response.json();
 }
@@ -28,6 +31,7 @@ async function start() {
   try {
     const data = await read('catalog');
     if (!data?.watch?.profiles?.length) throw new Error('构筑目录不完整');
+    updatedFiles = await attachRelease(data);
     await setup(data);
   } catch (error) {
     console.error(error);
@@ -1782,33 +1786,44 @@ function setup(data) {
       starts.set(p.id, row.uid);
     }
   }
-  const pub = W.profiles.filter((x) => x.group === '本季公开'),
-    getInfo = (p) =>
-      p.current || {
-        season: p.version.patch,
-        state: '待核',
-        place: '个人补记',
-        why: p.logic,
-        game: p.controls || p.logic,
-        equip: p.risk || p.fail,
-        grow: p.adapt,
-        lack: '还没有核过这个版本的资料。',
-        type: '个人记录',
-        options: [],
-        branches: 0,
-        selected: '',
-      };
-  const labellist = {
-    开荒指南: '网页章节和天赋盘',
-    可玩: '可按所列阶段尝试',
-    有条件: '先解决装备、属性或循环问题',
-    待核: '还不能确认能否复刻',
-    需重搭: '旧配置不能直接迁移',
-    已失效: '明确冲突的做法应停用',
-    自研待测: '有配置，尚未进游戏验证',
+  const getInfo = (p) =>
+    p.current || {
+      season: p.version.patch,
+      state: '待核',
+      place: '个人补记',
+      why: p.logic,
+      game: p.controls || p.logic,
+      equip: p.risk || p.fail,
+      grow: p.adapt,
+      lack: '还没有核过这个版本的资料。',
+      type: '个人记录',
+      options: [],
+      branches: 0,
+      selected: '',
+    };
+  // Seasonal viability and the quality of a particular import are separate.
+  const states = ['能玩', '待确认', '不能玩'];
+  const verdict = (p) =>
+    data.verdicts[p.id] || {
+      status: p.id === ice.id ? '开荒指南' : '个人记录',
+      scene: getInfo(p).place,
+      reason: getInfo(p).why,
+      brief: p.logic,
+    };
+  const selectedStatus = (text) => {
+    const key = text.replace(/\s/g, '').replace(/^(本赛季|本季|这赛季|当季)/, '');
+    if (states.includes(key)) return key;
+    if (['可玩', '能玩的', '可以玩'].includes(key)) return '能玩';
+    return ['不可玩', '不能玩的', '不可以玩'].includes(key) ? '不能玩' : '';
   };
-  const states = Object.keys(labellist);
+  const seasonBadge = (p) => {
+    const status = verdict(p).status;
+    return seal(states.includes(status) ? '本季' + status : status);
+  };
   const tiers = {
+    本季能玩: 'live',
+    本季待确认: 'check',
+    本季不能玩: 'dead',
     开荒指南: 'live',
     可玩: 'live',
     有条件: 'check',
@@ -1898,12 +1913,8 @@ function setup(data) {
     );
   }
   const yearStrip = (p, c) =>
-    '<div class="origin"><span>来源赛季　' +
-    esc(c.season) +
-    '</span><span>本季 ' +
-    seal(c.state) +
-    '</span></div>';
-  const detailTip = () => '<span>国际 PC · 1.0.0c Hotfix 5 · 2026.12.22 核对</span>';
+    '<div class="origin"><span>来源赛季　' + esc(c.season) + '</span><span>' + seasonBadge(p) + '</span></div>';
+  const detailTip = () => '<span>按卡片所列场景判断。配装限制、单王和带队证据见详情。</span>';
   const stateKey = (x, ls) => '<span class="tiny">' + esc(x) + '</span><b>' + esc(ls) + '</b>';
   function secondary(keys, cur) {
     return (
@@ -1976,7 +1987,9 @@ function setup(data) {
       c.game,
       c.equip,
       c.place,
-      c.state,
+      verdict(p).status,
+      verdict(p).scene,
+      verdict(p).brief,
       ...keys.flatMap((k) => W.components[k]?.terms || []),
       ...(shelf[p.id] || []).flatMap((t) => [t.uid, t.label, t.author, t.name]),
     ];
@@ -1990,21 +2003,16 @@ function setup(data) {
     return r;
   }
   function home() {
-    const rank = pub.filter((p) => getInfo(p).state === '可玩').length,
-      fix = pub.filter((p) => getInfo(p).state === '有条件').length;
+    const counts = states.map((key) => [key, W.profiles.filter((p) => verdict(p).status === key).length]);
     app.innerHTML =
       '<section class="splash"><div><div class="overline">构筑档案　 /　' +
       W.stats.profiles +
-      ' 套研究记录 · 1 套国服开荒攻略</div><h1>选择你的流派</h1><p>' +
+      ' 套研究记录 · 1 套国服开荒攻略</div><h1>本赛季，哪些 BD 能玩？</h1><p>' +
       detailTip() +
-      '</p></div><div class="quickstat"><div class="miniheader"><span>本季公开方案</span><span>' +
-      pub.length +
+      '</p></div><div class="quickstat"><div class="miniheader"><span>本季判断</span><span>' +
+      W.profiles.length +
       ' 套</span></div><div class="sums">' +
-      [
-        ['可玩', rank],
-        ['有条件', fix],
-        ['待核', pub.length - rank - fix],
-      ]
+      counts
         .map(([s, n]) => '<button data-summary="' + s + '"><b>' + n + '</b><span>' + s + ' ›</span></button>')
         .join('') +
       '</div></div></section>' +
@@ -2019,7 +2027,7 @@ function setup(data) {
         ['开荒攻略', '本季公开', '本地对照', '历史参考', '自研原型', '个人记录'],
         w.group,
       ) +
-      qselect('watchState', '全部状态', states, navState.state) +
+      qselect('watchState', '本季能否玩', states, navState.state) +
       qselect('watchJob', '全部升华', jobsList(), w.job) +
       qselect(
         'watchSeason',
@@ -2039,7 +2047,7 @@ function setup(data) {
       '</section>' +
       '<div id="watchMessage" class="wNotice" role="status"></div><div id="compareInfo"></div><div class="barline"><div id="watchCount" role="status"></div><div class="lineactions"><button id="newNote" class="textlink">＋ 补记 BD</button><button id="saveData" class="textlink">导出收藏与补记</button><button id="readData" class="textlink">恢复备份</button><input hidden type="file" id="restoreData" accept=".json,application/json"></div></div>' +
       '<div id="noteMaker"></div><div id="watchList" class="cardwall"></div><div class="bottomline"><span>本机浏览器保存收藏和个人记录。跨设备请先导出。</span>' +
-      link('#season', '上次核对 ' + metaTime + ' · 查看赛季研究 →') +
+      link('#season', '赛季基准 ' + metaTime + ' · 查看公告研究 →') +
       '</div>';
     $('toggleFilters').onclick = (e) => {
       navState.expanded = !navState.expanded;
@@ -2055,7 +2063,6 @@ function setup(data) {
     for (const el of app.querySelectorAll('[data-summary]'))
       el.onclick = () => {
         cleanState();
-        w.group = '本季公开';
         navState.state = el.dataset.summary;
         home();
       };
@@ -2149,8 +2156,8 @@ function setup(data) {
               ['强度来源', ...rows.map((x) => esc(reasonFor(x)?.point || x.logic))],
               ['核心依赖', ...rows.map((x) => esc(reasonFor(x)?.key || x.core.join('、')))],
               ['容易失效', ...rows.map((x) => esc(reasonFor(x)?.weak || x.fail))],
-              ['赛季 / 当季', ...rows.map((x) => esc(getInfo(x).season) + ' ' + seal(getInfo(x).state))],
-              ['适用场景', ...rows.map((x) => esc(getInfo(x).place))],
+              ['赛季 / 当季', ...rows.map((x) => esc(getInfo(x).season) + ' ' + seasonBadge(x))],
+              ['适用场景', ...rows.map((x) => esc(verdict(x).scene))],
               ['动作', ...rows.map((x) => esc(x.controls || x.logic))],
               ['清图', ...rows.map((x) => esc(x.map))],
               ['打王', ...rows.map((x) => esc(x.boss))],
@@ -2196,9 +2203,9 @@ function setup(data) {
       '</h2>' +
       yearStrip(p, c) +
       '<div class="tiletext"><strong>' +
-      esc(stage || c.place) +
+      esc(stage || verdict(p).scene) +
       '</strong><p>' +
-      esc(m?.point || c.why) +
+      esc((stage ? m?.point : verdict(p).brief) || m?.point || c.why) +
       '</p></div>' +
       '<div class="badgeline">' +
       [...p.tags.filter((k) => ['开荒', '200', '低操作', '王战'].includes(k)).map((k) => wTags[k]), att]
@@ -2222,7 +2229,8 @@ function setup(data) {
     return false;
   }
   function wRender() {
-    const terms0 = terms(wNorm(w.q)),
+    const stateTerm = selectedStatus(w.q);
+    const terms0 = stateTerm ? [] : terms(wNorm(w.q)),
       exactJob = jobsList().includes(w.q.trim());
     const results = wAll().filter((p) => {
       const c = getInfo(p);
@@ -2239,7 +2247,8 @@ function setup(data) {
       if (
         (navState.has === 'files' && !c.branches) ||
         (navState.has === 'lack' && c.branches) ||
-        (navState.state && c.state !== navState.state)
+        (navState.state && verdict(p).status !== navState.state) ||
+        (stateTerm && verdict(p).status !== stateTerm)
       )
         return false;
       if (
@@ -2259,7 +2268,9 @@ function setup(data) {
         pref(a) - pref(b) ||
         ['开荒攻略', '个人记录', '本季公开', '自研原型', '本地对照', '历史参考'].indexOf(a.group) -
           ['开荒攻略', '个人记录', '本季公开', '自研原型', '本地对照', '历史参考'].indexOf(b.group) ||
-        states.indexOf(getInfo(a).state) - states.indexOf(getInfo(b).state)
+        Number(!!b.release) - Number(!!a.release) ||
+        (b.release?.stage || 0) - (a.release?.stage || 0) ||
+        states.indexOf(verdict(a).status) - states.indexOf(verdict(b).status)
       );
     });
     const selected = [
@@ -2609,6 +2620,8 @@ function setup(data) {
   }
   const partyKey = { P19disc: 'A', P19staff: 'F', P19hammer: 'H', GEYSER17: 'P', GALE17: 'G', BEAR17: 'B' };
   function timeline(p) {
+    if (p.release && (p.current.patch !== W.scope.patch || !p.hard.length))
+      return '<p>本次结论以该条的版本与来源为准，旧版公告分析未覆盖这个分支。</p>';
     const list = W.events.filter((e) => e.affected.includes(p.id) || e.variants.includes(p.id));
     const traces = (data.bodyChanges || []).filter((x) => x.branches.some((y) => y[0] === p.id));
     const summary = list.length
@@ -2703,15 +2716,36 @@ function setup(data) {
       '<h1>' +
       esc(p.name) +
       '</h1><div class="decisionline">' +
-      seal(alternate ? which.status : c.state) +
+      seasonBadge(p) +
       '<strong>' +
-      esc(alternate ? which.focus : c.place) +
+      esc(alternate ? which.focus : verdict(p).scene) +
       '</strong></div>' +
       '<div class="factstrip">' +
       field('来源赛季', esc(c.season)) +
-      field('本季核对', usermade ? '尚未核对' : '国际 PC · ' + esc(W.scope.patch) + '<br>' + metaTime) +
+      field(
+        '本季核对',
+        usermade
+          ? '尚未核对'
+          : '国际 PC · ' +
+              esc(c.patch || W.scope.patch) +
+              '<br>' +
+              esc((verdict(p).checked || c.checked).slice(0, 16).replace('T', ' ')),
+      ) +
       field('已有资料', esc(c.type) + (c.branches ? ' · ' + c.branches + ' 档' : '')) +
       '</div></section>' +
+      (p.release
+        ? '<div class="sheet release-note"><b>' +
+          esc(p.release.summary) +
+          '</b><p>' +
+          esc(p.release.note) +
+          '</p><small>第 ' +
+          p.release.stage +
+          ' 阶段 · ' +
+          esc(p.release.scope.patch) +
+          ' · PoB ' +
+          esc(p.release.scope.pob.slice(0, 12)) +
+          '</small></div>'
+        : '') +
       mechanics(p, uid) +
       '<div class="detailframe"><div class="reading"><section class="sheet"><h2>' +
       (alternate ? '当前形态怎么玩' : '怎么玩') +
@@ -2721,7 +2755,8 @@ function setup(data) {
       '<section class="sheet"><h2>' +
       (alternate ? '默认形态的证据' : '能打到哪里') +
       '</h2>' +
-      field('判断依据', esc(c.why)) +
+      field('本季判断依据', esc(verdict(p).reason)) +
+      field('原档核对', seal(alternate ? which.status : c.state) + ' ' + esc(c.why)) +
       field('清图', esc(p.map)) +
       field('单独打王', esc(p.boss)) +
       field(
@@ -2983,7 +3018,7 @@ function setup(data) {
           ? '<div class="focusbox">' +
             hLink(k) +
             '　' +
-            seal(getInfo(p).state) +
+            seasonBadge(p) +
             '<p>' +
             esc(getInfo(p).why) +
             '</p>' +
@@ -3034,7 +3069,7 @@ function setup(data) {
     const self = W.profiles.filter((p) => p.group === '自研原型').sort((a, b) => b.order - a.order);
     app.innerHTML =
       head(
-        '原创研究　/　4 套可查配置',
+        '原创研究　/　' + self.length + ' 套原型',
         '从一个问题开始做 BD',
         '从技能、装备、资源与触发条件找出组合，再放进同一角色测试。这里的结果来自机制核对与 PoB 模拟，未进游戏验证。',
       ) +
@@ -3044,7 +3079,7 @@ function setup(data) {
       hLink('P24SPARK', '三份配置与详情 →') +
       '</div></div>' +
       '<div class="factcard"><strong>92 魔力 / 秒</strong><span>这套装备满蓝起手，站桩 60 秒。额外消耗达到这一档时，效能 II 开始追平或超过元素集中。</span></div></div>' +
-      h2('可试的四套原型') +
+      h2('自研原型 · ' + self.length + ' 套') +
       '<div class="cardwall labcards">' +
       self
         .map(
