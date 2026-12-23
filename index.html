@@ -115,6 +115,43 @@
     display: grid;
     gap: 18px;
   }
+  .bd-welcome {
+    display: grid;
+    grid-template-columns: minmax(0, 1.38fr) minmax(280px, 1fr);
+    background: linear-gradient(110deg, #152835, #101e2b 74%);
+    border: 1px solid #365068;
+    border-radius: 12px;
+    align-items: center;
+    padding: clamp(18px, 3vw, 34px);
+    gap: 24px;
+  }
+  .bd-kicker, .bd-ice > span { font-size: 13px; color: #96d9ee; letter-spacing: .03em; }
+  .bd-copy h2, .bd-ice h3 { margin: 8px 0; }
+  .bd-copy h2 { font-size: clamp(28px, 3vw, 38px); }
+  .bd-copy h2 a, .bd-ice h3 a { color: #f1f7fc; text-decoration: none; }
+  .bd-copy h2 a:hover, .bd-ice h3 a:hover, .bd-shortcuts a:hover { text-decoration: underline; }
+  .bd-welcome p { color: #b7c6d5; margin: 6px 0 18px; line-height: 1.65; }
+  .bd-ice { padding: 9px 0 9px clamp(20px,3vw,36px); border-left: 1px solid #365068; }
+  .bd-ice h3 { font-size: 22px; }
+  .bd-shortcuts { display:flex; gap: 8px 20px; flex-wrap:wrap; }
+  .bd-shortcuts a { font-size: 14px; color: #a8e8ed; }
+  @media(max-width: 800px) {
+    body > .site-header { position: relative; gap: 9px; padding: 10px 15px; }
+    .site-header .site-header-left { width: 100%; min-width: 0; flex-wrap: nowrap; gap: 12px; }
+    .site-header .site-header-left h1 { font-size:16px; flex-shrink: 0; }
+    .site-header .site-header-left nav.site-header-nav { overflow-x: auto; flex-wrap: nowrap; white-space: nowrap; min-width: 0; scrollbar-width: thin; }
+    .site-header .site-header-nav a.nav-link { min-height: 34px; padding: 6px 9px; font-size: 13px; }
+    .site-header .site-header-controls { width: 100%; }
+    .site-header .top-controls { width: 100%; justify-content: space-between; gap: 6px; }
+    .site-header .top-controls .btn { padding: 4px 9px; font-size: 13px; }
+    .bd-welcome { grid-template-columns: minmax(0,1fr); gap: 20px; }
+    .bd-ice { padding: 18px 0 0; border: 0; border-top: 1px solid #365068; }
+    .bd-ice h3 { font-size: 19px; }
+    .bd-shortcuts { gap: 8px 14px; }
+    .bd-welcome .cta-row { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .bd-welcome .btn { padding-inline: 6px; }
+    .version-table td { overflow-wrap: anywhere; }
+  }
   .hero {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -284,7 +321,7 @@
     <h1>POE2 Tools</h1>
     <nav class="main-nav" aria-label="工具导航">
       <a class="nav-link active" href="index.html">首页</a>
-      <a class="nav-link" href="builds/index.html">开荒</a>
+      <a class="nav-link" href="builds/index.html">BD 库</a>
       <a class="nav-link" href="tools/gear-crafting.html">装备制作</a>
       <a class="nav-link" href="tools/regex-search.html">正则搜索</a>
       <a class="nav-link" href="tools/hideout-flip.html">藏身处战神</a>
@@ -303,9 +340,32 @@
     <a class="btn" href="tools/data-update.html">数据更新</a>
   </div>
 </header>
-<script src="assets/site-header.js?v=20261218-filter-c2cb4ecbe740" data-root="." data-active="home" data-title="POE2 Tools"></script>
+<script src="assets/site-header.js?v=20261223-bd" data-root="." data-active="home" data-title="POE2 Tools"></script>
 
 <main class="shell">
+  <section class="bd-welcome" aria-labelledby="bd-heading">
+    <div class="bd-copy">
+      <div class="bd-kicker">流放之路 2　/　1.0</div>
+      <h2 id="bd-heading"><a href="builds/index.html">BD 研究台</a></h2>
+      <p>查技能联动、装备门槛和配装档位。36 套研究记录，另有 1 套国服冰喷攻略。</p>
+      <div class="cta-row">
+        <a class="btn primary" href="builds/index.html">进入 BD 库 →</a>
+        <a class="btn" href="builds/index.html#leveling">开荒路线</a>
+        <a class="btn" href="builds/index.html#season">赛季研究</a>
+        <a class="btn" href="builds/index.html#research">BD 研发</a>
+      </div>
+    </div>
+    <div class="bd-ice">
+      <span>国服开荒 · 佣兵 → 战术家</span>
+      <h3><a href="builds/index.html#home/ICE-CN">冰喷从第一章到异界 ↗</a></h3>
+      <p>永冻弩箭先冻结，碎裂弹药再炸冰。</p>
+      <div class="bd-shortcuts">
+        <a href="builds/mercenary-ice-crossbow.html#act-1">六章攻略</a>
+        <a href="builds/mercenary-ice-crossbow.html#maps">初进异界</a>
+        <a href="builds/mercenary-ice-crossbow-endgame.html#talents">进阶天赋</a>
+      </div>
+    </div>
+  </section>
   <section class="hero">
     <div class="panel">
       <h2>当前数据版本</h2>
@@ -315,12 +375,12 @@
           <tr><th>编年史天赋</th><td><code id="versionTree">读取中...</code></td></tr>
           <tr><th>天赋盘</th><td><code id="versionSvg">读取中...</code></td></tr>
           <tr><th>版本数据</th><td><code id="versionRoot">读取中...</code></td></tr>
-          <tr><th>已接入 BD</th><td id="versionBuildCount">读取中...</td></tr>
-          <tr><th>路线质量</th><td id="versionRouteQuality">读取中...</td></tr>
-          <tr><th>路线复核</th><td id="versionRouteReview">读取中...</td></tr>
+          <tr><th>独立开荒攻略</th><td id="versionBuildCount">读取中...</td></tr>
+          <tr><th>版本路线</th><td id="versionRouteQuality">读取中...</td></tr>
+          <tr><th>复核进度</th><td id="versionRouteReview">读取中...</td></tr>
         </tbody>
       </table>
-      <p class="muted">后续版本更新时，新增版本记录，不覆盖旧版本；历史 BD 仍能按当时版本打开。</p>
+      <p class="muted">此表统计版本数据包内的攻略与天赋路线。研究台的配装和历史资料单独收录。</p>
       <div class="cta-row">
         <a class="btn" href="tools/passive-tree.html">1.0 天赋树</a>
         <a class="btn" href="tools/skill-catalog.html">1.0 技能宝石</a>
@@ -1171,6 +1231,8 @@
       const builds = await Promise.all((manifest.builds || []).map((entry) => window.POE2Versions.readJson(`${version.dataRoot}/${entry.data}`)));
       if (seq !== renderVersionSeq) return;
 
+      // Standalone chapter guides have their own interactive trees. Avoid showing empty route counters.
+      for (const cell of [qualityEl, reviewEl]) cell.closest('tr').hidden = !routes.length;
       const stats = routeQualityStats(routes);
       const reviewCount = routes.filter((route) => stageForRoute(builds, route)?.routeReview).length;
       const reviewMissing = Math.max(0, routes.length - reviewCount);
@@ -1207,8 +1269,10 @@
         manifest.market?.hideoutFlips
           ? window.POE2Versions.readJson(`${version.dataRoot}/${manifest.market.hideoutFlips}`)
           : null,
-        window.POE2Versions.readJson(`${version.dataRoot}/market/candidates/index.json`)
-          .catch(() => ({ schemaVersion: 0, updatedAt: '', candidates: [] }))
+        manifest.market
+          ? window.POE2Versions.readJson(`${version.dataRoot}/market/candidates/index.json`)
+            .catch(() => ({ schemaVersion: 0, updatedAt: '', candidates: [] }))
+          : { schemaVersion: 0, updatedAt: '', candidates: [] }
       ]);
       if (seq !== renderVersionSeq) return;
 

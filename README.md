@@ -1,11 +1,23 @@
 # POE2 Tools
 
-This folder is the starting point for a local Path of Exile 2 tool suite.
+[打开工具站](http://niou126.cn/) · [BD 库](http://niou126.cn/builds/index.html) · [冰喷开荒](http://niou126.cn/builds/index.html#home/ICE-CN) · [打宝过滤器](http://niou126.cn/game/poe2-filter/) · [小游戏](http://niou126.cn/games/index.html)
 
-## Current Entry
+## 1.0 站点
+
+在项目根目录运行 `npm start`，打开终端打印的本机网址。BD 页按需读取 JSON，请通过本地服务预览。
+
+- [BD 研究台](builds/research/README.md)收录 36 套研究记录和 1 套国服冰喷攻略。勾选“开荒”后，从第一章或 1 级配置看起。国际 PC 研究快照核对至 2026 年 12 月 22 日的 1.0.0c Hotfix 5。
+- [冰喷剧情](builds/mercenary-ice-crossbow.html)按六章区分清图和首领。通关后接[异界进阶](builds/mercenary-ice-crossbow-endgame.html)，天赋盘可以切换 59、80、92 级和后期武器组。
+- [站点数据](data/versions.json)沿用生产站的 1.0 版本目录。原有 S05 攻略和数据保留在仓库，切勿用旧版校验流程改写当前版本。
+- [小游戏](games/index.html)和[打宝过滤器](game/poe2-filter/index.html)按本次同步的公开静态文件收录。过滤器的实时刷新依赖线上独立行情服务。本地预览读取随页面发布的行情快照。
+- 用 `python3 -B builds/research/verify.py` 检查 BD 数据、形态、下载包与页面链接。查看[版本与验证说明](builds/research/README.md)了解研究范围。
+
+以下英文说明保留早期模块、S05 数据流程和历史验收记录。1.0 的页面入口与数据范围以上方说明为准。
+
+## Earlier modules and S05 reference
 
 - `index.html`: local POE2 tools home page.
-- `builds/index.html`: version-aware league starter build list page with guide completeness filters and direct links to each build's Markdown guide report.
+- `builds/index.html` now opens the BD research library. The S05 guide workflow below describes the previous list page.
 - `builds/tactician-supporting-fire.html`: S05 Tactician Supporting Fire guide page with staged data hydration and a copy/download Markdown guide report.
 - `tools/passive-tree.html`: shared passive tree viewer; build pages link to it with build/stage query parameters.
 - `tools/gear-crafting.html`: version-aware gear crafting simulator for choosing a base item and desired result, then generating copyable in-game crafting steps.
@@ -46,7 +58,7 @@ This folder is the starting point for a local Path of Exile 2 tool suite.
 - `assets/poe2-tree-4.4.svg`: original PoB passive tree SVG preview used as the tree base.
 - `assets/poe2-tree-4.4-highlight.svg`: baked-highlight fallback SVG from an earlier iteration.
 
-## Current Page
+## S05 page design
 
 The current home page is the shell for the local POE2 tool suite. It links to
 the first implemented build page and records the planned modules:
@@ -582,7 +594,7 @@ Build source:
   - `https://poe2db.tw/data/passive-skill-tree/4.5/data_tw.json?5`
 - Tree SVG source: `https://pobb.in/assets/4.4.svg`
 
-## Verified
+## Historical verification
 
 - Local HTTP server open works.
 - Route data is loaded from `data/seasons/s05/tree/tactician-supporting-fire-endgame.json`.

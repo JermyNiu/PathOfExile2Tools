@@ -1,0 +1,110 @@
+{
+  "source": "https://app.solvedexile.com/b/fmexu4y",
+  "by": "@exilemoulei",
+  "checked": "2026-12-21T18:01:03.841898+08:00",
+  "build": "Lv 94 Sand of the Dunes Master at Arms",
+  "groups": {
+    "Sand of the Dunes": [
+      "I",
+      "II",
+      "III"
+    ],
+    "Rampage": [
+      "I"
+    ],
+    "Ferocious Roar": [
+      "I"
+    ],
+    "Overwhelming Presence": [
+      "I",
+      "II",
+      "III"
+    ],
+    "Herald of Ash": [
+      "I"
+    ],
+    "Walking Calamity": [
+      "I"
+    ],
+    "Ancestral Cry": [
+      "I",
+      "II",
+      "III"
+    ],
+    "Forge Hammer": [
+      "I"
+    ],
+    "Pounce": [
+      "I"
+    ],
+    "Infernal Cry": [
+      "II"
+    ]
+  },
+  "slots": {
+    "I": {
+      "Life": 2631,
+      "Energy shield": 47,
+      "Mana": 899,
+      "Spirit": "0 / 100",
+      "Strength": 168,
+      "Dexterity": 66,
+      "Intelligence": 87,
+      "weapon": [
+        "Main hand",
+        "幽惧 禁域",
+        "Ironwood Greathammer",
+        "Off hand",
+        "Empty"
+      ]
+    },
+    "II": {
+      "Life": 2663,
+      "Energy shield": 47,
+      "Mana": 899,
+      "Spirit": "40 / 110",
+      "Strength": 183,
+      "Dexterity": 66,
+      "Intelligence": 87,
+      "weapon": [
+        "Weapon Set II · Main hand",
+        "Empty",
+        "Weapon Set II · Off hand",
+        "Empty"
+      ]
+    },
+    "III": {
+      "Life": 2631,
+      "Energy shield": 47,
+      "Mana": 909,
+      "Spirit": "30 / 100",
+      "Strength": 168,
+      "Dexterity": 66,
+      "Intelligence": 92,
+      "weapon": [
+        "Weapon Set III · Main hand",
+        "Empty",
+        "Weapon Set III · Off hand",
+        "Empty"
+      ]
+    }
+  },
+  "tree": [
+    "Level",
+    "94",
+    "Manual",
+    "Points",
+    "118 / 118",
+    "Ascendancy",
+    "8 / 8",
+    "All",
+    "Set I",
+    "28/30",
+    "Set II",
+    "27/30",
+    "Set III",
+    "16/30"
+  ],
+  "origin": "作者公开临时天赋链接。隔离会话仅查看页面，不修改线上存档。按技能行的分组按钮状态和装备页各武器组记录。",
+  "caution": "临时页的熊吼仍为Ⅰ，Ⅱ和Ⅲ空武器。国际服原法失效时另按文档顶部提示改为Ⅲ魔符。默认展示第二组，不能与主组混比。"
+}

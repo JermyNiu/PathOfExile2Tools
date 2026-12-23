@@ -1,0 +1,961 @@
+{
+ "archive": "cfc84692c8f03af848c51be4fa4f498edc2d7fc848839333c7af2dea4a442eb2",
+ "scope": {
+  "league": "Conquerors of Wraeclast",
+  "patch": "1.0.0c Hotfix 5",
+  "pob": "4ca8cb203a5220c38c9be970bf7124c62391b790",
+  "realm": "international-pc",
+  "tree": "1_0"
+ },
+ "digest": "8edd314bff90075715893cef91eddf0ab565a36d225da5c09ef6972e2d3748f5",
+ "checked": "2026-12-22T02:59:00.305216+00:00",
+ "catalog": "https://poe2db.tw/us/Version_1.0.0C",
+ "lines": 168,
+ "matched": 30,
+ "categories": {
+  "排除误报": 12,
+  "可试新搭配": 3,
+  "需复测": 7,
+  "条件相关": 3,
+  "说明或显示": 5
+ },
+ "rules": [
+  {
+   "k": "39",
+   "kind": "排除误报",
+   "ids": [],
+   "raw": [
+    "CURSE17",
+    "PLANT22"
+   ],
+   "title": "脆弱诅咒",
+   "why": "数值改动针对怪物施加给玩家的诅咒。不要降低玩家自己的诅咒效果。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [],
+   "sha": "6a87c35dbb93e1af6b53456a5680bc3ae6dd109a9430a8a995368c029857c607"
+  },
+  {
+   "k": "40",
+   "kind": "排除误报",
+   "ids": [],
+   "raw": [
+    "ECLIPSE17"
+   ],
+   "title": "刺客选敌",
+   "why": "修的是猎血潜行的目标距离。不能因为角色是刺客就认定日蚀流发生变化。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [],
+   "sha": "e8be49e6c42d93415f681a3e8d70699ab6184b7a1430ebb9277ed998b4c94529"
+  },
+  {
+   "k": "41",
+   "kind": "可试新搭配",
+   "ids": [
+    "COMET",
+    "FIRESPIN",
+    "ARC22",
+    "FLAME",
+    "CURSE17",
+    "QUAKE"
+   ],
+   "raw": [
+    "ARC22",
+    "COMET",
+    "CURSE17",
+    "FIRESPIN",
+    "FLAME",
+    "ICE22",
+    "P19disc",
+    "P24SPARK",
+    "QUAKE"
+   ],
+   "title": "多重范围施法的新用途",
+   "why": "活动炸弹现在能接多重范围施法。门徒预算档已使用。另有主宰之握授予的技能可试，先核高格挡地裂是否能腾出位置。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [
+    [
+     "ARC22",
+     "ARC22_1"
+    ],
+    [
+     "ARC22",
+     "ARC22_2"
+    ],
+    [
+     "COMET",
+     "COMET_1"
+    ],
+    [
+     "COMET",
+     "COMET_2"
+    ],
+    [
+     "COMET",
+     "COMET_3"
+    ],
+    [
+     "CURSE17",
+     "CURSE17_1"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN-95"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_3"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_4"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_5"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_6"
+    ],
+    [
+     "FLAME",
+     "FLAME_3"
+    ],
+    [
+     "FLAME",
+     "FLAME_7"
+    ],
+    [
+     "QUAKE",
+     "QUAKE_7"
+    ]
+   ],
+   "sha": "6cbe1eea31b6c62e48fe32a6dc82369451bcb5bf874515619c9fc1274cb5af1d"
+  },
+  {
+   "k": "42",
+   "kind": "可试新搭配",
+   "ids": [
+    "ARC22"
+   ],
+   "raw": [
+    "ARC22"
+   ],
+   "title": "恶魔术士与火焰法术",
+   "why": "恶魔术士施放的火焰法术可与两种造灵效果配合。第一周角色有恶魔术士和烈焰之墙，但没有这些造灵技能。这只是换孔试验。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [
+    [
+     "ARC22",
+     "ARC22-96"
+    ]
+   ],
+   "sha": "98a58fd5f16fec0efa6e6e1e011ce914a5551deef342b60502e04b6210fcc382"
+  },
+  {
+   "k": "48",
+   "kind": "排除误报",
+   "ids": [],
+   "raw": [
+    "FLAME",
+    "OIL17"
+   ],
+   "title": "龙卷与返回投射物",
+   "why": "所列龙卷来自指定技能。不能把龙卷射击的改动直接算到烧毁法师的龙卷旋风。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [],
+   "sha": "219d8730e70de0ba1de01601359837b3698e8f83adaeef46d0d3168a9e5b9988"
+  },
+  {
+   "k": "49",
+   "kind": "需复测",
+   "ids": [
+    "P24SPARK",
+    "P19disc",
+    "COMET",
+    "ARC22",
+    "FLAME",
+    "FIRESPIN",
+    "FLASK22",
+    "CURSE17",
+    "OLDMF"
+   ],
+   "raw": [
+    "ARC22",
+    "COMET",
+    "CURSE17",
+    "FIRESPIN",
+    "FLAME",
+    "FLASK22",
+    "OLDMF",
+    "P19disc",
+    "P24SPARK"
+   ],
+   "title": "远离灌注的损失",
+   "why": "寒霜爆、风暴漩涡和活动炸弹留下的灌注，在人物走得很远时会消失。移动过场需要扣除漏收，只影响真的用到灌注的分支。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [
+    [
+     "ARC22",
+     "ARC22_1"
+    ],
+    [
+     "ARC22",
+     "ARC22_2"
+    ],
+    [
+     "COMET",
+     "COMET_1"
+    ],
+    [
+     "COMET",
+     "COMET_2"
+    ],
+    [
+     "COMET",
+     "COMET_3"
+    ],
+    [
+     "CURSE17",
+     "CURSE17_1"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN-95"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_1"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_3"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_4"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_5"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_6"
+    ],
+    [
+     "FLAME",
+     "FLAME_1"
+    ],
+    [
+     "FLAME",
+     "FLAME_2"
+    ],
+    [
+     "FLAME",
+     "FLAME_3"
+    ],
+    [
+     "FLASK22",
+     "FLASK22-94"
+    ],
+    [
+     "OLDMF",
+     "OLDMF_1"
+    ],
+    [
+     "P19disc",
+     "P19disc-base"
+    ],
+    [
+     "P19disc",
+     "P19disc-high"
+    ],
+    [
+     "P19disc",
+     "P19disc-low"
+    ],
+    [
+     "P24SPARK",
+     "P24SPARK-eff"
+    ],
+    [
+     "P24SPARK",
+     "P24SPARK-element"
+    ],
+    [
+     "P24SPARK",
+     "P24SPARK-hold"
+    ]
+   ],
+   "sha": "52dbb7b918483e2ffbd4372c9d606145fbbf6c4817defdea6ab24ffc0158f40b"
+  },
+  {
+   "k": "50",
+   "kind": "可试新搭配",
+   "ids": [
+    "FIRESPIN",
+    "STR17"
+   ],
+   "raw": [
+    "FIRESPIN",
+    "STR17"
+   ],
+   "title": "亡者低语与触发攻击",
+   "why": "现在也能增助触发攻击。先分清谁拥有增助，再量同一目标上的触发。不能由本人直接推给侍从。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [
+    [
+     "FIRESPIN",
+     "FIRESPIN_3"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_5"
+    ],
+    [
+     "STR17",
+     "STR17_11"
+    ]
+   ],
+   "sha": "cd43508e1c2ff77a7d63da60606a0c3f6ca3c87b9172a1d0b6dfef2f8c0917bb"
+  },
+  {
+   "k": "55",
+   "kind": "排除误报",
+   "ids": [],
+   "raw": [
+    "BEAR17",
+    "P19hammer",
+    "QUAKE"
+   ],
+   "title": "天赋同名词",
+   "why": "正文是对怪物尸体大小的说明，跟角色天赋无关。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [],
+   "sha": "7904e5a32f4200c94f4524ca288f987ba20df907b0e4d3ecb0237c05cd6f799b"
+  },
+  {
+   "k": "66",
+   "kind": "需复测",
+   "ids": [
+    "POISON22",
+    "FLASK22"
+   ],
+   "raw": [
+    "FLASK22",
+    "POISON22"
+   ],
+   "title": "追猎者的寻路者",
+   "why": "旧人物的起点选择会被清空。使用这一点的要重选，核对连接和实际余点。本条不直接说明毒伤或灵药伤害增减。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [
+    [
+     "FLASK22",
+     "FLASK22-94"
+    ],
+    [
+     "POISON22",
+     "POISON22_6"
+    ]
+   ],
+   "sha": "f66b2331b901c775448dd4847acf86c7b779cc87b8b074080ae0a2ec99c2aa0e"
+  },
+  {
+   "k": "67",
+   "kind": "条件相关",
+   "ids": [
+    "LTRANSFER"
+   ],
+   "raw": [
+    "LTRANSFER"
+   ],
+   "title": "巫妖生命费用",
+   "why": "永恒的生命阻止实际支付生命时，相关技能不能照常施放。旧辅助要逐个排查依赖生命费用的按钮。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [],
+   "sha": "0afd66bc2e2efd4feb21e787c640fbb17724f18ae08b2198d5e7af719984acfe"
+  },
+  {
+   "k": "71",
+   "kind": "需复测",
+   "ids": [
+    "ECLIPSE17"
+   ],
+   "raw": [
+    "ECLIPSE17"
+   ],
+   "title": "幽影的冷却与击杀",
+   "why": "幽影击杀不能自己重置冷却。重新允许击杀和造成伤害型异常。清图连用频率要重新量，不拿旧频率估王战。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [
+    [
+     "ECLIPSE17",
+     "ECLIPSE17-90"
+    ]
+   ],
+   "sha": "aebf8eb5c53552bc702cef2087884081d60606026d77a801901f4dbc1cdeb2ed"
+  },
+  {
+   "k": "73",
+   "kind": "需复测",
+   "ids": [
+    "BEAR17",
+    "SAND"
+   ],
+   "raw": [
+    "BEAR17",
+    "SAND",
+    "STORM22",
+    "SWORD17"
+   ],
+   "title": "沙盘专属辅助",
+   "why": "大漠之沙能正确使用专属辅助。核对技能支持图标和沙盘实际出现次数，并不代表所有武器大师都增强。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [
+    [
+     "BEAR17",
+     "BEAR17-88"
+    ],
+    [
+     "BEAR17",
+     "BEAR17-90"
+    ],
+    [
+     "BEAR17",
+     "BEAR17-93"
+    ],
+    [
+     "BEAR17",
+     "BEAR17-94"
+    ],
+    [
+     "BEAR17",
+     "BEAR17-95"
+    ],
+    [
+     "SAND",
+     "SAND_2"
+    ],
+    [
+     "SAND",
+     "SAND_3"
+    ],
+    [
+     "SAND",
+     "SAND_4"
+    ],
+    [
+     "SAND",
+     "SAND_5"
+    ],
+    [
+     "SAND",
+     "SAND_6"
+    ],
+    [
+     "SAND",
+     "SAND_7"
+    ],
+    [
+     "SAND",
+     "SAND_8"
+    ]
+   ],
+   "sha": "2daad47dd03021577e35fdd651c4063153475714daadaa54565177787419d375"
+  },
+  {
+   "k": "74",
+   "kind": "条件相关",
+   "ids": [
+    "SAND",
+    "BEAR17",
+    "STORM22",
+    "SWORD17"
+   ],
+   "raw": [
+    "BEAR17",
+    "SAND",
+    "STORM22",
+    "SWORD17"
+   ],
+   "title": "武器大师授予的近战段",
+   "why": "战火历练（战争之课）授予的一些技能段恢复近战判定。先查角色是否有该升华和相关段，不能统一上调主技能。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [],
+   "sha": "c201a2fc71b8e490fcdf6bf89708243a0c8e868495b172ae9c3663e4e6ca7201"
+  },
+  {
+   "k": "75",
+   "kind": "排除误报",
+   "ids": [],
+   "raw": [
+    "OIL17"
+   ],
+   "title": "元素汇流的适用攻击",
+   "why": "修正针对既非近战又非投射物的攻击。95 级铺油角色把该辅助接在有近战标签的岩浆屏障上。不能据此上调油弹或该屏障。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [],
+   "sha": "18cc6ead7e99fc6c910ded3cc4ae35065390ea0672c245b885a421c166f309e2"
+  },
+  {
+   "k": "77",
+   "kind": "需复测",
+   "ids": [
+    "FIRESPIN",
+    "SAND",
+    "P19hammer"
+   ],
+   "raw": [
+    "FIRESPIN",
+    "P19hammer",
+    "SAND"
+   ],
+   "title": "巨剑天赋轮连接",
+   "why": "修正可以跳点的问题。走过旧异常路径的角色需要重分配。导出含巨剑天赋只表示要查连接，不能直接认定已断。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [
+    [
+     "FIRESPIN",
+     "FIRESPIN_3"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_4"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_5"
+    ],
+    [
+     "P19hammer",
+     "P19hammer-base"
+    ],
+    [
+     "P19hammer",
+     "P19hammer-high"
+    ],
+    [
+     "P19hammer",
+     "P19hammer-low"
+    ],
+    [
+     "SAND",
+     "SAND_2"
+    ],
+    [
+     "SAND",
+     "SAND_3"
+    ],
+    [
+     "SAND",
+     "SAND_4"
+    ],
+    [
+     "SAND",
+     "SAND_5"
+    ],
+    [
+     "SAND",
+     "SAND_6"
+    ],
+    [
+     "SAND",
+     "SAND_7"
+    ],
+    [
+     "SAND",
+     "SAND_8"
+    ],
+    [
+     "SAND",
+     "SAND_9"
+    ]
+   ],
+   "sha": "e383457901d43b2e0f45943822f210f9e40a457017db704a901e646a9e5efbac"
+  },
+  {
+   "k": "81",
+   "kind": "需复测",
+   "ids": [
+    "COMET",
+    "FIRESPIN",
+    "FLAME",
+    "ARC22",
+    "CURSE17"
+   ],
+   "raw": [
+    "ARC22",
+    "COMET",
+    "CURSE17",
+    "FIRESPIN",
+    "FLAME"
+   ],
+   "title": "触发炸弹时目标死亡",
+   "why": "触发活动炸弹时若目标正好死亡，其后续爆炸已修复。主要影响清群，不当成孤立王增伤。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [
+    [
+     "ARC22",
+     "ARC22_1"
+    ],
+    [
+     "ARC22",
+     "ARC22_2"
+    ],
+    [
+     "COMET",
+     "COMET_1"
+    ],
+    [
+     "COMET",
+     "COMET_2"
+    ],
+    [
+     "COMET",
+     "COMET_3"
+    ],
+    [
+     "CURSE17",
+     "CURSE17_1"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN-95"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_3"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_4"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_5"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_6"
+    ],
+    [
+     "FLAME",
+     "FLAME_3"
+    ]
+   ],
+   "sha": "4a9a15d4b3fc062d3011a4550e141456570b4e220c2878151655349aa887908d"
+  },
+  {
+   "k": "82",
+   "kind": "排除误报",
+   "ids": [],
+   "raw": [
+    "CURSE17"
+   ],
+   "title": "血法师的特定技能",
+   "why": "修的是一个技能的智慧要求。仅命中血法师职业，不能推断旧诅咒方案重新可用。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [],
+   "sha": "4c4b86915e575c128b48910bace380afd51cc4cedac946cbf9fbf288138a8200"
+  },
+  {
+   "k": "84",
+   "kind": "说明或显示",
+   "ids": [
+    "FIRESPIN"
+   ],
+   "raw": [
+    "FIRESPIN"
+   ],
+   "title": "组队旋风动画",
+   "why": "组队时的画面不同步修复，没有由此增加命中次数。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [
+    [
+     "FIRESPIN",
+     "FIRESPIN_3"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_4"
+    ]
+   ],
+   "sha": "9787f7bf55c550ceb36a60c2290c581ba0a812d2502fc0651a83876e74993dd8"
+  },
+  {
+   "k": "85",
+   "kind": "说明或显示",
+   "ids": [
+    "ECLIPSE17"
+   ],
+   "raw": [
+    "ECLIPSE17"
+   ],
+   "title": "锯齿锋刃层数",
+   "why": "多次提取穿刺时的超上限显示修正。过去的额外显示不代表多了伤害。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [
+    [
+     "ECLIPSE17",
+     "ECLIPSE17-90"
+    ]
+   ],
+   "sha": "bf15262926bcb192b1678c5ac94c401cc5a02c671ff28a9f2dfdfc5d73772818"
+  },
+  {
+   "k": "87",
+   "kind": "排除误报",
+   "ids": [],
+   "raw": [
+    "BEAR17"
+   ],
+   "title": "指定武器的余震",
+   "why": "改的是特定传奇剑技能余震的朝向。自走熊的余震天赋不继承该结论。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [],
+   "sha": "dd0a00340e67fd7a7aa4adf4f2589c5c625e7fcb5f99252b6fcf7741dbebfa71"
+  },
+  {
+   "k": "92",
+   "kind": "说明或显示",
+   "ids": [
+    "GREENTUSK"
+   ],
+   "raw": [
+    "GREENTUSK"
+   ],
+   "title": "三位一体品质",
+   "why": "补上品质说明。没有据此给长枪新增伤害。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [
+    [
+     "GREENTUSK",
+     "GREENTUSK_1"
+    ],
+    [
+     "GREENTUSK",
+     "GREENTUSK_2"
+    ],
+    [
+     "GREENTUSK",
+     "GREENTUSK_3"
+    ],
+    [
+     "GREENTUSK",
+     "GREENTUSK_4"
+    ],
+    [
+     "GREENTUSK",
+     "GREENTUSK_5"
+    ]
+   ],
+   "sha": "ce2bbab8485c10b289a2288c7627affeb46a91f90879e4b1e1253eac1c6429fa"
+  },
+  {
+   "k": "94",
+   "kind": "说明或显示",
+   "ids": [
+    "SWORD17",
+    "FIRESPIN",
+    "SAND"
+   ],
+   "raw": [
+    "FIRESPIN",
+    "SAND",
+    "SWORD17"
+   ],
+   "title": "剔骨双持",
+   "why": "只补充双持行为的文字。双剑产球仍要实际验证，没有从说明变化推断伤害加强。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [
+    [
+     "FIRESPIN",
+     "FIRESPIN_5"
+    ],
+    [
+     "SAND",
+     "SAND_9"
+    ],
+    [
+     "SWORD17",
+     "SWORD17-skills"
+    ]
+   ],
+   "sha": "2eaa55e061e9349981b6bd860b61b1097f99cf768af6da1d0a3f049fbbec8a84"
+  },
+  {
+   "k": "119",
+   "kind": "条件相关",
+   "ids": [
+    "FLASK22"
+   ],
+   "raw": [
+    "FLASK22"
+   ],
+   "title": "库勒马克之握",
+   "why": "修正随机出现特定词缀的问题。以后补同一戒指要看实际词缀，不能直接按旧物复刻。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [
+    [
+     "FLASK22",
+     "FLASK22-94"
+    ]
+   ],
+   "sha": "4687594f65a6bb8ccbacea0c593eb7af0c400601d345b631770d6f9d3391eaaa"
+  },
+  {
+   "k": "120",
+   "kind": "排除误报",
+   "ids": [],
+   "raw": [
+    "P19disc",
+    "P24SPARK",
+    "PLANT22"
+   ],
+   "title": "普罗斯佩罗钱币",
+   "why": "这里补的是钱币词缀描述。与同名升华天赋区分，不能给本季门徒加减伤害。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [],
+   "sha": "3d28d38a51dee14c1732b4f8caf1e96d6da9aa7ebd98d0b066395ee9cc43dd61"
+  },
+  {
+   "k": "121",
+   "kind": "排除误报",
+   "ids": [],
+   "raw": [
+    "OLDMF"
+   ],
+   "title": "钱币上的符印",
+   "why": "是钱币修正。缺少旧角色确实用了这枚钱币的证据。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [],
+   "sha": "39d30e2e739b762e35aec284078a0fc816e34a389cb437be7381ade4d384e880"
+  },
+  {
+   "k": "124",
+   "kind": "排除误报",
+   "ids": [],
+   "raw": [
+    "ARC22",
+    "FLAME",
+    "OIL17",
+    "SQUIRE17"
+   ],
+   "title": "指定宝钻的减速词缀",
+   "why": "改的是特定宝钻上的减速和流血数值符号。没有修改名为减速效能的辅助。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [],
+   "sha": "d5761d7747e367eee689a7965f5e60c3ee3cd3595820acfa8ef130bb16499faa"
+  },
+  {
+   "k": "129",
+   "kind": "排除误报",
+   "ids": [],
+   "raw": [
+    "BEAR17",
+    "P19hammer"
+   ],
+   "title": "陨坑地名",
+   "why": "任务目的地与陨坑技能同名。泰坦和自走熊均不受这条影响。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [],
+   "sha": "f7bc6e55901db1c788a44377136ab4ecd6b67015c0f6b8f072029b0e949d7509"
+  },
+  {
+   "k": "135",
+   "kind": "排除误报",
+   "ids": [],
+   "raw": [
+    "BITTER17",
+    "GEYSER17"
+   ],
+   "title": "剧情中的牺牲",
+   "why": "剧情人物对白与替代牺牲技能无关。苦涩死亡、双解放喷泉不因此停用。",
+   "source": "https://pathofexile2.com/community/post/12865",
+   "part": "1.0.0c",
+   "forms": [],
+   "sha": "1e51d49109604faa7dcbc336418a208fdc8d0a92935594bc2a0ba2e2495bccf3"
+  },
+  {
+   "k": "4.1",
+   "kind": "需复测",
+   "ids": [
+    "FIRESPIN"
+   ],
+   "raw": [
+    "FIRESPIN"
+   ],
+   "title": "旋风斩与冰缓地面",
+   "why": "修正旋风斩无视冰缓地面的情况。同一条冰缓路线重新计时，另看解除冰缓的成本。",
+   "source": "https://pathofexile2.com/community/post/15301",
+   "part": "1.0.0c Hotfix 4",
+   "forms": [
+    [
+     "FIRESPIN",
+     "FIRESPIN_3"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_4"
+    ]
+   ],
+   "sha": "e201eaae3cededa73fe53498dd20db57cc0db93dd32ebb1deb0ccb1d85d065cd"
+  },
+  {
+   "k": "4.2",
+   "kind": "说明或显示",
+   "ids": [
+    "FIRESPIN"
+   ],
+   "raw": [
+    "FIRESPIN"
+   ],
+   "title": "旋风显示",
+   "why": "修复视觉缺失。单独记录，不和冰缓修复叠成伤害调整。",
+   "source": "https://pathofexile2.com/community/post/15301",
+   "part": "1.0.0c Hotfix 4",
+   "forms": [
+    [
+     "FIRESPIN",
+     "FIRESPIN_3"
+    ],
+    [
+     "FIRESPIN",
+     "FIRESPIN_4"
+    ]
+   ],
+   "sha": "0cb6c60be039eaad114b6094d5226a6a1c6fca5a8b433a580cd7cb88c2346e8b"
+  }
+ ],
+ "source_sha": "4403d73f4b2fa3d0c8c29dd8db869df8966f60d1909d2341234328ab1a8ecf05",
+ "script": "214447e89668d17a286a011bf1d2bacf4d474ed4a3fc53540f5bdc639be73060",
+ "note": "条目序号来自本次公开版本页的分节，不是官方段落编号。只看本库关键词命中的正文，上述数量不代表全部游戏改动。"
+}

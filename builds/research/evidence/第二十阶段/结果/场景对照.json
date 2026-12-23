@@ -1,0 +1,6898 @@
+{
+  "results": {
+    "113/base/Pinnacle/None": {
+      "class_name": "Acolyte of Chayula",
+      "foe": "Pinnacle",
+      "kind": "base",
+      "level": 99,
+      "locked": [],
+      "main": "GasArrowPlayer",
+      "missing": [],
+      "points": [
+        122,
+        8,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      "res": null,
+      "segment": "Explosion",
+      "sha": "83050e76dceeef834dbfbf6482cdb90a3629c01951e46542af299d3e0d1d520f",
+      "stats": {
+        "Armour": 2909,
+        "AverageDamage": 1301574.11378184,
+        "ChaosResist": 85,
+        "ColdResist": 75,
+        "Dex": 174,
+        "EnergyShield": 4604,
+        "Evasion": 9198,
+        "FireResist": 75,
+        "Int": 137,
+        "Life": 1565,
+        "LifeUnreserved": 1565,
+        "LightningMaximumHitTaken": 22821,
+        "LightningResist": 75,
+        "LightningResistTotal": 104,
+        "Mana": 735,
+        "ManaCost": 116,
+        "ManaRegenRecovery": 62.6,
+        "ManaUnreserved": 735,
+        "PhysicalMaximumHitTaken": 7753,
+        "ProjectileCount": 2,
+        "ReqDex": 163,
+        "ReqInt": 115,
+        "ReqStr": 116,
+        "Speed": 3.108,
+        "Spirit": 229,
+        "SpiritUnreserved": 6,
+        "Str": 122,
+        "TotalDPS": 4045292.345633959
+      },
+      "unparsed": [
+        [
+          "Boots",
+          "Flammability cannot be inflicted on you"
+        ],
+        [
+          "Charm 1",
+          "Used when you start Bleeding"
+        ],
+        [
+          "Charm 2",
+          "Used when you are affected by a Slow"
+        ],
+        [
+          "Charm 2",
+          "Grants Onslaught during effect"
+        ],
+        [
+          "Charm 3",
+          "Used when you kill a Rare or Unique enemy"
+        ],
+        [
+          "Charm 3",
+          "Possessed by Spirit Of The Stag for 19 seconds on use"
+        ],
+        [
+          "Flask 2",
+          "This Flask cannot be Used but applies its Effect constantly"
+        ],
+        [
+          "Weapon 1",
+          "Bow Attacks have +191% Surpassing chance to fire an additional Projectile"
+        ]
+      ],
+      "warnings": [],
+      "who": "113"
+    },
+    "113/base/Uber/None": {
+      "class_name": "Acolyte of Chayula",
+      "foe": "Uber",
+      "kind": "base",
+      "level": 99,
+      "locked": [],
+      "main": "GasArrowPlayer",
+      "missing": [],
+      "points": [
+        122,
+        8,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      "res": null,
+      "segment": "Explosion",
+      "sha": "9e70c19bed72812369258f8913e0d376de2342ba5afb27ced1f041aed05ed52c",
+      "stats": {
+        "Armour": 2909,
+        "AverageDamage": 390472.234134552,
+        "ChaosResist": 85,
+        "ColdResist": 75,
+        "Dex": 174,
+        "EnergyShield": 4604,
+        "Evasion": 9198,
+        "FireResist": 75,
+        "Int": 137,
+        "Life": 1565,
+        "LifeUnreserved": 1565,
+        "LightningMaximumHitTaken": 19364,
+        "LightningResist": 75,
+        "LightningResistTotal": 104,
+        "Mana": 735,
+        "ManaCost": 116,
+        "ManaRegenRecovery": 62.6,
+        "ManaUnreserved": 735,
+        "PhysicalMaximumHitTaken": 7753,
+        "ProjectileCount": 2,
+        "ReqDex": 163,
+        "ReqInt": 115,
+        "ReqStr": 116,
+        "Speed": 3.108,
+        "Spirit": 229,
+        "SpiritUnreserved": 6,
+        "Str": 122,
+        "TotalDPS": 1213587.7036901878
+      },
+      "unparsed": [
+        [
+          "Boots",
+          "Flammability cannot be inflicted on you"
+        ],
+        [
+          "Charm 1",
+          "Used when you start Bleeding"
+        ],
+        [
+          "Charm 2",
+          "Used when you are affected by a Slow"
+        ],
+        [
+          "Charm 2",
+          "Grants Onslaught during effect"
+        ],
+        [
+          "Charm 3",
+          "Used when you kill a Rare or Unique enemy"
+        ],
+        [
+          "Charm 3",
+          "Possessed by Spirit Of The Stag for 19 seconds on use"
+        ],
+        [
+          "Flask 2",
+          "This Flask cannot be Used but applies its Effect constantly"
+        ],
+        [
+          "Weapon 1",
+          "Bow Attacks have +191% Surpassing chance to fire an additional Projectile"
+        ]
+      ],
+      "warnings": [],
+      "who": "113"
+    },
+    "113/bow/Pinnacle/None": {
+      "class_name": "Acolyte of Chayula",
+      "foe": "Pinnacle",
+      "kind": "bow",
+      "level": 99,
+      "locked": [],
+      "main": "LightningArrowPlayer",
+      "missing": [],
+      "points": [
+        122,
+        8,
+        0,
+        6,
+        0,
+        0,
+        0
+      ],
+      "res": null,
+      "segment": "Projectile",
+      "sha": "3d939dbf908e2ee852ede9cd5dfc2edb09187fcf932a259ef0bb1e7e795a5519",
+      "stats": {
+        "Armour": 2909,
+        "AverageDamage": 184447.475125196,
+        "ChaosResist": 85,
+        "ColdResist": 75,
+        "Dex": 174,
+        "EnergyShield": 4604,
+        "Evasion": 9198,
+        "FireResist": 75,
+        "Int": 137,
+        "Life": 1565,
+        "LifeUnreserved": 1565,
+        "LightningMaximumHitTaken": 22821,
+        "LightningResist": 75,
+        "LightningResistTotal": 104,
+        "Mana": 735,
+        "ManaCost": 66,
+        "ManaRegenRecovery": 62.6,
+        "ManaUnreserved": 735,
+        "PhysicalMaximumHitTaken": 7753,
+        "ProjectileCount": 2,
+        "ReqDex": 163,
+        "ReqInt": 115,
+        "ReqStr": 116,
+        "Speed": 3.108,
+        "Spirit": 229,
+        "SpiritUnreserved": 6,
+        "Str": 122,
+        "TotalDPS": 573262.7526891092
+      },
+      "unparsed": [
+        [
+          "Boots",
+          "Flammability cannot be inflicted on you"
+        ],
+        [
+          "Charm 1",
+          "Used when you start Bleeding"
+        ],
+        [
+          "Charm 2",
+          "Used when you are affected by a Slow"
+        ],
+        [
+          "Charm 2",
+          "Grants Onslaught during effect"
+        ],
+        [
+          "Charm 3",
+          "Used when you kill a Rare or Unique enemy"
+        ],
+        [
+          "Charm 3",
+          "Possessed by Spirit Of The Stag for 19 seconds on use"
+        ],
+        [
+          "Flask 2",
+          "This Flask cannot be Used but applies its Effect constantly"
+        ],
+        [
+          "Weapon 1",
+          "Bow Attacks have +191% Surpassing chance to fire an additional Projectile"
+        ]
+      ],
+      "warnings": [],
+      "who": "113"
+    },
+    "73/base/Pinnacle/None": {
+      "class_name": "Tactician",
+      "foe": "Pinnacle",
+      "kind": "base",
+      "level": 99,
+      "locked": [],
+      "main": "WarBannerPlayer",
+      "missing": [],
+      "points": [
+        122,
+        8,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "res": null,
+      "segment": "War Banner",
+      "sha": "0804bd11b9cd036901999f8a7ed9a3507a50f23d9bf121c30e26af2333a18fbf",
+      "stats": {
+        "Armour": 10575,
+        "AverageDamage": 0,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 98,
+        "EnergyShield": 0,
+        "Evasion": 2189,
+        "FireResist": 75,
+        "Int": 160,
+        "Life": 2450,
+        "LifeUnreserved": 2450,
+        "LightningMaximumHitTaken": 9116,
+        "LightningResist": -200,
+        "LightningResistTotal": -206,
+        "Mana": 870,
+        "ManaCost": 0,
+        "ManaRegenRecovery": 17.4,
+        "ManaUnreserved": 870,
+        "PhysicalMaximumHitTaken": 6610,
+        "ReqDex": 86,
+        "ReqInt": 157,
+        "ReqStr": 147,
+        "Speed": 2,
+        "Spirit": 262,
+        "SpiritUnreserved": 180,
+        "Str": 214,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Shocked"
+        ],
+        [
+          "Charm 2",
+          "Lightning Damage of Enemies Hitting you is Unlucky during effect"
+        ],
+        [
+          "Helmet",
+          "Packleader"
+        ],
+        [
+          "Jewel 20785",
+          "20% increased Glory generation for Banner Skills"
+        ],
+        [
+          "Jewel 344",
+          "19% increased Glory generation for Banner Skills"
+        ],
+        [
+          "Weapon 1",
+          "Allies in your Presence Regenerate 2.9% of their Maximum Life per second"
+        ]
+      ],
+      "warnings": [],
+      "who": "73"
+    },
+    "73/no_banner/Pinnacle/None": {
+      "class_name": "Tactician",
+      "foe": "Pinnacle",
+      "kind": "no_banner",
+      "level": 99,
+      "locked": [],
+      "main": "TimeOfNeedPlayer",
+      "missing": [],
+      "points": [
+        122,
+        8,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      "res": null,
+      "segment": "Time of Need",
+      "sha": "94bbb769e2126cd7faebe4645410a09233cc6e2e765536ef1e40b8bf62e4b587",
+      "stats": {
+        "Armour": 10575,
+        "AverageDamage": 0,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 98,
+        "EnergyShield": 0,
+        "Evasion": 2189,
+        "FireResist": 75,
+        "Int": 160,
+        "Life": 2450,
+        "LifeUnreserved": 2450,
+        "LightningMaximumHitTaken": 9116,
+        "LightningResist": -200,
+        "LightningResistTotal": -206,
+        "Mana": 870,
+        "ManaCost": 0,
+        "ManaRegenRecovery": 17.4,
+        "ManaUnreserved": 870,
+        "PhysicalMaximumHitTaken": 6610,
+        "ReqDex": 86,
+        "ReqInt": 157,
+        "ReqStr": 147,
+        "Speed": 0.15701051970482022,
+        "Spirit": 262,
+        "SpiritUnreserved": 194,
+        "Str": 214,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Shocked"
+        ],
+        [
+          "Charm 2",
+          "Lightning Damage of Enemies Hitting you is Unlucky during effect"
+        ],
+        [
+          "Helmet",
+          "Packleader"
+        ],
+        [
+          "Jewel 20785",
+          "20% increased Glory generation for Banner Skills"
+        ],
+        [
+          "Jewel 344",
+          "19% increased Glory generation for Banner Skills"
+        ],
+        [
+          "Weapon 1",
+          "Allies in your Presence Regenerate 2.9% of their Maximum Life per second"
+        ]
+      ],
+      "warnings": [],
+      "who": "73"
+    },
+    "bear94/base/Pinnacle/None": {
+      "class_name": "Master at Arms",
+      "foe": "Pinnacle",
+      "kind": "base",
+      "level": 94,
+      "locked": [],
+      "main": "ForgeHammerPlayer",
+      "missing": [],
+      "points": [
+        178,
+        8,
+        0,
+        3,
+        31,
+        31,
+        30
+      ],
+      "res": null,
+      "segment": "Impact",
+      "sha": "d3cf55058d7e744f857a5a66dc02d77aa2fff4ff2c180c55db50a0df3a02a556",
+      "stats": {
+        "Armour": 1031,
+        "AverageDamage": 55599.479505932046,
+        "ChaosResist": 54,
+        "ColdResist": 75,
+        "Dex": 66,
+        "EnergyShield": 47,
+        "Evasion": 1004,
+        "FireResist": 75,
+        "Int": 87,
+        "Life": 2631,
+        "LifeUnreserved": 2631,
+        "LightningMaximumHitTaken": 12342,
+        "LightningResist": 75,
+        "LightningResistTotal": 85,
+        "Mana": 899,
+        "ManaCost": 270,
+        "ManaRegenRecovery": 36,
+        "ManaUnreserved": 899,
+        "PhysicalMaximumHitTaken": 3555,
+        "ReqDex": 59,
+        "ReqInt": 86,
+        "ReqStr": 147,
+        "Speed": 0.1371177841766077,
+        "Spirit": 100,
+        "SpiritUnreserved": 0,
+        "Str": 168,
+        "TotalDPS": 15552.301959701272
+      },
+      "unparsed": [
+        [
+          "Amulet",
+          "Hits that Freeze targets always inflict Bleeding"
+        ],
+        [
+          "Amulet",
+          "Feral"
+        ],
+        [
+          "Belt",
+          "Gain 6 Rage when any Life Flask effect ends if you have at least 200 Strength"
+        ],
+        [
+          "Belt",
+          "Skills which require Glory generate 12 Glory every"
+        ],
+        [
+          "Belt",
+          "second if you have used a Life Flask Recently"
+        ],
+        [
+          "Body Armour",
+          "Life Recovery from Flasks can Overflow Maximum Life"
+        ],
+        [
+          "Charm 1",
+          "Used when you kill a Rare or Unique enemy"
+        ],
+        [
+          "Charm 1",
+          "Recover 61 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 3",
+          "Used when you are affected by a Slow"
+        ],
+        [
+          "Charm 3",
+          "Recover 64 Mana when Used"
+        ],
+        [
+          "Flask 1",
+          "Removes 15% of Life Recovered from Mana when used"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Helmet",
+          "74% increased Glory generation"
+        ],
+        [
+          "Weapon 1",
+          "Spend an Endurance Charge if able when you Slam to Trigger Crater"
+        ]
+      ],
+      "warnings": [
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 2 passives"
+      ],
+      "who": "bear94"
+    },
+    "bear94/base/Uber/None": {
+      "class_name": "Master at Arms",
+      "foe": "Uber",
+      "kind": "base",
+      "level": 94,
+      "locked": [],
+      "main": "ForgeHammerPlayer",
+      "missing": [],
+      "points": [
+        178,
+        8,
+        0,
+        3,
+        31,
+        31,
+        30
+      ],
+      "res": null,
+      "segment": "Impact",
+      "sha": "df5bf1df391f2fddda1f443cb355d11cb8399ef7d7bfb49df611e42bdc3233de",
+      "stats": {
+        "Armour": 1031,
+        "AverageDamage": 16718.061014042534,
+        "ChaosResist": 54,
+        "ColdResist": 75,
+        "Dex": 66,
+        "EnergyShield": 47,
+        "Evasion": 1004,
+        "FireResist": 75,
+        "Int": 87,
+        "Life": 2631,
+        "LifeUnreserved": 2631,
+        "LightningMaximumHitTaken": 10472,
+        "LightningResist": 75,
+        "LightningResistTotal": 85,
+        "Mana": 899,
+        "ManaCost": 270,
+        "ManaRegenRecovery": 36,
+        "ManaUnreserved": 899,
+        "PhysicalMaximumHitTaken": 3555,
+        "ReqDex": 59,
+        "ReqInt": 86,
+        "ReqStr": 147,
+        "Speed": 0.1371177841766077,
+        "Spirit": 100,
+        "SpiritUnreserved": 0,
+        "Str": 168,
+        "TotalDPS": 4676.38070322868
+      },
+      "unparsed": [
+        [
+          "Amulet",
+          "Hits that Freeze targets always inflict Bleeding"
+        ],
+        [
+          "Amulet",
+          "Feral"
+        ],
+        [
+          "Belt",
+          "Gain 6 Rage when any Life Flask effect ends if you have at least 200 Strength"
+        ],
+        [
+          "Belt",
+          "Skills which require Glory generate 12 Glory every"
+        ],
+        [
+          "Belt",
+          "second if you have used a Life Flask Recently"
+        ],
+        [
+          "Body Armour",
+          "Life Recovery from Flasks can Overflow Maximum Life"
+        ],
+        [
+          "Charm 1",
+          "Used when you kill a Rare or Unique enemy"
+        ],
+        [
+          "Charm 1",
+          "Recover 61 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 3",
+          "Used when you are affected by a Slow"
+        ],
+        [
+          "Charm 3",
+          "Recover 64 Mana when Used"
+        ],
+        [
+          "Flask 1",
+          "Removes 15% of Life Recovered from Mana when used"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Helmet",
+          "74% increased Glory generation"
+        ],
+        [
+          "Weapon 1",
+          "Spend an Endurance Charge if able when you Slam to Trigger Crater"
+        ]
+      ],
+      "warnings": [
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 2 passives"
+      ],
+      "who": "bear94"
+    },
+    "bear95/all/Pinnacle/-100": {
+      "class_name": "Master at Arms",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "TriggeredCraterFromEnduranceChargePlayer",
+      "missing": [],
+      "points": [
+        171,
+        8,
+        0,
+        3,
+        31,
+        22,
+        31
+      ],
+      "res": -100,
+      "segment": "Crater",
+      "sha": "9334d93e281885b422225a95479cadb285562d658d980d9d31b39903a03fa45a",
+      "stats": {
+        "Armour": 870,
+        "AverageDamage": 19066.530366208575,
+        "ChaosResist": 67,
+        "ColdResist": 75,
+        "Dex": 56,
+        "EnergyShield": 149,
+        "Evasion": 1290,
+        "FireResist": 75,
+        "Int": 82,
+        "Life": 2588,
+        "LifeUnreserved": 2588,
+        "LightningMaximumHitTaken": 11725,
+        "LightningResist": 75,
+        "LightningResistTotal": 81,
+        "Mana": 893,
+        "ManaCost": 0,
+        "ManaRegenRecovery": 35.7,
+        "ManaUnreserved": 893,
+        "PhysicalMaximumHitTaken": 3367,
+        "ReqDex": 59,
+        "ReqInt": 86,
+        "ReqStr": 157,
+        "Speed": 0,
+        "Spirit": 100,
+        "SpiritUnreserved": 0,
+        "Str": 153,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Amulet",
+          "Hits that Freeze targets always inflict Bleeding"
+        ],
+        [
+          "Amulet",
+          "Feral"
+        ],
+        [
+          "Belt",
+          "Gain 6 Rage when any Life Flask effect ends if you have at least 200 Strength"
+        ],
+        [
+          "Belt",
+          "Skills which require Glory generate 12 Glory every"
+        ],
+        [
+          "Belt",
+          "second if you have used a Life Flask Recently"
+        ],
+        [
+          "Body Armour",
+          "Life Recovery from Flasks can Overflow Maximum Life"
+        ],
+        [
+          "Charm 1",
+          "Used when you kill a Rare or Unique enemy"
+        ],
+        [
+          "Charm 1",
+          "Recover 61 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 3",
+          "Used when you are affected by a Slow"
+        ],
+        [
+          "Flask 1",
+          "Removes 15% of Life Recovered from Mana when used"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Helmet",
+          "74% increased Glory generation"
+        ],
+        [
+          "Weapon 1",
+          "Spend an Endurance Charge if able when you Slam to Trigger Crater"
+        ]
+      ],
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ],
+      "who": "bear95"
+    },
+    "bear95/all/Pinnacle/-200": {
+      "class_name": "Master at Arms",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "TriggeredCraterFromEnduranceChargePlayer",
+      "missing": [],
+      "points": [
+        171,
+        8,
+        0,
+        3,
+        31,
+        22,
+        31
+      ],
+      "res": -200,
+      "segment": "Crater",
+      "sha": "b58f298c07ab4735fefcc5fd2092658f4651eab45cee584d29d2a27d3f0b4167",
+      "stats": {
+        "Armour": 870,
+        "AverageDamage": 28299.829566208577,
+        "ChaosResist": 67,
+        "ColdResist": 75,
+        "Dex": 56,
+        "EnergyShield": 149,
+        "Evasion": 1290,
+        "FireResist": 75,
+        "Int": 82,
+        "Life": 2588,
+        "LifeUnreserved": 2588,
+        "LightningMaximumHitTaken": 11725,
+        "LightningResist": 75,
+        "LightningResistTotal": 81,
+        "Mana": 893,
+        "ManaCost": 0,
+        "ManaRegenRecovery": 35.7,
+        "ManaUnreserved": 893,
+        "PhysicalMaximumHitTaken": 3367,
+        "ReqDex": 59,
+        "ReqInt": 86,
+        "ReqStr": 157,
+        "Speed": 0,
+        "Spirit": 100,
+        "SpiritUnreserved": 0,
+        "Str": 153,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Amulet",
+          "Hits that Freeze targets always inflict Bleeding"
+        ],
+        [
+          "Amulet",
+          "Feral"
+        ],
+        [
+          "Belt",
+          "Gain 6 Rage when any Life Flask effect ends if you have at least 200 Strength"
+        ],
+        [
+          "Belt",
+          "Skills which require Glory generate 12 Glory every"
+        ],
+        [
+          "Belt",
+          "second if you have used a Life Flask Recently"
+        ],
+        [
+          "Body Armour",
+          "Life Recovery from Flasks can Overflow Maximum Life"
+        ],
+        [
+          "Charm 1",
+          "Used when you kill a Rare or Unique enemy"
+        ],
+        [
+          "Charm 1",
+          "Recover 61 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 3",
+          "Used when you are affected by a Slow"
+        ],
+        [
+          "Flask 1",
+          "Removes 15% of Life Recovered from Mana when used"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Helmet",
+          "74% increased Glory generation"
+        ],
+        [
+          "Weapon 1",
+          "Spend an Endurance Charge if able when you Slam to Trigger Crater"
+        ]
+      ],
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ],
+      "who": "bear95"
+    },
+    "bear95/all/Pinnacle/-50": {
+      "class_name": "Master at Arms",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "TriggeredCraterFromEnduranceChargePlayer",
+      "missing": [],
+      "points": [
+        171,
+        8,
+        0,
+        3,
+        31,
+        22,
+        31
+      ],
+      "res": -50,
+      "segment": "Crater",
+      "sha": "80863a37ba9b1152d411f66b20dab6e453a688fd4aad0f32a154c572fc512bda",
+      "stats": {
+        "Armour": 870,
+        "AverageDamage": 14449.88076620858,
+        "ChaosResist": 67,
+        "ColdResist": 75,
+        "Dex": 56,
+        "EnergyShield": 149,
+        "Evasion": 1290,
+        "FireResist": 75,
+        "Int": 82,
+        "Life": 2588,
+        "LifeUnreserved": 2588,
+        "LightningMaximumHitTaken": 11725,
+        "LightningResist": 75,
+        "LightningResistTotal": 81,
+        "Mana": 893,
+        "ManaCost": 0,
+        "ManaRegenRecovery": 35.7,
+        "ManaUnreserved": 893,
+        "PhysicalMaximumHitTaken": 3367,
+        "ReqDex": 59,
+        "ReqInt": 86,
+        "ReqStr": 157,
+        "Speed": 0,
+        "Spirit": 100,
+        "SpiritUnreserved": 0,
+        "Str": 153,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Amulet",
+          "Hits that Freeze targets always inflict Bleeding"
+        ],
+        [
+          "Amulet",
+          "Feral"
+        ],
+        [
+          "Belt",
+          "Gain 6 Rage when any Life Flask effect ends if you have at least 200 Strength"
+        ],
+        [
+          "Belt",
+          "Skills which require Glory generate 12 Glory every"
+        ],
+        [
+          "Belt",
+          "second if you have used a Life Flask Recently"
+        ],
+        [
+          "Body Armour",
+          "Life Recovery from Flasks can Overflow Maximum Life"
+        ],
+        [
+          "Charm 1",
+          "Used when you kill a Rare or Unique enemy"
+        ],
+        [
+          "Charm 1",
+          "Recover 61 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 3",
+          "Used when you are affected by a Slow"
+        ],
+        [
+          "Flask 1",
+          "Removes 15% of Life Recovered from Mana when used"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Helmet",
+          "74% increased Glory generation"
+        ],
+        [
+          "Weapon 1",
+          "Spend an Endurance Charge if able when you Slam to Trigger Crater"
+        ]
+      ],
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ],
+      "who": "bear95"
+    },
+    "bear95/all/Pinnacle/0": {
+      "class_name": "Master at Arms",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "TriggeredCraterFromEnduranceChargePlayer",
+      "missing": [],
+      "points": [
+        171,
+        8,
+        0,
+        3,
+        31,
+        22,
+        31
+      ],
+      "res": 0,
+      "segment": "Crater",
+      "sha": "d4c5d4067799d8cf6ecb8d2c2d81bc246c59c05a07d8f02525425be33920d270",
+      "stats": {
+        "Armour": 870,
+        "AverageDamage": 9833.231166208581,
+        "ChaosResist": 67,
+        "ColdResist": 75,
+        "Dex": 56,
+        "EnergyShield": 149,
+        "Evasion": 1290,
+        "FireResist": 75,
+        "Int": 82,
+        "Life": 2588,
+        "LifeUnreserved": 2588,
+        "LightningMaximumHitTaken": 11725,
+        "LightningResist": 75,
+        "LightningResistTotal": 81,
+        "Mana": 893,
+        "ManaCost": 0,
+        "ManaRegenRecovery": 35.7,
+        "ManaUnreserved": 893,
+        "PhysicalMaximumHitTaken": 3367,
+        "ReqDex": 59,
+        "ReqInt": 86,
+        "ReqStr": 157,
+        "Speed": 0,
+        "Spirit": 100,
+        "SpiritUnreserved": 0,
+        "Str": 153,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Amulet",
+          "Hits that Freeze targets always inflict Bleeding"
+        ],
+        [
+          "Amulet",
+          "Feral"
+        ],
+        [
+          "Belt",
+          "Gain 6 Rage when any Life Flask effect ends if you have at least 200 Strength"
+        ],
+        [
+          "Belt",
+          "Skills which require Glory generate 12 Glory every"
+        ],
+        [
+          "Belt",
+          "second if you have used a Life Flask Recently"
+        ],
+        [
+          "Body Armour",
+          "Life Recovery from Flasks can Overflow Maximum Life"
+        ],
+        [
+          "Charm 1",
+          "Used when you kill a Rare or Unique enemy"
+        ],
+        [
+          "Charm 1",
+          "Recover 61 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 3",
+          "Used when you are affected by a Slow"
+        ],
+        [
+          "Flask 1",
+          "Removes 15% of Life Recovered from Mana when used"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Helmet",
+          "74% increased Glory generation"
+        ],
+        [
+          "Weapon 1",
+          "Spend an Endurance Charge if able when you Slam to Trigger Crater"
+        ]
+      ],
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ],
+      "who": "bear95"
+    },
+    "bear95/all/Pinnacle/50": {
+      "class_name": "Master at Arms",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "TriggeredCraterFromEnduranceChargePlayer",
+      "missing": [],
+      "points": [
+        171,
+        8,
+        0,
+        3,
+        31,
+        22,
+        31
+      ],
+      "res": 50,
+      "segment": "Crater",
+      "sha": "083e885e1f052a94dd633dcc32c447f260707250e128f0dec2d2e2b7353a3370",
+      "stats": {
+        "Armour": 870,
+        "AverageDamage": 8972.13232460858,
+        "ChaosResist": 67,
+        "ColdResist": 75,
+        "Dex": 56,
+        "EnergyShield": 149,
+        "Evasion": 1290,
+        "FireResist": 75,
+        "Int": 82,
+        "Life": 2588,
+        "LifeUnreserved": 2588,
+        "LightningMaximumHitTaken": 11725,
+        "LightningResist": 75,
+        "LightningResistTotal": 81,
+        "Mana": 893,
+        "ManaCost": 0,
+        "ManaRegenRecovery": 35.7,
+        "ManaUnreserved": 893,
+        "PhysicalMaximumHitTaken": 3367,
+        "ReqDex": 59,
+        "ReqInt": 86,
+        "ReqStr": 157,
+        "Speed": 0,
+        "Spirit": 100,
+        "SpiritUnreserved": 0,
+        "Str": 153,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Amulet",
+          "Hits that Freeze targets always inflict Bleeding"
+        ],
+        [
+          "Amulet",
+          "Feral"
+        ],
+        [
+          "Belt",
+          "Gain 6 Rage when any Life Flask effect ends if you have at least 200 Strength"
+        ],
+        [
+          "Belt",
+          "Skills which require Glory generate 12 Glory every"
+        ],
+        [
+          "Belt",
+          "second if you have used a Life Flask Recently"
+        ],
+        [
+          "Body Armour",
+          "Life Recovery from Flasks can Overflow Maximum Life"
+        ],
+        [
+          "Charm 1",
+          "Used when you kill a Rare or Unique enemy"
+        ],
+        [
+          "Charm 1",
+          "Recover 61 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 3",
+          "Used when you are affected by a Slow"
+        ],
+        [
+          "Flask 1",
+          "Removes 15% of Life Recovered from Mana when used"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Helmet",
+          "74% increased Glory generation"
+        ],
+        [
+          "Weapon 1",
+          "Spend an Endurance Charge if able when you Slam to Trigger Crater"
+        ]
+      ],
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ],
+      "who": "bear95"
+    },
+    "bear95/base/Pinnacle/None": {
+      "class_name": "Master at Arms",
+      "foe": "Pinnacle",
+      "kind": "base",
+      "level": 95,
+      "locked": [],
+      "main": "TriggeredCraterFromEnduranceChargePlayer",
+      "missing": [],
+      "points": [
+        171,
+        8,
+        0,
+        3,
+        31,
+        22,
+        31
+      ],
+      "res": null,
+      "segment": "Crater",
+      "sha": "7574126d9c72844e047e77988d6c5faca3ed4114624f20077933819de00ec773",
+      "stats": {
+        "Armour": 870,
+        "AverageDamage": 8972.13232460858,
+        "ChaosResist": 67,
+        "ColdResist": 75,
+        "Dex": 56,
+        "EnergyShield": 149,
+        "Evasion": 1290,
+        "FireResist": 75,
+        "Int": 82,
+        "Life": 2588,
+        "LifeUnreserved": 2588,
+        "LightningMaximumHitTaken": 11725,
+        "LightningResist": 75,
+        "LightningResistTotal": 81,
+        "Mana": 893,
+        "ManaCost": 0,
+        "ManaRegenRecovery": 35.7,
+        "ManaUnreserved": 893,
+        "PhysicalMaximumHitTaken": 3367,
+        "ReqDex": 59,
+        "ReqInt": 86,
+        "ReqStr": 157,
+        "Speed": 0,
+        "Spirit": 100,
+        "SpiritUnreserved": 0,
+        "Str": 153,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Amulet",
+          "Hits that Freeze targets always inflict Bleeding"
+        ],
+        [
+          "Amulet",
+          "Feral"
+        ],
+        [
+          "Belt",
+          "Gain 6 Rage when any Life Flask effect ends if you have at least 200 Strength"
+        ],
+        [
+          "Belt",
+          "Skills which require Glory generate 12 Glory every"
+        ],
+        [
+          "Belt",
+          "second if you have used a Life Flask Recently"
+        ],
+        [
+          "Body Armour",
+          "Life Recovery from Flasks can Overflow Maximum Life"
+        ],
+        [
+          "Charm 1",
+          "Used when you kill a Rare or Unique enemy"
+        ],
+        [
+          "Charm 1",
+          "Recover 61 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 3",
+          "Used when you are affected by a Slow"
+        ],
+        [
+          "Flask 1",
+          "Removes 15% of Life Recovered from Mana when used"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Helmet",
+          "74% increased Glory generation"
+        ],
+        [
+          "Weapon 1",
+          "Spend an Endurance Charge if able when you Slam to Trigger Crater"
+        ]
+      ],
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ],
+      "who": "bear95"
+    },
+    "bear95/base/Uber/None": {
+      "class_name": "Master at Arms",
+      "foe": "Uber",
+      "kind": "base",
+      "level": 95,
+      "locked": [],
+      "main": "TriggeredCraterFromEnduranceChargePlayer",
+      "missing": [],
+      "points": [
+        171,
+        8,
+        0,
+        3,
+        31,
+        22,
+        31
+      ],
+      "res": null,
+      "segment": "Crater",
+      "sha": "92b7b2358ebbc07f9b6f3d47c87a875f4b3b32b65b0fedb2e055b9c00b38480f",
+      "stats": {
+        "Armour": 870,
+        "AverageDamage": 2764.28322355486,
+        "ChaosResist": 67,
+        "ColdResist": 75,
+        "Dex": 56,
+        "EnergyShield": 149,
+        "Evasion": 1290,
+        "FireResist": 75,
+        "Int": 82,
+        "Life": 2588,
+        "LifeUnreserved": 2588,
+        "LightningMaximumHitTaken": 9949,
+        "LightningResist": 75,
+        "LightningResistTotal": 81,
+        "Mana": 893,
+        "ManaCost": 0,
+        "ManaRegenRecovery": 35.7,
+        "ManaUnreserved": 893,
+        "PhysicalMaximumHitTaken": 3367,
+        "ReqDex": 59,
+        "ReqInt": 86,
+        "ReqStr": 157,
+        "Speed": 0,
+        "Spirit": 100,
+        "SpiritUnreserved": 0,
+        "Str": 153,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Amulet",
+          "Hits that Freeze targets always inflict Bleeding"
+        ],
+        [
+          "Amulet",
+          "Feral"
+        ],
+        [
+          "Belt",
+          "Gain 6 Rage when any Life Flask effect ends if you have at least 200 Strength"
+        ],
+        [
+          "Belt",
+          "Skills which require Glory generate 12 Glory every"
+        ],
+        [
+          "Belt",
+          "second if you have used a Life Flask Recently"
+        ],
+        [
+          "Body Armour",
+          "Life Recovery from Flasks can Overflow Maximum Life"
+        ],
+        [
+          "Charm 1",
+          "Used when you kill a Rare or Unique enemy"
+        ],
+        [
+          "Charm 1",
+          "Recover 61 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 3",
+          "Used when you are affected by a Slow"
+        ],
+        [
+          "Flask 1",
+          "Removes 15% of Life Recovered from Mana when used"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Helmet",
+          "74% increased Glory generation"
+        ],
+        [
+          "Weapon 1",
+          "Spend an Endurance Charge if able when you Slam to Trigger Crater"
+        ]
+      ],
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ],
+      "who": "bear95"
+    },
+    "bear95/lightning/Pinnacle/-100": {
+      "class_name": "Master at Arms",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "TriggeredCraterFromEnduranceChargePlayer",
+      "missing": [],
+      "points": [
+        171,
+        8,
+        0,
+        3,
+        31,
+        22,
+        31
+      ],
+      "res": -100,
+      "segment": "Crater",
+      "sha": "bd38e3ca43834edfda084ab49da4c98aa087d233cb51a099ebd664d57fc0a473",
+      "stats": {
+        "Armour": 870,
+        "AverageDamage": 8972.13232460858,
+        "ChaosResist": 67,
+        "ColdResist": 75,
+        "Dex": 56,
+        "EnergyShield": 149,
+        "Evasion": 1290,
+        "FireResist": 75,
+        "Int": 82,
+        "Life": 2588,
+        "LifeUnreserved": 2588,
+        "LightningMaximumHitTaken": 11725,
+        "LightningResist": 75,
+        "LightningResistTotal": 81,
+        "Mana": 893,
+        "ManaCost": 0,
+        "ManaRegenRecovery": 35.7,
+        "ManaUnreserved": 893,
+        "PhysicalMaximumHitTaken": 3367,
+        "ReqDex": 59,
+        "ReqInt": 86,
+        "ReqStr": 157,
+        "Speed": 0,
+        "Spirit": 100,
+        "SpiritUnreserved": 0,
+        "Str": 153,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Amulet",
+          "Hits that Freeze targets always inflict Bleeding"
+        ],
+        [
+          "Amulet",
+          "Feral"
+        ],
+        [
+          "Belt",
+          "Gain 6 Rage when any Life Flask effect ends if you have at least 200 Strength"
+        ],
+        [
+          "Belt",
+          "Skills which require Glory generate 12 Glory every"
+        ],
+        [
+          "Belt",
+          "second if you have used a Life Flask Recently"
+        ],
+        [
+          "Body Armour",
+          "Life Recovery from Flasks can Overflow Maximum Life"
+        ],
+        [
+          "Charm 1",
+          "Used when you kill a Rare or Unique enemy"
+        ],
+        [
+          "Charm 1",
+          "Recover 61 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 3",
+          "Used when you are affected by a Slow"
+        ],
+        [
+          "Flask 1",
+          "Removes 15% of Life Recovered from Mana when used"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Helmet",
+          "74% increased Glory generation"
+        ],
+        [
+          "Weapon 1",
+          "Spend an Endurance Charge if able when you Slam to Trigger Crater"
+        ]
+      ],
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ],
+      "who": "bear95"
+    },
+    "bear95/lightning/Pinnacle/-200": {
+      "class_name": "Master at Arms",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "TriggeredCraterFromEnduranceChargePlayer",
+      "missing": [],
+      "points": [
+        171,
+        8,
+        0,
+        3,
+        31,
+        22,
+        31
+      ],
+      "res": -200,
+      "segment": "Crater",
+      "sha": "aa7c14e363af622f4e59d3d01b9f4a1c75ee857e757a0389eb8d967630b59209",
+      "stats": {
+        "Armour": 870,
+        "AverageDamage": 8972.13232460858,
+        "ChaosResist": 67,
+        "ColdResist": 75,
+        "Dex": 56,
+        "EnergyShield": 149,
+        "Evasion": 1290,
+        "FireResist": 75,
+        "Int": 82,
+        "Life": 2588,
+        "LifeUnreserved": 2588,
+        "LightningMaximumHitTaken": 11725,
+        "LightningResist": 75,
+        "LightningResistTotal": 81,
+        "Mana": 893,
+        "ManaCost": 0,
+        "ManaRegenRecovery": 35.7,
+        "ManaUnreserved": 893,
+        "PhysicalMaximumHitTaken": 3367,
+        "ReqDex": 59,
+        "ReqInt": 86,
+        "ReqStr": 157,
+        "Speed": 0,
+        "Spirit": 100,
+        "SpiritUnreserved": 0,
+        "Str": 153,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Amulet",
+          "Hits that Freeze targets always inflict Bleeding"
+        ],
+        [
+          "Amulet",
+          "Feral"
+        ],
+        [
+          "Belt",
+          "Gain 6 Rage when any Life Flask effect ends if you have at least 200 Strength"
+        ],
+        [
+          "Belt",
+          "Skills which require Glory generate 12 Glory every"
+        ],
+        [
+          "Belt",
+          "second if you have used a Life Flask Recently"
+        ],
+        [
+          "Body Armour",
+          "Life Recovery from Flasks can Overflow Maximum Life"
+        ],
+        [
+          "Charm 1",
+          "Used when you kill a Rare or Unique enemy"
+        ],
+        [
+          "Charm 1",
+          "Recover 61 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 3",
+          "Used when you are affected by a Slow"
+        ],
+        [
+          "Flask 1",
+          "Removes 15% of Life Recovered from Mana when used"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Helmet",
+          "74% increased Glory generation"
+        ],
+        [
+          "Weapon 1",
+          "Spend an Endurance Charge if able when you Slam to Trigger Crater"
+        ]
+      ],
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ],
+      "who": "bear95"
+    },
+    "bear95/lightning/Pinnacle/-50": {
+      "class_name": "Master at Arms",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "TriggeredCraterFromEnduranceChargePlayer",
+      "missing": [],
+      "points": [
+        171,
+        8,
+        0,
+        3,
+        31,
+        22,
+        31
+      ],
+      "res": -50,
+      "segment": "Crater",
+      "sha": "d236de25e6288bcf35d3d501d1af35cacbd2aabe967bd88c9c15902b0866bee6",
+      "stats": {
+        "Armour": 870,
+        "AverageDamage": 8972.13232460858,
+        "ChaosResist": 67,
+        "ColdResist": 75,
+        "Dex": 56,
+        "EnergyShield": 149,
+        "Evasion": 1290,
+        "FireResist": 75,
+        "Int": 82,
+        "Life": 2588,
+        "LifeUnreserved": 2588,
+        "LightningMaximumHitTaken": 11725,
+        "LightningResist": 75,
+        "LightningResistTotal": 81,
+        "Mana": 893,
+        "ManaCost": 0,
+        "ManaRegenRecovery": 35.7,
+        "ManaUnreserved": 893,
+        "PhysicalMaximumHitTaken": 3367,
+        "ReqDex": 59,
+        "ReqInt": 86,
+        "ReqStr": 157,
+        "Speed": 0,
+        "Spirit": 100,
+        "SpiritUnreserved": 0,
+        "Str": 153,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Amulet",
+          "Hits that Freeze targets always inflict Bleeding"
+        ],
+        [
+          "Amulet",
+          "Feral"
+        ],
+        [
+          "Belt",
+          "Gain 6 Rage when any Life Flask effect ends if you have at least 200 Strength"
+        ],
+        [
+          "Belt",
+          "Skills which require Glory generate 12 Glory every"
+        ],
+        [
+          "Belt",
+          "second if you have used a Life Flask Recently"
+        ],
+        [
+          "Body Armour",
+          "Life Recovery from Flasks can Overflow Maximum Life"
+        ],
+        [
+          "Charm 1",
+          "Used when you kill a Rare or Unique enemy"
+        ],
+        [
+          "Charm 1",
+          "Recover 61 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 3",
+          "Used when you are affected by a Slow"
+        ],
+        [
+          "Flask 1",
+          "Removes 15% of Life Recovered from Mana when used"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Helmet",
+          "74% increased Glory generation"
+        ],
+        [
+          "Weapon 1",
+          "Spend an Endurance Charge if able when you Slam to Trigger Crater"
+        ]
+      ],
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ],
+      "who": "bear95"
+    },
+    "bear95/lightning/Pinnacle/0": {
+      "class_name": "Master at Arms",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "TriggeredCraterFromEnduranceChargePlayer",
+      "missing": [],
+      "points": [
+        171,
+        8,
+        0,
+        3,
+        31,
+        22,
+        31
+      ],
+      "res": 0,
+      "segment": "Crater",
+      "sha": "bc37cdf261e27671e577ec77ff83600b90195cd48987d41db4b78df23ca83cd8",
+      "stats": {
+        "Armour": 870,
+        "AverageDamage": 8972.13232460858,
+        "ChaosResist": 67,
+        "ColdResist": 75,
+        "Dex": 56,
+        "EnergyShield": 149,
+        "Evasion": 1290,
+        "FireResist": 75,
+        "Int": 82,
+        "Life": 2588,
+        "LifeUnreserved": 2588,
+        "LightningMaximumHitTaken": 11725,
+        "LightningResist": 75,
+        "LightningResistTotal": 81,
+        "Mana": 893,
+        "ManaCost": 0,
+        "ManaRegenRecovery": 35.7,
+        "ManaUnreserved": 893,
+        "PhysicalMaximumHitTaken": 3367,
+        "ReqDex": 59,
+        "ReqInt": 86,
+        "ReqStr": 157,
+        "Speed": 0,
+        "Spirit": 100,
+        "SpiritUnreserved": 0,
+        "Str": 153,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Amulet",
+          "Hits that Freeze targets always inflict Bleeding"
+        ],
+        [
+          "Amulet",
+          "Feral"
+        ],
+        [
+          "Belt",
+          "Gain 6 Rage when any Life Flask effect ends if you have at least 200 Strength"
+        ],
+        [
+          "Belt",
+          "Skills which require Glory generate 12 Glory every"
+        ],
+        [
+          "Belt",
+          "second if you have used a Life Flask Recently"
+        ],
+        [
+          "Body Armour",
+          "Life Recovery from Flasks can Overflow Maximum Life"
+        ],
+        [
+          "Charm 1",
+          "Used when you kill a Rare or Unique enemy"
+        ],
+        [
+          "Charm 1",
+          "Recover 61 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 3",
+          "Used when you are affected by a Slow"
+        ],
+        [
+          "Flask 1",
+          "Removes 15% of Life Recovered from Mana when used"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Helmet",
+          "74% increased Glory generation"
+        ],
+        [
+          "Weapon 1",
+          "Spend an Endurance Charge if able when you Slam to Trigger Crater"
+        ]
+      ],
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ],
+      "who": "bear95"
+    },
+    "bear95/lightning/Pinnacle/50": {
+      "class_name": "Master at Arms",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "TriggeredCraterFromEnduranceChargePlayer",
+      "missing": [],
+      "points": [
+        171,
+        8,
+        0,
+        3,
+        31,
+        22,
+        31
+      ],
+      "res": 50,
+      "segment": "Crater",
+      "sha": "d75816220eecee265ad5ddffeace66d39bc62029cdb971ad530165531aee1e64",
+      "stats": {
+        "Armour": 870,
+        "AverageDamage": 8972.13232460858,
+        "ChaosResist": 67,
+        "ColdResist": 75,
+        "Dex": 56,
+        "EnergyShield": 149,
+        "Evasion": 1290,
+        "FireResist": 75,
+        "Int": 82,
+        "Life": 2588,
+        "LifeUnreserved": 2588,
+        "LightningMaximumHitTaken": 11725,
+        "LightningResist": 75,
+        "LightningResistTotal": 81,
+        "Mana": 893,
+        "ManaCost": 0,
+        "ManaRegenRecovery": 35.7,
+        "ManaUnreserved": 893,
+        "PhysicalMaximumHitTaken": 3367,
+        "ReqDex": 59,
+        "ReqInt": 86,
+        "ReqStr": 157,
+        "Speed": 0,
+        "Spirit": 100,
+        "SpiritUnreserved": 0,
+        "Str": 153,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Amulet",
+          "Hits that Freeze targets always inflict Bleeding"
+        ],
+        [
+          "Amulet",
+          "Feral"
+        ],
+        [
+          "Belt",
+          "Gain 6 Rage when any Life Flask effect ends if you have at least 200 Strength"
+        ],
+        [
+          "Belt",
+          "Skills which require Glory generate 12 Glory every"
+        ],
+        [
+          "Belt",
+          "second if you have used a Life Flask Recently"
+        ],
+        [
+          "Body Armour",
+          "Life Recovery from Flasks can Overflow Maximum Life"
+        ],
+        [
+          "Charm 1",
+          "Used when you kill a Rare or Unique enemy"
+        ],
+        [
+          "Charm 1",
+          "Recover 61 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 3",
+          "Used when you are affected by a Slow"
+        ],
+        [
+          "Flask 1",
+          "Removes 15% of Life Recovered from Mana when used"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Helmet",
+          "74% increased Glory generation"
+        ],
+        [
+          "Weapon 1",
+          "Spend an Endurance Charge if able when you Slam to Trigger Crater"
+        ]
+      ],
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ],
+      "who": "bear95"
+    },
+    "disc_base/all/Pinnacle/-100": {
+      "class_name": "Disciple of Varashta",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "ArcPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -100,
+      "segment": "Arc",
+      "sha": "727916b7cb4367360cb0e47061d3e9a986a4a8460dd6cfc86b387b954b399911",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 70126.19750000001,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 7530,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 358,
+        "Life": 2428,
+        "LifeUnreserved": 2428,
+        "LightningMaximumHitTaken": 44000,
+        "LightningResist": 75,
+        "LightningResistTotal": 132,
+        "Mana": 2362,
+        "ManaCost": 203,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "PhysicalMaximumHitTaken": 10602,
+        "ProjectileCount": 1,
+        "ReqDex": 10,
+        "ReqInt": 147,
+        "ReqStr": 10,
+        "Speed": 1.6363636363636362,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "Str": 68,
+        "TotalDPS": 114751.95954545455
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "disc_base"
+    },
+    "disc_base/all/Pinnacle/-200": {
+      "class_name": "Disciple of Varashta",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "ArcPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -200,
+      "segment": "Arc",
+      "sha": "8980824ab76ee8adbf9032cc4be864ef1fa24863d6a4a954575acfa316a0d1ec",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 105189.29625,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 7530,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 358,
+        "Life": 2428,
+        "LifeUnreserved": 2428,
+        "LightningMaximumHitTaken": 44000,
+        "LightningResist": 75,
+        "LightningResistTotal": 132,
+        "Mana": 2362,
+        "ManaCost": 203,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "PhysicalMaximumHitTaken": 10602,
+        "ProjectileCount": 1,
+        "ReqDex": 10,
+        "ReqInt": 147,
+        "ReqStr": 10,
+        "Speed": 1.6363636363636362,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "Str": 68,
+        "TotalDPS": 172127.9393181818
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "disc_base"
+    },
+    "disc_base/all/Pinnacle/-50": {
+      "class_name": "Disciple of Varashta",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "ArcPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -50,
+      "segment": "Arc",
+      "sha": "2f4d11f19c78f32a4137f35d2a411cf9e3afb11a6ff1f753dfd500d4ab9ad0f7",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 52594.648125,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 7530,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 358,
+        "Life": 2428,
+        "LifeUnreserved": 2428,
+        "LightningMaximumHitTaken": 44000,
+        "LightningResist": 75,
+        "LightningResistTotal": 132,
+        "Mana": 2362,
+        "ManaCost": 203,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "PhysicalMaximumHitTaken": 10602,
+        "ProjectileCount": 1,
+        "ReqDex": 10,
+        "ReqInt": 147,
+        "ReqStr": 10,
+        "Speed": 1.6363636363636362,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "Str": 68,
+        "TotalDPS": 86063.9696590909
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "disc_base"
+    },
+    "disc_base/all/Pinnacle/0": {
+      "class_name": "Disciple of Varashta",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "ArcPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": 0,
+      "segment": "Arc",
+      "sha": "1960fa65829c1bc878473fd6dfe418755a30b40fb163ad037b4583c94caf49f2",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 35063.098750000005,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 7530,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 358,
+        "Life": 2428,
+        "LifeUnreserved": 2428,
+        "LightningMaximumHitTaken": 44000,
+        "LightningResist": 75,
+        "LightningResistTotal": 132,
+        "Mana": 2362,
+        "ManaCost": 203,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "PhysicalMaximumHitTaken": 10602,
+        "ProjectileCount": 1,
+        "ReqDex": 10,
+        "ReqInt": 147,
+        "ReqStr": 10,
+        "Speed": 1.6363636363636362,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "Str": 68,
+        "TotalDPS": 57375.979772727274
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "disc_base"
+    },
+    "disc_base/all/Pinnacle/50": {
+      "class_name": "Disciple of Varashta",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "ArcPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": 50,
+      "segment": "Arc",
+      "sha": "6f0d2c7fb67065fe4a80c81b2af6b756235d1fbc2d6efb0ac54424b62c464b3f",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 17531.549375000002,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 7530,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 358,
+        "Life": 2428,
+        "LifeUnreserved": 2428,
+        "LightningMaximumHitTaken": 44000,
+        "LightningResist": 75,
+        "LightningResistTotal": 132,
+        "Mana": 2362,
+        "ManaCost": 203,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "PhysicalMaximumHitTaken": 10602,
+        "ProjectileCount": 1,
+        "ReqDex": 10,
+        "ReqInt": 147,
+        "ReqStr": 10,
+        "Speed": 1.6363636363636362,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "Str": 68,
+        "TotalDPS": 28687.989886363637
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "disc_base"
+    },
+    "disc_base/base/Pinnacle/None": {
+      "class_name": "Disciple of Varashta",
+      "foe": "Pinnacle",
+      "kind": "base",
+      "level": 95,
+      "locked": [],
+      "main": "ArcPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": null,
+      "segment": "Arc",
+      "sha": "b438b01d704165ae77436632546f77a4d31489a5fea7fc9baf4f92e816d46e49",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 17531.549375000002,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 7530,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 358,
+        "Life": 2428,
+        "LifeUnreserved": 2428,
+        "LightningMaximumHitTaken": 44000,
+        "LightningResist": 75,
+        "LightningResistTotal": 132,
+        "Mana": 2362,
+        "ManaCost": 203,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "PhysicalMaximumHitTaken": 10602,
+        "ProjectileCount": 1,
+        "ReqDex": 10,
+        "ReqInt": 147,
+        "ReqStr": 10,
+        "Speed": 1.6363636363636362,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "Str": 68,
+        "TotalDPS": 28687.989886363637
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "disc_base"
+    },
+    "disc_base/base/Uber/None": {
+      "class_name": "Disciple of Varashta",
+      "foe": "Uber",
+      "kind": "base",
+      "level": 95,
+      "locked": [],
+      "main": "ArcPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": null,
+      "segment": "Arc",
+      "sha": "cf37053e2d0f4cc660d51f299a9ca7949ee9ade7e156226d071966ea90cf1bd7",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 5259.464812499999,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 7530,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 358,
+        "Life": 2428,
+        "LifeUnreserved": 2428,
+        "LightningMaximumHitTaken": 37333,
+        "LightningResist": 75,
+        "LightningResistTotal": 132,
+        "Mana": 2362,
+        "ManaCost": 203,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "PhysicalMaximumHitTaken": 10602,
+        "ProjectileCount": 1,
+        "ReqDex": 10,
+        "ReqInt": 147,
+        "ReqStr": 10,
+        "Speed": 1.6363636363636362,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "Str": 68,
+        "TotalDPS": 8606.396965909089
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "disc_base"
+    },
+    "disc_base/lightning/Pinnacle/-100": {
+      "class_name": "Disciple of Varashta",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "ArcPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -100,
+      "segment": "Arc",
+      "sha": "32e70c37334120edf79ed3acd4912479fa406acda755002c88fb018bcd48b6f3",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 70126.19750000001,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 7530,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 358,
+        "Life": 2428,
+        "LifeUnreserved": 2428,
+        "LightningMaximumHitTaken": 44000,
+        "LightningResist": 75,
+        "LightningResistTotal": 132,
+        "Mana": 2362,
+        "ManaCost": 203,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "PhysicalMaximumHitTaken": 10602,
+        "ProjectileCount": 1,
+        "ReqDex": 10,
+        "ReqInt": 147,
+        "ReqStr": 10,
+        "Speed": 1.6363636363636362,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "Str": 68,
+        "TotalDPS": 114751.95954545455
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "disc_base"
+    },
+    "disc_base/lightning/Pinnacle/-200": {
+      "class_name": "Disciple of Varashta",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "ArcPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -200,
+      "segment": "Arc",
+      "sha": "8661814ac716ac8440b6f74660908009fca2081d947a42ca56a6013065149ffa",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 105189.29625,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 7530,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 358,
+        "Life": 2428,
+        "LifeUnreserved": 2428,
+        "LightningMaximumHitTaken": 44000,
+        "LightningResist": 75,
+        "LightningResistTotal": 132,
+        "Mana": 2362,
+        "ManaCost": 203,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "PhysicalMaximumHitTaken": 10602,
+        "ProjectileCount": 1,
+        "ReqDex": 10,
+        "ReqInt": 147,
+        "ReqStr": 10,
+        "Speed": 1.6363636363636362,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "Str": 68,
+        "TotalDPS": 172127.9393181818
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "disc_base"
+    },
+    "disc_base/lightning/Pinnacle/-50": {
+      "class_name": "Disciple of Varashta",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "ArcPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -50,
+      "segment": "Arc",
+      "sha": "e4bc405414ba6d613c2df6a16bda308fb82bc19c11ff94e15dea6fb3cdd0bc77",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 52594.648125,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 7530,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 358,
+        "Life": 2428,
+        "LifeUnreserved": 2428,
+        "LightningMaximumHitTaken": 44000,
+        "LightningResist": 75,
+        "LightningResistTotal": 132,
+        "Mana": 2362,
+        "ManaCost": 203,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "PhysicalMaximumHitTaken": 10602,
+        "ProjectileCount": 1,
+        "ReqDex": 10,
+        "ReqInt": 147,
+        "ReqStr": 10,
+        "Speed": 1.6363636363636362,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "Str": 68,
+        "TotalDPS": 86063.9696590909
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "disc_base"
+    },
+    "disc_base/lightning/Pinnacle/0": {
+      "class_name": "Disciple of Varashta",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "ArcPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": 0,
+      "segment": "Arc",
+      "sha": "34b7e82bb290a914b145afbe685b6402f1e34b0fb91508e13634bf54494cd91b",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 35063.098750000005,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 7530,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 358,
+        "Life": 2428,
+        "LifeUnreserved": 2428,
+        "LightningMaximumHitTaken": 44000,
+        "LightningResist": 75,
+        "LightningResistTotal": 132,
+        "Mana": 2362,
+        "ManaCost": 203,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "PhysicalMaximumHitTaken": 10602,
+        "ProjectileCount": 1,
+        "ReqDex": 10,
+        "ReqInt": 147,
+        "ReqStr": 10,
+        "Speed": 1.6363636363636362,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "Str": 68,
+        "TotalDPS": 57375.979772727274
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "disc_base"
+    },
+    "disc_base/lightning/Pinnacle/50": {
+      "class_name": "Disciple of Varashta",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "ArcPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": 50,
+      "segment": "Arc",
+      "sha": "d23f30c6b24b188f9b3b04f548193a041bfad80ba4f02b70665f9c5f2d8484d5",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 17531.549375000002,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 7530,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 358,
+        "Life": 2428,
+        "LifeUnreserved": 2428,
+        "LightningMaximumHitTaken": 44000,
+        "LightningResist": 75,
+        "LightningResistTotal": 132,
+        "Mana": 2362,
+        "ManaCost": 203,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "PhysicalMaximumHitTaken": 10602,
+        "ProjectileCount": 1,
+        "ReqDex": 10,
+        "ReqInt": 147,
+        "ReqStr": 10,
+        "Speed": 1.6363636363636362,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "Str": 68,
+        "TotalDPS": 28687.989886363637
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "disc_base"
+    },
+    "geyser/all/Pinnacle/-100": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "GeyserPlayer",
+      "missing": [],
+      "points": [
+        119,
+        8,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "res": -100,
+      "segment": "Pulse",
+      "sha": "7ac7ebf29fca2738e0c4ffb7b789e410616b45729ae45a51a056eaa9ad9fc206",
+      "stats": {
+        "Armour": 213,
+        "AverageDamage": 89696.354,
+        "ChaosResist": 31,
+        "ColdResist": 75,
+        "Dex": 35,
+        "EnergyShield": 0,
+        "Evasion": 207,
+        "FireResist": 75,
+        "Int": 294,
+        "Life": 1465,
+        "LifeUnreserved": 981,
+        "LightningMaximumHitTaken": 19333,
+        "LightningResist": 67,
+        "LightningResistTotal": 67,
+        "Mana": 5554,
+        "ManaCost": 1184,
+        "ManaRegenRecovery": 246.6,
+        "ManaUnreserved": 5554,
+        "PhysicalMaximumHitTaken": 7481,
+        "ReqDex": 20,
+        "ReqInt": 157,
+        "ReqStr": 38,
+        "Speed": 1.7374999999999998,
+        "Spirit": 337,
+        "SpiritUnreserved": -11,
+        "Str": 72,
+        "TotalDPS": 155847.415075
+      },
+      "unparsed": [
+        [
+          "Belt",
+          "Trigger Geyser Skill when you use a Flask"
+        ],
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 1",
+          "Recover 43 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Poisoned"
+        ],
+        [
+          "Charm 2",
+          "Recover Life equal to 58% of Mana Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 2",
+          "Recover Mana equal to 20% of Life Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (3 enabled, 2 available).",
+        "Your unreserved Spirit is negative"
+      ],
+      "who": "geyser"
+    },
+    "geyser/all/Pinnacle/-200": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "GeyserPlayer",
+      "missing": [],
+      "points": [
+        119,
+        8,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "res": -200,
+      "segment": "Pulse",
+      "sha": "3d1cea628288eb58b15201ba5400c1da501c00d89c4ed4b40fb71cddf999aa97",
+      "stats": {
+        "Armour": 213,
+        "AverageDamage": 134544.53100000002,
+        "ChaosResist": 31,
+        "ColdResist": 75,
+        "Dex": 35,
+        "EnergyShield": 0,
+        "Evasion": 207,
+        "FireResist": 75,
+        "Int": 294,
+        "Life": 1465,
+        "LifeUnreserved": 981,
+        "LightningMaximumHitTaken": 19333,
+        "LightningResist": 67,
+        "LightningResistTotal": 67,
+        "Mana": 5554,
+        "ManaCost": 1184,
+        "ManaRegenRecovery": 246.6,
+        "ManaUnreserved": 5554,
+        "PhysicalMaximumHitTaken": 7481,
+        "ReqDex": 20,
+        "ReqInt": 157,
+        "ReqStr": 38,
+        "Speed": 1.7374999999999998,
+        "Spirit": 337,
+        "SpiritUnreserved": -11,
+        "Str": 72,
+        "TotalDPS": 233771.1226125
+      },
+      "unparsed": [
+        [
+          "Belt",
+          "Trigger Geyser Skill when you use a Flask"
+        ],
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 1",
+          "Recover 43 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Poisoned"
+        ],
+        [
+          "Charm 2",
+          "Recover Life equal to 58% of Mana Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 2",
+          "Recover Mana equal to 20% of Life Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (3 enabled, 2 available).",
+        "Your unreserved Spirit is negative"
+      ],
+      "who": "geyser"
+    },
+    "geyser/all/Pinnacle/-50": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "GeyserPlayer",
+      "missing": [],
+      "points": [
+        119,
+        8,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "res": -50,
+      "segment": "Pulse",
+      "sha": "dc002008af68e602476582b45bb0ce108ebb84d4807876c717011c647886c63d",
+      "stats": {
+        "Armour": 213,
+        "AverageDamage": 67272.26550000001,
+        "ChaosResist": 31,
+        "ColdResist": 75,
+        "Dex": 35,
+        "EnergyShield": 0,
+        "Evasion": 207,
+        "FireResist": 75,
+        "Int": 294,
+        "Life": 1465,
+        "LifeUnreserved": 981,
+        "LightningMaximumHitTaken": 19333,
+        "LightningResist": 67,
+        "LightningResistTotal": 67,
+        "Mana": 5554,
+        "ManaCost": 1184,
+        "ManaRegenRecovery": 246.6,
+        "ManaUnreserved": 5554,
+        "PhysicalMaximumHitTaken": 7481,
+        "ReqDex": 20,
+        "ReqInt": 157,
+        "ReqStr": 38,
+        "Speed": 1.7374999999999998,
+        "Spirit": 337,
+        "SpiritUnreserved": -11,
+        "Str": 72,
+        "TotalDPS": 116885.56130625
+      },
+      "unparsed": [
+        [
+          "Belt",
+          "Trigger Geyser Skill when you use a Flask"
+        ],
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 1",
+          "Recover 43 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Poisoned"
+        ],
+        [
+          "Charm 2",
+          "Recover Life equal to 58% of Mana Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 2",
+          "Recover Mana equal to 20% of Life Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (3 enabled, 2 available).",
+        "Your unreserved Spirit is negative"
+      ],
+      "who": "geyser"
+    },
+    "geyser/all/Pinnacle/0": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "GeyserPlayer",
+      "missing": [],
+      "points": [
+        119,
+        8,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "res": 0,
+      "segment": "Pulse",
+      "sha": "3db30789d8e3f62c332c41ca8b8f7a61e01fb32a06e933034048352769d9710e",
+      "stats": {
+        "Armour": 213,
+        "AverageDamage": 44848.177,
+        "ChaosResist": 31,
+        "ColdResist": 75,
+        "Dex": 35,
+        "EnergyShield": 0,
+        "Evasion": 207,
+        "FireResist": 75,
+        "Int": 294,
+        "Life": 1465,
+        "LifeUnreserved": 981,
+        "LightningMaximumHitTaken": 19333,
+        "LightningResist": 67,
+        "LightningResistTotal": 67,
+        "Mana": 5554,
+        "ManaCost": 1184,
+        "ManaRegenRecovery": 246.6,
+        "ManaUnreserved": 5554,
+        "PhysicalMaximumHitTaken": 7481,
+        "ReqDex": 20,
+        "ReqInt": 157,
+        "ReqStr": 38,
+        "Speed": 1.7374999999999998,
+        "Spirit": 337,
+        "SpiritUnreserved": -11,
+        "Str": 72,
+        "TotalDPS": 77923.7075375
+      },
+      "unparsed": [
+        [
+          "Belt",
+          "Trigger Geyser Skill when you use a Flask"
+        ],
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 1",
+          "Recover 43 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Poisoned"
+        ],
+        [
+          "Charm 2",
+          "Recover Life equal to 58% of Mana Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 2",
+          "Recover Mana equal to 20% of Life Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (3 enabled, 2 available).",
+        "Your unreserved Spirit is negative"
+      ],
+      "who": "geyser"
+    },
+    "geyser/all/Pinnacle/50": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "GeyserPlayer",
+      "missing": [],
+      "points": [
+        119,
+        8,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "res": 50,
+      "segment": "Pulse",
+      "sha": "1acc457c078d029b4069e270687e95e88788292860a4a87002b256ed4c65c6b2",
+      "stats": {
+        "Armour": 213,
+        "AverageDamage": 22424.0885,
+        "ChaosResist": 31,
+        "ColdResist": 75,
+        "Dex": 35,
+        "EnergyShield": 0,
+        "Evasion": 207,
+        "FireResist": 75,
+        "Int": 294,
+        "Life": 1465,
+        "LifeUnreserved": 981,
+        "LightningMaximumHitTaken": 19333,
+        "LightningResist": 67,
+        "LightningResistTotal": 67,
+        "Mana": 5554,
+        "ManaCost": 1184,
+        "ManaRegenRecovery": 246.6,
+        "ManaUnreserved": 5554,
+        "PhysicalMaximumHitTaken": 7481,
+        "ReqDex": 20,
+        "ReqInt": 157,
+        "ReqStr": 38,
+        "Speed": 1.7374999999999998,
+        "Spirit": 337,
+        "SpiritUnreserved": -11,
+        "Str": 72,
+        "TotalDPS": 38961.85376875
+      },
+      "unparsed": [
+        [
+          "Belt",
+          "Trigger Geyser Skill when you use a Flask"
+        ],
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 1",
+          "Recover 43 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Poisoned"
+        ],
+        [
+          "Charm 2",
+          "Recover Life equal to 58% of Mana Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 2",
+          "Recover Mana equal to 20% of Life Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (3 enabled, 2 available).",
+        "Your unreserved Spirit is negative"
+      ],
+      "who": "geyser"
+    },
+    "geyser/base/Pinnacle/None": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "base",
+      "level": 95,
+      "locked": [],
+      "main": "GeyserPlayer",
+      "missing": [],
+      "points": [
+        119,
+        8,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "res": null,
+      "segment": "Pulse",
+      "sha": "3a6a854d23a3bfc958eec6418aaa764b8b456503c7bb9b32a3ad5d659d952f30",
+      "stats": {
+        "Armour": 213,
+        "AverageDamage": 22424.0885,
+        "ChaosResist": 31,
+        "ColdResist": 75,
+        "Dex": 35,
+        "EnergyShield": 0,
+        "Evasion": 207,
+        "FireResist": 75,
+        "Int": 294,
+        "Life": 1465,
+        "LifeUnreserved": 981,
+        "LightningMaximumHitTaken": 19333,
+        "LightningResist": 67,
+        "LightningResistTotal": 67,
+        "Mana": 5554,
+        "ManaCost": 1184,
+        "ManaRegenRecovery": 246.6,
+        "ManaUnreserved": 5554,
+        "PhysicalMaximumHitTaken": 7481,
+        "ReqDex": 20,
+        "ReqInt": 157,
+        "ReqStr": 38,
+        "Speed": 1.7374999999999998,
+        "Spirit": 337,
+        "SpiritUnreserved": -11,
+        "Str": 72,
+        "TotalDPS": 38961.85376875
+      },
+      "unparsed": [
+        [
+          "Belt",
+          "Trigger Geyser Skill when you use a Flask"
+        ],
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 1",
+          "Recover 43 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Poisoned"
+        ],
+        [
+          "Charm 2",
+          "Recover Life equal to 58% of Mana Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 2",
+          "Recover Mana equal to 20% of Life Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (3 enabled, 2 available).",
+        "Your unreserved Spirit is negative"
+      ],
+      "who": "geyser"
+    },
+    "geyser/base/Uber/None": {
+      "class_name": "Infernalist",
+      "foe": "Uber",
+      "kind": "base",
+      "level": 95,
+      "locked": [],
+      "main": "GeyserPlayer",
+      "missing": [],
+      "points": [
+        119,
+        8,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "res": null,
+      "segment": "Pulse",
+      "sha": "ca1b000c92e75e2542d8fd90968227e2e1fcb955aa12bca008a4c9827b741432",
+      "stats": {
+        "Armour": 213,
+        "AverageDamage": 6727.22655,
+        "ChaosResist": 31,
+        "ColdResist": 75,
+        "Dex": 35,
+        "EnergyShield": 0,
+        "Evasion": 207,
+        "FireResist": 75,
+        "Int": 294,
+        "Life": 1465,
+        "LifeUnreserved": 981,
+        "LightningMaximumHitTaken": 16882,
+        "LightningResist": 67,
+        "LightningResistTotal": 67,
+        "Mana": 5554,
+        "ManaCost": 1184,
+        "ManaRegenRecovery": 246.6,
+        "ManaUnreserved": 5554,
+        "PhysicalMaximumHitTaken": 7418,
+        "ReqDex": 20,
+        "ReqInt": 157,
+        "ReqStr": 38,
+        "Speed": 1.7374999999999998,
+        "Spirit": 337,
+        "SpiritUnreserved": -11,
+        "Str": 72,
+        "TotalDPS": 11688.556130625
+      },
+      "unparsed": [
+        [
+          "Belt",
+          "Trigger Geyser Skill when you use a Flask"
+        ],
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 1",
+          "Recover 43 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Poisoned"
+        ],
+        [
+          "Charm 2",
+          "Recover Life equal to 58% of Mana Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 2",
+          "Recover Mana equal to 20% of Life Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (3 enabled, 2 available).",
+        "Your unreserved Spirit is negative"
+      ],
+      "who": "geyser"
+    },
+    "geyser/lightning/Pinnacle/-100": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "GeyserPlayer",
+      "missing": [],
+      "points": [
+        119,
+        8,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "res": -100,
+      "segment": "Pulse",
+      "sha": "89516cbd117b54a4c4fdfbc22e1d4af1eb0329788bc09db68a5c6c8faa08501c",
+      "stats": {
+        "Armour": 213,
+        "AverageDamage": 22424.0885,
+        "ChaosResist": 31,
+        "ColdResist": 75,
+        "Dex": 35,
+        "EnergyShield": 0,
+        "Evasion": 207,
+        "FireResist": 75,
+        "Int": 294,
+        "Life": 1465,
+        "LifeUnreserved": 981,
+        "LightningMaximumHitTaken": 19333,
+        "LightningResist": 67,
+        "LightningResistTotal": 67,
+        "Mana": 5554,
+        "ManaCost": 1184,
+        "ManaRegenRecovery": 246.6,
+        "ManaUnreserved": 5554,
+        "PhysicalMaximumHitTaken": 7481,
+        "ReqDex": 20,
+        "ReqInt": 157,
+        "ReqStr": 38,
+        "Speed": 1.7374999999999998,
+        "Spirit": 337,
+        "SpiritUnreserved": -11,
+        "Str": 72,
+        "TotalDPS": 38961.85376875
+      },
+      "unparsed": [
+        [
+          "Belt",
+          "Trigger Geyser Skill when you use a Flask"
+        ],
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 1",
+          "Recover 43 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Poisoned"
+        ],
+        [
+          "Charm 2",
+          "Recover Life equal to 58% of Mana Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 2",
+          "Recover Mana equal to 20% of Life Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (3 enabled, 2 available).",
+        "Your unreserved Spirit is negative"
+      ],
+      "who": "geyser"
+    },
+    "geyser/lightning/Pinnacle/-200": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "GeyserPlayer",
+      "missing": [],
+      "points": [
+        119,
+        8,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "res": -200,
+      "segment": "Pulse",
+      "sha": "61414c222132be3ac17b23cf3d008decaa58007fce3df4470a9c04a8b59c292a",
+      "stats": {
+        "Armour": 213,
+        "AverageDamage": 22424.0885,
+        "ChaosResist": 31,
+        "ColdResist": 75,
+        "Dex": 35,
+        "EnergyShield": 0,
+        "Evasion": 207,
+        "FireResist": 75,
+        "Int": 294,
+        "Life": 1465,
+        "LifeUnreserved": 981,
+        "LightningMaximumHitTaken": 19333,
+        "LightningResist": 67,
+        "LightningResistTotal": 67,
+        "Mana": 5554,
+        "ManaCost": 1184,
+        "ManaRegenRecovery": 246.6,
+        "ManaUnreserved": 5554,
+        "PhysicalMaximumHitTaken": 7481,
+        "ReqDex": 20,
+        "ReqInt": 157,
+        "ReqStr": 38,
+        "Speed": 1.7374999999999998,
+        "Spirit": 337,
+        "SpiritUnreserved": -11,
+        "Str": 72,
+        "TotalDPS": 38961.85376875
+      },
+      "unparsed": [
+        [
+          "Belt",
+          "Trigger Geyser Skill when you use a Flask"
+        ],
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 1",
+          "Recover 43 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Poisoned"
+        ],
+        [
+          "Charm 2",
+          "Recover Life equal to 58% of Mana Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 2",
+          "Recover Mana equal to 20% of Life Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (3 enabled, 2 available).",
+        "Your unreserved Spirit is negative"
+      ],
+      "who": "geyser"
+    },
+    "geyser/lightning/Pinnacle/-50": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "GeyserPlayer",
+      "missing": [],
+      "points": [
+        119,
+        8,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "res": -50,
+      "segment": "Pulse",
+      "sha": "b7af9aab4a1878e19c6f44d55dc0c602450ec1e4eecc4192437ed70faa4376b4",
+      "stats": {
+        "Armour": 213,
+        "AverageDamage": 22424.0885,
+        "ChaosResist": 31,
+        "ColdResist": 75,
+        "Dex": 35,
+        "EnergyShield": 0,
+        "Evasion": 207,
+        "FireResist": 75,
+        "Int": 294,
+        "Life": 1465,
+        "LifeUnreserved": 981,
+        "LightningMaximumHitTaken": 19333,
+        "LightningResist": 67,
+        "LightningResistTotal": 67,
+        "Mana": 5554,
+        "ManaCost": 1184,
+        "ManaRegenRecovery": 246.6,
+        "ManaUnreserved": 5554,
+        "PhysicalMaximumHitTaken": 7481,
+        "ReqDex": 20,
+        "ReqInt": 157,
+        "ReqStr": 38,
+        "Speed": 1.7374999999999998,
+        "Spirit": 337,
+        "SpiritUnreserved": -11,
+        "Str": 72,
+        "TotalDPS": 38961.85376875
+      },
+      "unparsed": [
+        [
+          "Belt",
+          "Trigger Geyser Skill when you use a Flask"
+        ],
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 1",
+          "Recover 43 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Poisoned"
+        ],
+        [
+          "Charm 2",
+          "Recover Life equal to 58% of Mana Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 2",
+          "Recover Mana equal to 20% of Life Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (3 enabled, 2 available).",
+        "Your unreserved Spirit is negative"
+      ],
+      "who": "geyser"
+    },
+    "geyser/lightning/Pinnacle/0": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "GeyserPlayer",
+      "missing": [],
+      "points": [
+        119,
+        8,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "res": 0,
+      "segment": "Pulse",
+      "sha": "4c66ffe4bf007aa4837e0770801d8429a4ec7772bd92ab5077fabb41a21b87bb",
+      "stats": {
+        "Armour": 213,
+        "AverageDamage": 22424.0885,
+        "ChaosResist": 31,
+        "ColdResist": 75,
+        "Dex": 35,
+        "EnergyShield": 0,
+        "Evasion": 207,
+        "FireResist": 75,
+        "Int": 294,
+        "Life": 1465,
+        "LifeUnreserved": 981,
+        "LightningMaximumHitTaken": 19333,
+        "LightningResist": 67,
+        "LightningResistTotal": 67,
+        "Mana": 5554,
+        "ManaCost": 1184,
+        "ManaRegenRecovery": 246.6,
+        "ManaUnreserved": 5554,
+        "PhysicalMaximumHitTaken": 7481,
+        "ReqDex": 20,
+        "ReqInt": 157,
+        "ReqStr": 38,
+        "Speed": 1.7374999999999998,
+        "Spirit": 337,
+        "SpiritUnreserved": -11,
+        "Str": 72,
+        "TotalDPS": 38961.85376875
+      },
+      "unparsed": [
+        [
+          "Belt",
+          "Trigger Geyser Skill when you use a Flask"
+        ],
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 1",
+          "Recover 43 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Poisoned"
+        ],
+        [
+          "Charm 2",
+          "Recover Life equal to 58% of Mana Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 2",
+          "Recover Mana equal to 20% of Life Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (3 enabled, 2 available).",
+        "Your unreserved Spirit is negative"
+      ],
+      "who": "geyser"
+    },
+    "geyser/lightning/Pinnacle/50": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "GeyserPlayer",
+      "missing": [],
+      "points": [
+        119,
+        8,
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      "res": 50,
+      "segment": "Pulse",
+      "sha": "35d44926bda38d7d10e2d2eddd063a5985ac3bcca684ae8827e0e596a4b98922",
+      "stats": {
+        "Armour": 213,
+        "AverageDamage": 22424.0885,
+        "ChaosResist": 31,
+        "ColdResist": 75,
+        "Dex": 35,
+        "EnergyShield": 0,
+        "Evasion": 207,
+        "FireResist": 75,
+        "Int": 294,
+        "Life": 1465,
+        "LifeUnreserved": 981,
+        "LightningMaximumHitTaken": 19333,
+        "LightningResist": 67,
+        "LightningResistTotal": 67,
+        "Mana": 5554,
+        "ManaCost": 1184,
+        "ManaRegenRecovery": 246.6,
+        "ManaUnreserved": 5554,
+        "PhysicalMaximumHitTaken": 7481,
+        "ReqDex": 20,
+        "ReqInt": 157,
+        "ReqStr": 38,
+        "Speed": 1.7374999999999998,
+        "Spirit": 337,
+        "SpiritUnreserved": -11,
+        "Str": 72,
+        "TotalDPS": 38961.85376875
+      },
+      "unparsed": [
+        [
+          "Belt",
+          "Trigger Geyser Skill when you use a Flask"
+        ],
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 1",
+          "Recover 43 Mana when Used"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Poisoned"
+        ],
+        [
+          "Charm 2",
+          "Recover Life equal to 58% of Mana Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 2",
+          "Recover Mana equal to 20% of Life Flask's Recovery Amount when used"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ],
+        [
+          "Flask 2",
+          "Mana Recovery from Flasks can Overflow maximum Mana during Effect"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (3 enabled, 2 available).",
+        "Your unreserved Spirit is negative"
+      ],
+      "who": "geyser"
+    },
+    "hammer_base/all/Pinnacle/-100": {
+      "class_name": "Titan",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "SunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -100,
+      "segment": "Wave",
+      "sha": "525fc100f70eee118ba8baacbc5f25e111032bc3d02c8a16bc0c72fdbbc10cad",
+      "stats": {
+        "Armour": 9982,
+        "AverageDamage": 97869.72211975697,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 0,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 36,
+        "Life": 3930,
+        "LifeUnreserved": 3930,
+        "LightningMaximumHitTaken": 14232,
+        "LightningResist": 75,
+        "LightningResistTotal": 108,
+        "Mana": 953,
+        "ManaCost": 89,
+        "ManaRegenRecovery": 99.9,
+        "ManaUnreserved": 953,
+        "PhysicalMaximumHitTaken": 4755,
+        "ReqDex": 10,
+        "ReqInt": 5,
+        "ReqStr": 163,
+        "Speed": 0.7078534031413614,
+        "Spirit": 100,
+        "SpiritUnreserved": 40,
+        "Str": 350,
+        "TotalDPS": 170422.44303274457
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "hammer_base"
+    },
+    "hammer_base/all/Pinnacle/-200": {
+      "class_name": "Titan",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "SunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -200,
+      "segment": "Wave",
+      "sha": "2afad861273f6594bd13d3282b3ed94b8519abf80341c89ce0053c4e94f8e4ce",
+      "stats": {
+        "Armour": 9982,
+        "AverageDamage": 97869.72211975697,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 0,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 36,
+        "Life": 3930,
+        "LifeUnreserved": 3930,
+        "LightningMaximumHitTaken": 14232,
+        "LightningResist": 75,
+        "LightningResistTotal": 108,
+        "Mana": 953,
+        "ManaCost": 89,
+        "ManaRegenRecovery": 99.9,
+        "ManaUnreserved": 953,
+        "PhysicalMaximumHitTaken": 4755,
+        "ReqDex": 10,
+        "ReqInt": 5,
+        "ReqStr": 163,
+        "Speed": 0.7078534031413614,
+        "Spirit": 100,
+        "SpiritUnreserved": 40,
+        "Str": 350,
+        "TotalDPS": 170422.44303274457
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "hammer_base"
+    },
+    "hammer_base/all/Pinnacle/-50": {
+      "class_name": "Titan",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "SunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -50,
+      "segment": "Wave",
+      "sha": "bf0df52a4ae272eff1b2fa38e0257963a08d1c8cf6c70c554a19ac8a853e00f4",
+      "stats": {
+        "Armour": 9982,
+        "AverageDamage": 97869.72211975697,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 0,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 36,
+        "Life": 3930,
+        "LifeUnreserved": 3930,
+        "LightningMaximumHitTaken": 14232,
+        "LightningResist": 75,
+        "LightningResistTotal": 108,
+        "Mana": 953,
+        "ManaCost": 89,
+        "ManaRegenRecovery": 99.9,
+        "ManaUnreserved": 953,
+        "PhysicalMaximumHitTaken": 4755,
+        "ReqDex": 10,
+        "ReqInt": 5,
+        "ReqStr": 163,
+        "Speed": 0.7078534031413614,
+        "Spirit": 100,
+        "SpiritUnreserved": 40,
+        "Str": 350,
+        "TotalDPS": 170422.44303274457
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "hammer_base"
+    },
+    "hammer_base/all/Pinnacle/0": {
+      "class_name": "Titan",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "SunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": 0,
+      "segment": "Wave",
+      "sha": "33f53aeb60f8b1e03a867f58b9b30f013edb0475353bf123d277d021bd347c05",
+      "stats": {
+        "Armour": 9982,
+        "AverageDamage": 97869.72211975697,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 0,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 36,
+        "Life": 3930,
+        "LifeUnreserved": 3930,
+        "LightningMaximumHitTaken": 14232,
+        "LightningResist": 75,
+        "LightningResistTotal": 108,
+        "Mana": 953,
+        "ManaCost": 89,
+        "ManaRegenRecovery": 99.9,
+        "ManaUnreserved": 953,
+        "PhysicalMaximumHitTaken": 4755,
+        "ReqDex": 10,
+        "ReqInt": 5,
+        "ReqStr": 163,
+        "Speed": 0.7078534031413614,
+        "Spirit": 100,
+        "SpiritUnreserved": 40,
+        "Str": 350,
+        "TotalDPS": 170422.44303274457
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "hammer_base"
+    },
+    "hammer_base/all/Pinnacle/50": {
+      "class_name": "Titan",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "SunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": 50,
+      "segment": "Wave",
+      "sha": "ee53459b315be44af4cbb71587f98ce85274c95ef1a81f0ed0db0d30dbabbf21",
+      "stats": {
+        "Armour": 9982,
+        "AverageDamage": 97869.72211975697,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 0,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 36,
+        "Life": 3930,
+        "LifeUnreserved": 3930,
+        "LightningMaximumHitTaken": 14232,
+        "LightningResist": 75,
+        "LightningResistTotal": 108,
+        "Mana": 953,
+        "ManaCost": 89,
+        "ManaRegenRecovery": 99.9,
+        "ManaUnreserved": 953,
+        "PhysicalMaximumHitTaken": 4755,
+        "ReqDex": 10,
+        "ReqInt": 5,
+        "ReqStr": 163,
+        "Speed": 0.7078534031413614,
+        "Spirit": 100,
+        "SpiritUnreserved": 40,
+        "Str": 350,
+        "TotalDPS": 170422.44303274457
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "hammer_base"
+    },
+    "hammer_base/base/Pinnacle/None": {
+      "class_name": "Titan",
+      "foe": "Pinnacle",
+      "kind": "base",
+      "level": 95,
+      "locked": [],
+      "main": "SunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": null,
+      "segment": "Wave",
+      "sha": "ca690e050c9e88bf62f10618aada4a8cfc99e6ece876aee7770547df5f3fe758",
+      "stats": {
+        "Armour": 9982,
+        "AverageDamage": 97869.72211975697,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 0,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 36,
+        "Life": 3930,
+        "LifeUnreserved": 3930,
+        "LightningMaximumHitTaken": 14232,
+        "LightningResist": 75,
+        "LightningResistTotal": 108,
+        "Mana": 953,
+        "ManaCost": 89,
+        "ManaRegenRecovery": 99.9,
+        "ManaUnreserved": 953,
+        "PhysicalMaximumHitTaken": 4755,
+        "ReqDex": 10,
+        "ReqInt": 5,
+        "ReqStr": 163,
+        "Speed": 0.7078534031413614,
+        "Spirit": 100,
+        "SpiritUnreserved": 40,
+        "Str": 350,
+        "TotalDPS": 170422.44303274457
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "hammer_base"
+    },
+    "hammer_base/base/Uber/None": {
+      "class_name": "Titan",
+      "foe": "Uber",
+      "kind": "base",
+      "level": 95,
+      "locked": [],
+      "main": "SunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": null,
+      "segment": "Wave",
+      "sha": "67ed8b5e9e383ca52264459a06a5cac623fa473e28d068e5b32e5837f4833a28",
+      "stats": {
+        "Armour": 9982,
+        "AverageDamage": 29400.60335212894,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 0,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 36,
+        "Life": 3930,
+        "LifeUnreserved": 3930,
+        "LightningMaximumHitTaken": 12105,
+        "LightningResist": 75,
+        "LightningResistTotal": 108,
+        "Mana": 953,
+        "ManaCost": 89,
+        "ManaRegenRecovery": 99.9,
+        "ManaUnreserved": 953,
+        "PhysicalMaximumHitTaken": 4755,
+        "ReqDex": 10,
+        "ReqInt": 5,
+        "ReqStr": 163,
+        "Speed": 0.7078534031413614,
+        "Spirit": 100,
+        "SpiritUnreserved": 40,
+        "Str": 350,
+        "TotalDPS": 51195.840157545914
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "hammer_base"
+    },
+    "hammer_base/lightning/Pinnacle/-100": {
+      "class_name": "Titan",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "SunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -100,
+      "segment": "Wave",
+      "sha": "2aef7ed19680ae890981983d36b2c726560ca1aab028d52ef216fe98a79025d5",
+      "stats": {
+        "Armour": 9982,
+        "AverageDamage": 97869.72211975697,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 0,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 36,
+        "Life": 3930,
+        "LifeUnreserved": 3930,
+        "LightningMaximumHitTaken": 14232,
+        "LightningResist": 75,
+        "LightningResistTotal": 108,
+        "Mana": 953,
+        "ManaCost": 89,
+        "ManaRegenRecovery": 99.9,
+        "ManaUnreserved": 953,
+        "PhysicalMaximumHitTaken": 4755,
+        "ReqDex": 10,
+        "ReqInt": 5,
+        "ReqStr": 163,
+        "Speed": 0.7078534031413614,
+        "Spirit": 100,
+        "SpiritUnreserved": 40,
+        "Str": 350,
+        "TotalDPS": 170422.44303274457
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "hammer_base"
+    },
+    "hammer_base/lightning/Pinnacle/-200": {
+      "class_name": "Titan",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "SunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -200,
+      "segment": "Wave",
+      "sha": "2e5557fdfa0cff0501a62d9ba61e040b1ecb26093cad5d4a04bb7a96f2f84820",
+      "stats": {
+        "Armour": 9982,
+        "AverageDamage": 97869.72211975697,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 0,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 36,
+        "Life": 3930,
+        "LifeUnreserved": 3930,
+        "LightningMaximumHitTaken": 14232,
+        "LightningResist": 75,
+        "LightningResistTotal": 108,
+        "Mana": 953,
+        "ManaCost": 89,
+        "ManaRegenRecovery": 99.9,
+        "ManaUnreserved": 953,
+        "PhysicalMaximumHitTaken": 4755,
+        "ReqDex": 10,
+        "ReqInt": 5,
+        "ReqStr": 163,
+        "Speed": 0.7078534031413614,
+        "Spirit": 100,
+        "SpiritUnreserved": 40,
+        "Str": 350,
+        "TotalDPS": 170422.44303274457
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "hammer_base"
+    },
+    "hammer_base/lightning/Pinnacle/-50": {
+      "class_name": "Titan",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "SunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -50,
+      "segment": "Wave",
+      "sha": "4e448c3b71cab60368c765fbb2a7dba75d44a8d80a017eb37683f26d489dbaa6",
+      "stats": {
+        "Armour": 9982,
+        "AverageDamage": 97869.72211975697,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 0,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 36,
+        "Life": 3930,
+        "LifeUnreserved": 3930,
+        "LightningMaximumHitTaken": 14232,
+        "LightningResist": 75,
+        "LightningResistTotal": 108,
+        "Mana": 953,
+        "ManaCost": 89,
+        "ManaRegenRecovery": 99.9,
+        "ManaUnreserved": 953,
+        "PhysicalMaximumHitTaken": 4755,
+        "ReqDex": 10,
+        "ReqInt": 5,
+        "ReqStr": 163,
+        "Speed": 0.7078534031413614,
+        "Spirit": 100,
+        "SpiritUnreserved": 40,
+        "Str": 350,
+        "TotalDPS": 170422.44303274457
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "hammer_base"
+    },
+    "hammer_base/lightning/Pinnacle/0": {
+      "class_name": "Titan",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "SunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": 0,
+      "segment": "Wave",
+      "sha": "903ac004ea7e073cd2004d23849066f952c0c8d49fa3a8c845aca6072d0d25a8",
+      "stats": {
+        "Armour": 9982,
+        "AverageDamage": 97869.72211975697,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 0,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 36,
+        "Life": 3930,
+        "LifeUnreserved": 3930,
+        "LightningMaximumHitTaken": 14232,
+        "LightningResist": 75,
+        "LightningResistTotal": 108,
+        "Mana": 953,
+        "ManaCost": 89,
+        "ManaRegenRecovery": 99.9,
+        "ManaUnreserved": 953,
+        "PhysicalMaximumHitTaken": 4755,
+        "ReqDex": 10,
+        "ReqInt": 5,
+        "ReqStr": 163,
+        "Speed": 0.7078534031413614,
+        "Spirit": 100,
+        "SpiritUnreserved": 40,
+        "Str": 350,
+        "TotalDPS": 170422.44303274457
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "hammer_base"
+    },
+    "hammer_base/lightning/Pinnacle/50": {
+      "class_name": "Titan",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "SunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": 50,
+      "segment": "Wave",
+      "sha": "d582abdfff371c1f22b85230f972293fece70247ff11f43d43f418d2f4db7995",
+      "stats": {
+        "Armour": 9982,
+        "AverageDamage": 97869.72211975697,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 36,
+        "EnergyShield": 0,
+        "Evasion": 7,
+        "FireResist": 75,
+        "Int": 36,
+        "Life": 3930,
+        "LifeUnreserved": 3930,
+        "LightningMaximumHitTaken": 14232,
+        "LightningResist": 75,
+        "LightningResistTotal": 108,
+        "Mana": 953,
+        "ManaCost": 89,
+        "ManaRegenRecovery": 99.9,
+        "ManaUnreserved": 953,
+        "PhysicalMaximumHitTaken": 4755,
+        "ReqDex": 10,
+        "ReqInt": 5,
+        "ReqStr": 163,
+        "Speed": 0.7078534031413614,
+        "Spirit": 100,
+        "SpiritUnreserved": 40,
+        "Str": 350,
+        "TotalDPS": 170422.44303274457
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "hammer_base"
+    },
+    "staff_base/all/Pinnacle/-100": {
+      "class_name": "Invoker",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "FallingThunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -100,
+      "segment": "Melee",
+      "sha": "c6da9c5f9490ac5117a937c382eb4d1b319d7860c7556dace25e3e7e31fcb2d6",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 50779.78878033299,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 308,
+        "EnergyShield": 2568,
+        "Evasion": 5338,
+        "FireResist": 75,
+        "Int": 112,
+        "Life": 2766,
+        "LifeUnreserved": 2766,
+        "LightningMaximumHitTaken": 19050,
+        "LightningResist": 75,
+        "LightningResistTotal": 129,
+        "Mana": 948,
+        "ManaCost": 42,
+        "ManaRegenRecovery": 66,
+        "ManaUnreserved": 948,
+        "PhysicalMaximumHitTaken": 5822,
+        "ReqDex": 147,
+        "ReqInt": 80,
+        "ReqStr": 25,
+        "Speed": 1.21716,
+        "Spirit": 178,
+        "SpiritUnreserved": 63,
+        "Str": 97,
+        "TotalDPS": 83439.62241102464
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "staff_base"
+    },
+    "staff_base/all/Pinnacle/-200": {
+      "class_name": "Invoker",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "FallingThunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -200,
+      "segment": "Melee",
+      "sha": "a17ff1091053cbeceb5614ef1c2f6bb5d23efe1f03c6987e4a59aab91ea2e66d",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 72931.148780333,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 308,
+        "EnergyShield": 2568,
+        "Evasion": 5338,
+        "FireResist": 75,
+        "Int": 112,
+        "Life": 2766,
+        "LifeUnreserved": 2766,
+        "LightningMaximumHitTaken": 19050,
+        "LightningResist": 75,
+        "LightningResistTotal": 129,
+        "Mana": 948,
+        "ManaCost": 42,
+        "ManaRegenRecovery": 66,
+        "ManaUnreserved": 948,
+        "PhysicalMaximumHitTaken": 5822,
+        "ReqDex": 147,
+        "ReqInt": 80,
+        "ReqStr": 25,
+        "Speed": 1.21716,
+        "Spirit": 178,
+        "SpiritUnreserved": 63,
+        "Str": 97,
+        "TotalDPS": 119837.98401678464
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "staff_base"
+    },
+    "staff_base/all/Pinnacle/-50": {
+      "class_name": "Invoker",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "FallingThunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -50,
+      "segment": "Melee",
+      "sha": "5ba5312890bc7bb0fc0410e77ed1910415fe3669c7132d8e16961b578c57697b",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 39704.10878033299,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 308,
+        "EnergyShield": 2568,
+        "Evasion": 5338,
+        "FireResist": 75,
+        "Int": 112,
+        "Life": 2766,
+        "LifeUnreserved": 2766,
+        "LightningMaximumHitTaken": 19050,
+        "LightningResist": 75,
+        "LightningResistTotal": 129,
+        "Mana": 948,
+        "ManaCost": 42,
+        "ManaRegenRecovery": 66,
+        "ManaUnreserved": 948,
+        "PhysicalMaximumHitTaken": 5822,
+        "ReqDex": 147,
+        "ReqInt": 80,
+        "ReqStr": 25,
+        "Speed": 1.21716,
+        "Spirit": 178,
+        "SpiritUnreserved": 63,
+        "Str": 97,
+        "TotalDPS": 65240.44160814464
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "staff_base"
+    },
+    "staff_base/all/Pinnacle/0": {
+      "class_name": "Invoker",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "FallingThunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": 0,
+      "segment": "Melee",
+      "sha": "cb32db62fa148b6473605af6762b655db9c67fa5892b396454baf7e9f9b6fdfe",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 28628.42878033299,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 308,
+        "EnergyShield": 2568,
+        "Evasion": 5338,
+        "FireResist": 75,
+        "Int": 112,
+        "Life": 2766,
+        "LifeUnreserved": 2766,
+        "LightningMaximumHitTaken": 19050,
+        "LightningResist": 75,
+        "LightningResistTotal": 129,
+        "Mana": 948,
+        "ManaCost": 42,
+        "ManaRegenRecovery": 66,
+        "ManaUnreserved": 948,
+        "PhysicalMaximumHitTaken": 5822,
+        "ReqDex": 147,
+        "ReqInt": 80,
+        "ReqStr": 25,
+        "Speed": 1.21716,
+        "Spirit": 178,
+        "SpiritUnreserved": 63,
+        "Str": 97,
+        "TotalDPS": 47041.26080526465
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "staff_base"
+    },
+    "staff_base/all/Pinnacle/50": {
+      "class_name": "Invoker",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 95,
+      "locked": [],
+      "main": "FallingThunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": 50,
+      "segment": "Melee",
+      "sha": "460f3ba6baebe17ebc7a0602ccce21e29c315d1132ea1b89bc107aaefb6532bc",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 17552.748780332986,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 308,
+        "EnergyShield": 2568,
+        "Evasion": 5338,
+        "FireResist": 75,
+        "Int": 112,
+        "Life": 2766,
+        "LifeUnreserved": 2766,
+        "LightningMaximumHitTaken": 19050,
+        "LightningResist": 75,
+        "LightningResistTotal": 129,
+        "Mana": 948,
+        "ManaCost": 42,
+        "ManaRegenRecovery": 66,
+        "ManaUnreserved": 948,
+        "PhysicalMaximumHitTaken": 5822,
+        "ReqDex": 147,
+        "ReqInt": 80,
+        "ReqStr": 25,
+        "Speed": 1.21716,
+        "Spirit": 178,
+        "SpiritUnreserved": 63,
+        "Str": 97,
+        "TotalDPS": 28842.080002384635
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "staff_base"
+    },
+    "staff_base/base/Pinnacle/None": {
+      "class_name": "Invoker",
+      "foe": "Pinnacle",
+      "kind": "base",
+      "level": 95,
+      "locked": [],
+      "main": "FallingThunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": null,
+      "segment": "Melee",
+      "sha": "dc98d93a224ff835ef608ddf5ad176cf9b05e5d991b4ca1f6b1a3916f0abaecf",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 17552.748780332986,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 308,
+        "EnergyShield": 2568,
+        "Evasion": 5338,
+        "FireResist": 75,
+        "Int": 112,
+        "Life": 2766,
+        "LifeUnreserved": 2766,
+        "LightningMaximumHitTaken": 19050,
+        "LightningResist": 75,
+        "LightningResistTotal": 129,
+        "Mana": 948,
+        "ManaCost": 42,
+        "ManaRegenRecovery": 66,
+        "ManaUnreserved": 948,
+        "PhysicalMaximumHitTaken": 5822,
+        "ReqDex": 147,
+        "ReqInt": 80,
+        "ReqStr": 25,
+        "Speed": 1.21716,
+        "Spirit": 178,
+        "SpiritUnreserved": 63,
+        "Str": 97,
+        "TotalDPS": 28842.080002384635
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "staff_base"
+    },
+    "staff_base/base/Uber/None": {
+      "class_name": "Invoker",
+      "foe": "Uber",
+      "kind": "base",
+      "level": 95,
+      "locked": [],
+      "main": "FallingThunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": null,
+      "segment": "Melee",
+      "sha": "29431878d6221bc810117dafe4871cb2847f9967814013db7390e92024e1d611",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 5298.4867379622165,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 308,
+        "EnergyShield": 2568,
+        "Evasion": 5338,
+        "FireResist": 75,
+        "Int": 112,
+        "Life": 2766,
+        "LifeUnreserved": 2766,
+        "LightningMaximumHitTaken": 16164,
+        "LightningResist": 75,
+        "LightningResistTotal": 129,
+        "Mana": 948,
+        "ManaCost": 42,
+        "ManaRegenRecovery": 66,
+        "ManaUnreserved": 948,
+        "PhysicalMaximumHitTaken": 5822,
+        "ReqDex": 147,
+        "ReqInt": 80,
+        "ReqStr": 25,
+        "Speed": 1.21716,
+        "Spirit": 178,
+        "SpiritUnreserved": 63,
+        "Str": 97,
+        "TotalDPS": 8706.293259270424
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "staff_base"
+    },
+    "staff_base/lightning/Pinnacle/-100": {
+      "class_name": "Invoker",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "FallingThunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -100,
+      "segment": "Melee",
+      "sha": "9a195bc345380ee1927ce33f1305e110265d246f297de689f5c2981820d4fbcf",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 44774.17878033299,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 308,
+        "EnergyShield": 2568,
+        "Evasion": 5338,
+        "FireResist": 75,
+        "Int": 112,
+        "Life": 2766,
+        "LifeUnreserved": 2766,
+        "LightningMaximumHitTaken": 19050,
+        "LightningResist": 75,
+        "LightningResistTotal": 129,
+        "Mana": 948,
+        "ManaCost": 42,
+        "ManaRegenRecovery": 66,
+        "ManaUnreserved": 948,
+        "PhysicalMaximumHitTaken": 5822,
+        "ReqDex": 147,
+        "ReqInt": 80,
+        "ReqStr": 25,
+        "Speed": 1.21716,
+        "Spirit": 178,
+        "SpiritUnreserved": 63,
+        "Str": 97,
+        "TotalDPS": 73571.40824976466
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "staff_base"
+    },
+    "staff_base/lightning/Pinnacle/-200": {
+      "class_name": "Invoker",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "FallingThunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -200,
+      "segment": "Melee",
+      "sha": "3f9163fd4a22dc0db8346c65174ae826169869fbe4e9d9cfabb3cf7fee7d0408",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 62921.79878033299,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 308,
+        "EnergyShield": 2568,
+        "Evasion": 5338,
+        "FireResist": 75,
+        "Int": 112,
+        "Life": 2766,
+        "LifeUnreserved": 2766,
+        "LightningMaximumHitTaken": 19050,
+        "LightningResist": 75,
+        "LightningResistTotal": 129,
+        "Mana": 948,
+        "ManaCost": 42,
+        "ManaRegenRecovery": 66,
+        "ManaUnreserved": 948,
+        "PhysicalMaximumHitTaken": 5822,
+        "ReqDex": 147,
+        "ReqInt": 80,
+        "ReqStr": 25,
+        "Speed": 1.21716,
+        "Spirit": 178,
+        "SpiritUnreserved": 63,
+        "Str": 97,
+        "TotalDPS": 103390.96041468464
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "staff_base"
+    },
+    "staff_base/lightning/Pinnacle/-50": {
+      "class_name": "Invoker",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "FallingThunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -50,
+      "segment": "Melee",
+      "sha": "2abd4719f9edf76b3fc25058f379ba506fbb99cd608c1ec8d1b7d763c58fdb7d",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 35700.36878033299,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 308,
+        "EnergyShield": 2568,
+        "Evasion": 5338,
+        "FireResist": 75,
+        "Int": 112,
+        "Life": 2766,
+        "LifeUnreserved": 2766,
+        "LightningMaximumHitTaken": 19050,
+        "LightningResist": 75,
+        "LightningResistTotal": 129,
+        "Mana": 948,
+        "ManaCost": 42,
+        "ManaRegenRecovery": 66,
+        "ManaUnreserved": 948,
+        "PhysicalMaximumHitTaken": 5822,
+        "ReqDex": 147,
+        "ReqInt": 80,
+        "ReqStr": 25,
+        "Speed": 1.21716,
+        "Spirit": 178,
+        "SpiritUnreserved": 63,
+        "Str": 97,
+        "TotalDPS": 58661.63216730464
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "staff_base"
+    },
+    "staff_base/lightning/Pinnacle/0": {
+      "class_name": "Invoker",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "FallingThunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": 0,
+      "segment": "Melee",
+      "sha": "adcd4dc39d21cc3b81e2a258761cdbb179eb463b1b30cb4987444b24016a31a6",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 26626.558780332984,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 308,
+        "EnergyShield": 2568,
+        "Evasion": 5338,
+        "FireResist": 75,
+        "Int": 112,
+        "Life": 2766,
+        "LifeUnreserved": 2766,
+        "LightningMaximumHitTaken": 19050,
+        "LightningResist": 75,
+        "LightningResistTotal": 129,
+        "Mana": 948,
+        "ManaCost": 42,
+        "ManaRegenRecovery": 66,
+        "ManaUnreserved": 948,
+        "PhysicalMaximumHitTaken": 5822,
+        "ReqDex": 147,
+        "ReqInt": 80,
+        "ReqStr": 25,
+        "Speed": 1.21716,
+        "Spirit": 178,
+        "SpiritUnreserved": 63,
+        "Str": 97,
+        "TotalDPS": 43751.85608484463
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "staff_base"
+    },
+    "staff_base/lightning/Pinnacle/50": {
+      "class_name": "Invoker",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 95,
+      "locked": [],
+      "main": "FallingThunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": 50,
+      "segment": "Melee",
+      "sha": "8665fc7823ea3458a508b1f06d9f01a1a76efb26432a264f13f7f72a400a6930",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 17552.748780332986,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 308,
+        "EnergyShield": 2568,
+        "Evasion": 5338,
+        "FireResist": 75,
+        "Int": 112,
+        "Life": 2766,
+        "LifeUnreserved": 2766,
+        "LightningMaximumHitTaken": 19050,
+        "LightningResist": 75,
+        "LightningResistTotal": 129,
+        "Mana": 948,
+        "ManaCost": 42,
+        "ManaRegenRecovery": 66,
+        "ManaUnreserved": 948,
+        "PhysicalMaximumHitTaken": 5822,
+        "ReqDex": 147,
+        "ReqInt": 80,
+        "ReqStr": 25,
+        "Speed": 1.21716,
+        "Spirit": 178,
+        "SpiritUnreserved": 63,
+        "Str": 97,
+        "TotalDPS": 28842.080002384635
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "staff_base"
+    },
+    "staff_base/projectile/Pinnacle/-100": {
+      "class_name": "Invoker",
+      "foe": "Pinnacle",
+      "kind": "projectile",
+      "level": 95,
+      "locked": [],
+      "main": "FallingThunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -100,
+      "segment": "Projectile",
+      "sha": "40e1e3f545070af09f9eb876d37a29e1fcfb2b3ff9e4d0d5b8a38f3bccf4c07a",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 146513.51,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 308,
+        "EnergyShield": 2568,
+        "Evasion": 5338,
+        "FireResist": 75,
+        "Int": 112,
+        "Life": 2766,
+        "LifeUnreserved": 2766,
+        "LightningMaximumHitTaken": 19050,
+        "LightningResist": 75,
+        "LightningResistTotal": 129,
+        "Mana": 948,
+        "ManaCost": 42,
+        "ManaRegenRecovery": 66,
+        "ManaUnreserved": 948,
+        "PhysicalMaximumHitTaken": 5822,
+        "ProjectileCount": 3,
+        "ReqDex": 147,
+        "ReqInt": 80,
+        "ReqStr": 25,
+        "Speed": 1.21716,
+        "Spirit": 178,
+        "SpiritUnreserved": 63,
+        "Str": 97,
+        "TotalDPS": 240746.01817266003
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "staff_base"
+    },
+    "staff_base/projectile/Pinnacle/-200": {
+      "class_name": "Invoker",
+      "foe": "Pinnacle",
+      "kind": "projectile",
+      "level": 95,
+      "locked": [],
+      "main": "FallingThunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -200,
+      "segment": "Projectile",
+      "sha": "15a02ae330abda47ab29133a603b3cf366ad391ec646e603f2c68ad959ac099d",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 217251.47000000003,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 308,
+        "EnergyShield": 2568,
+        "Evasion": 5338,
+        "FireResist": 75,
+        "Int": 112,
+        "Life": 2766,
+        "LifeUnreserved": 2766,
+        "LightningMaximumHitTaken": 19050,
+        "LightningResist": 75,
+        "LightningResistTotal": 129,
+        "Mana": 948,
+        "ManaCost": 42,
+        "ManaRegenRecovery": 66,
+        "ManaUnreserved": 948,
+        "PhysicalMaximumHitTaken": 5822,
+        "ProjectileCount": 3,
+        "ReqDex": 147,
+        "ReqInt": 80,
+        "ReqStr": 25,
+        "Speed": 1.21716,
+        "Spirit": 178,
+        "SpiritUnreserved": 63,
+        "Str": 97,
+        "TotalDPS": 356980.2289540201
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "staff_base"
+    },
+    "staff_base/projectile/Pinnacle/-50": {
+      "class_name": "Invoker",
+      "foe": "Pinnacle",
+      "kind": "projectile",
+      "level": 95,
+      "locked": [],
+      "main": "FallingThunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": -50,
+      "segment": "Projectile",
+      "sha": "45c67da667f6be072fbb419b6af94459be2ca9ca2ce23bac3019e158524479ec",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 111144.53,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 308,
+        "EnergyShield": 2568,
+        "Evasion": 5338,
+        "FireResist": 75,
+        "Int": 112,
+        "Life": 2766,
+        "LifeUnreserved": 2766,
+        "LightningMaximumHitTaken": 19050,
+        "LightningResist": 75,
+        "LightningResistTotal": 129,
+        "Mana": 948,
+        "ManaCost": 42,
+        "ManaRegenRecovery": 66,
+        "ManaUnreserved": 948,
+        "PhysicalMaximumHitTaken": 5822,
+        "ProjectileCount": 3,
+        "ReqDex": 147,
+        "ReqInt": 80,
+        "ReqStr": 25,
+        "Speed": 1.21716,
+        "Spirit": 178,
+        "SpiritUnreserved": 63,
+        "Str": 97,
+        "TotalDPS": 182628.91278198003
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "staff_base"
+    },
+    "staff_base/projectile/Pinnacle/None": {
+      "class_name": "Invoker",
+      "foe": "Pinnacle",
+      "kind": "projectile",
+      "level": 95,
+      "locked": [],
+      "main": "FallingThunderPlayer",
+      "missing": [],
+      "points": [
+        116,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "res": null,
+      "segment": "Projectile",
+      "sha": "57b709b76d9268f3aaa37b0b5e9ab05ab6fe25c8a9a4e5cb59b747f05d313c64",
+      "stats": {
+        "Armour": 0,
+        "AverageDamage": 40406.57,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Dex": 308,
+        "EnergyShield": 2568,
+        "Evasion": 5338,
+        "FireResist": 75,
+        "Int": 112,
+        "Life": 2766,
+        "LifeUnreserved": 2766,
+        "LightningMaximumHitTaken": 19050,
+        "LightningResist": 75,
+        "LightningResistTotal": 129,
+        "Mana": 948,
+        "ManaCost": 42,
+        "ManaRegenRecovery": 66,
+        "ManaUnreserved": 948,
+        "PhysicalMaximumHitTaken": 5822,
+        "ProjectileCount": 3,
+        "ReqDex": 147,
+        "ReqInt": 80,
+        "ReqStr": 25,
+        "Speed": 1.21716,
+        "Spirit": 178,
+        "SpiritUnreserved": 63,
+        "Str": 97,
+        "TotalDPS": 66394.70200062
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 3",
+          "Used when you start Bleeding"
+        ]
+      ],
+      "warnings": [],
+      "who": "staff_base"
+    },
+    "wind/all/Pinnacle/-100": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 91,
+      "locked": [],
+      "main": "ByrnabasTornadoLightningPlayer",
+      "missing": [],
+      "points": [
+        115,
+        8,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "res": -100,
+      "segment": "Storm Caster",
+      "sha": "26021d49b73fffc222c52f973c0a239521e84261dce35321ab02d3330cf26c99",
+      "stats": {
+        "Armour": 133,
+        "AverageDamage": 43662.13,
+        "ChaosResist": 75,
+        "ColdResist": 71,
+        "Dex": 12,
+        "EnergyShield": 0,
+        "Evasion": 21,
+        "FireResist": 66,
+        "Int": 283,
+        "Life": 1524,
+        "LifeUnreserved": 518,
+        "LightningMaximumHitTaken": 16118,
+        "LightningResist": 75,
+        "LightningResistTotal": 82,
+        "Mana": 4285,
+        "ManaCost": 1475,
+        "ManaRegenRecovery": 283.7,
+        "ManaUnreserved": 4285,
+        "PhysicalMaximumHitTaken": 5319,
+        "ReqDex": 5,
+        "ReqInt": 147,
+        "ReqStr": 24,
+        "Speed": 0,
+        "Spirit": 130,
+        "SpiritUnreserved": 0,
+        "Str": 27,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 1 available)."
+      ],
+      "who": "wind"
+    },
+    "wind/all/Pinnacle/-200": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 91,
+      "locked": [],
+      "main": "ByrnabasTornadoLightningPlayer",
+      "missing": [],
+      "points": [
+        115,
+        8,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "res": -200,
+      "segment": "Storm Caster",
+      "sha": "eff366466a9d73d1a67c9aa0493130505f5442ed241d7dbb5aad8f509f3d75ad",
+      "stats": {
+        "Armour": 133,
+        "AverageDamage": 65493.195,
+        "ChaosResist": 75,
+        "ColdResist": 71,
+        "Dex": 12,
+        "EnergyShield": 0,
+        "Evasion": 21,
+        "FireResist": 66,
+        "Int": 283,
+        "Life": 1524,
+        "LifeUnreserved": 518,
+        "LightningMaximumHitTaken": 16118,
+        "LightningResist": 75,
+        "LightningResistTotal": 82,
+        "Mana": 4285,
+        "ManaCost": 1475,
+        "ManaRegenRecovery": 283.7,
+        "ManaUnreserved": 4285,
+        "PhysicalMaximumHitTaken": 5319,
+        "ReqDex": 5,
+        "ReqInt": 147,
+        "ReqStr": 24,
+        "Speed": 0,
+        "Spirit": 130,
+        "SpiritUnreserved": 0,
+        "Str": 27,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 1 available)."
+      ],
+      "who": "wind"
+    },
+    "wind/all/Pinnacle/-50": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 91,
+      "locked": [],
+      "main": "ByrnabasTornadoLightningPlayer",
+      "missing": [],
+      "points": [
+        115,
+        8,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "res": -50,
+      "segment": "Storm Caster",
+      "sha": "de7e56cc129767c82dd331441cc26630592cad573a2e8aa14df4c1f329d1d81f",
+      "stats": {
+        "Armour": 133,
+        "AverageDamage": 32746.5975,
+        "ChaosResist": 75,
+        "ColdResist": 71,
+        "Dex": 12,
+        "EnergyShield": 0,
+        "Evasion": 21,
+        "FireResist": 66,
+        "Int": 283,
+        "Life": 1524,
+        "LifeUnreserved": 518,
+        "LightningMaximumHitTaken": 16118,
+        "LightningResist": 75,
+        "LightningResistTotal": 82,
+        "Mana": 4285,
+        "ManaCost": 1475,
+        "ManaRegenRecovery": 283.7,
+        "ManaUnreserved": 4285,
+        "PhysicalMaximumHitTaken": 5319,
+        "ReqDex": 5,
+        "ReqInt": 147,
+        "ReqStr": 24,
+        "Speed": 0,
+        "Spirit": 130,
+        "SpiritUnreserved": 0,
+        "Str": 27,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 1 available)."
+      ],
+      "who": "wind"
+    },
+    "wind/all/Pinnacle/0": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 91,
+      "locked": [],
+      "main": "ByrnabasTornadoLightningPlayer",
+      "missing": [],
+      "points": [
+        115,
+        8,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "res": 0,
+      "segment": "Storm Caster",
+      "sha": "b6a22c4d6e928a3ad361cf6f4abb423fa9f838a1abf2a9df196584306583a01f",
+      "stats": {
+        "Armour": 133,
+        "AverageDamage": 21831.065,
+        "ChaosResist": 75,
+        "ColdResist": 71,
+        "Dex": 12,
+        "EnergyShield": 0,
+        "Evasion": 21,
+        "FireResist": 66,
+        "Int": 283,
+        "Life": 1524,
+        "LifeUnreserved": 518,
+        "LightningMaximumHitTaken": 16118,
+        "LightningResist": 75,
+        "LightningResistTotal": 82,
+        "Mana": 4285,
+        "ManaCost": 1475,
+        "ManaRegenRecovery": 283.7,
+        "ManaUnreserved": 4285,
+        "PhysicalMaximumHitTaken": 5319,
+        "ReqDex": 5,
+        "ReqInt": 147,
+        "ReqStr": 24,
+        "Speed": 0,
+        "Spirit": 130,
+        "SpiritUnreserved": 0,
+        "Str": 27,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 1 available)."
+      ],
+      "who": "wind"
+    },
+    "wind/all/Pinnacle/50": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "all",
+      "level": 91,
+      "locked": [],
+      "main": "ByrnabasTornadoLightningPlayer",
+      "missing": [],
+      "points": [
+        115,
+        8,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "res": 50,
+      "segment": "Storm Caster",
+      "sha": "cae7fc13dee6af024a498094e85b142a4726d746634d4e8221cd583e6d5b9526",
+      "stats": {
+        "Armour": 133,
+        "AverageDamage": 10915.5325,
+        "ChaosResist": 75,
+        "ColdResist": 71,
+        "Dex": 12,
+        "EnergyShield": 0,
+        "Evasion": 21,
+        "FireResist": 66,
+        "Int": 283,
+        "Life": 1524,
+        "LifeUnreserved": 518,
+        "LightningMaximumHitTaken": 16118,
+        "LightningResist": 75,
+        "LightningResistTotal": 82,
+        "Mana": 4285,
+        "ManaCost": 1475,
+        "ManaRegenRecovery": 283.7,
+        "ManaUnreserved": 4285,
+        "PhysicalMaximumHitTaken": 5319,
+        "ReqDex": 5,
+        "ReqInt": 147,
+        "ReqStr": 24,
+        "Speed": 0,
+        "Spirit": 130,
+        "SpiritUnreserved": 0,
+        "Str": 27,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 1 available)."
+      ],
+      "who": "wind"
+    },
+    "wind/base/Pinnacle/None": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "base",
+      "level": 91,
+      "locked": [],
+      "main": "ByrnabasTornadoLightningPlayer",
+      "missing": [],
+      "points": [
+        115,
+        8,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "res": null,
+      "segment": "Storm Caster",
+      "sha": "55870dc83f9874567fcde812082c796b9bc7f3ee032c1b0dc4901c0a9bd3ae97",
+      "stats": {
+        "Armour": 133,
+        "AverageDamage": 10915.5325,
+        "ChaosResist": 75,
+        "ColdResist": 71,
+        "Dex": 12,
+        "EnergyShield": 0,
+        "Evasion": 21,
+        "FireResist": 66,
+        "Int": 283,
+        "Life": 1524,
+        "LifeUnreserved": 518,
+        "LightningMaximumHitTaken": 16118,
+        "LightningResist": 75,
+        "LightningResistTotal": 82,
+        "Mana": 4285,
+        "ManaCost": 1475,
+        "ManaRegenRecovery": 283.7,
+        "ManaUnreserved": 4285,
+        "PhysicalMaximumHitTaken": 5319,
+        "ReqDex": 5,
+        "ReqInt": 147,
+        "ReqStr": 24,
+        "Speed": 0,
+        "Spirit": 130,
+        "SpiritUnreserved": 0,
+        "Str": 27,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 1 available)."
+      ],
+      "who": "wind"
+    },
+    "wind/base/Uber/None": {
+      "class_name": "Infernalist",
+      "foe": "Uber",
+      "kind": "base",
+      "level": 91,
+      "locked": [],
+      "main": "ByrnabasTornadoLightningPlayer",
+      "missing": [],
+      "points": [
+        115,
+        8,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "res": null,
+      "segment": "Storm Caster",
+      "sha": "27af7f3d1ada88564723c4fdd363af3836070249dd93f794dd3292c5805aaeb2",
+      "stats": {
+        "Armour": 133,
+        "AverageDamage": 3274.65975,
+        "ChaosResist": 75,
+        "ColdResist": 71,
+        "Dex": 12,
+        "EnergyShield": 0,
+        "Evasion": 21,
+        "FireResist": 66,
+        "Int": 283,
+        "Life": 1524,
+        "LifeUnreserved": 518,
+        "LightningMaximumHitTaken": 13803,
+        "LightningResist": 75,
+        "LightningResistTotal": 82,
+        "Mana": 4285,
+        "ManaCost": 1475,
+        "ManaRegenRecovery": 283.7,
+        "ManaUnreserved": 4285,
+        "PhysicalMaximumHitTaken": 5276,
+        "ReqDex": 5,
+        "ReqInt": 147,
+        "ReqStr": 24,
+        "Speed": 0,
+        "Spirit": 130,
+        "SpiritUnreserved": 0,
+        "Str": 27,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 1 available)."
+      ],
+      "who": "wind"
+    },
+    "wind/lightning/Pinnacle/-100": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 91,
+      "locked": [],
+      "main": "ByrnabasTornadoLightningPlayer",
+      "missing": [],
+      "points": [
+        115,
+        8,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "res": -100,
+      "segment": "Storm Caster",
+      "sha": "2bc5b8382867653dbe2016c447d34f8b0180dc6eb77cabc2e60c8efada53580c",
+      "stats": {
+        "Armour": 133,
+        "AverageDamage": 30815.935,
+        "ChaosResist": 75,
+        "ColdResist": 71,
+        "Dex": 12,
+        "EnergyShield": 0,
+        "Evasion": 21,
+        "FireResist": 66,
+        "Int": 283,
+        "Life": 1524,
+        "LifeUnreserved": 518,
+        "LightningMaximumHitTaken": 16118,
+        "LightningResist": 75,
+        "LightningResistTotal": 82,
+        "Mana": 4285,
+        "ManaCost": 1475,
+        "ManaRegenRecovery": 283.7,
+        "ManaUnreserved": 4285,
+        "PhysicalMaximumHitTaken": 5319,
+        "ReqDex": 5,
+        "ReqInt": 147,
+        "ReqStr": 24,
+        "Speed": 0,
+        "Spirit": 130,
+        "SpiritUnreserved": 0,
+        "Str": 27,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 1 available)."
+      ],
+      "who": "wind"
+    },
+    "wind/lightning/Pinnacle/-200": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 91,
+      "locked": [],
+      "main": "ByrnabasTornadoLightningPlayer",
+      "missing": [],
+      "points": [
+        115,
+        8,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "res": -200,
+      "segment": "Storm Caster",
+      "sha": "d3946093125fa238b3191608d206894aed35526cbac15e207fc9dc4bb6a60bc3",
+      "stats": {
+        "Armour": 133,
+        "AverageDamage": 44082.87,
+        "ChaosResist": 75,
+        "ColdResist": 71,
+        "Dex": 12,
+        "EnergyShield": 0,
+        "Evasion": 21,
+        "FireResist": 66,
+        "Int": 283,
+        "Life": 1524,
+        "LifeUnreserved": 518,
+        "LightningMaximumHitTaken": 16118,
+        "LightningResist": 75,
+        "LightningResistTotal": 82,
+        "Mana": 4285,
+        "ManaCost": 1475,
+        "ManaRegenRecovery": 283.7,
+        "ManaUnreserved": 4285,
+        "PhysicalMaximumHitTaken": 5319,
+        "ReqDex": 5,
+        "ReqInt": 147,
+        "ReqStr": 24,
+        "Speed": 0,
+        "Spirit": 130,
+        "SpiritUnreserved": 0,
+        "Str": 27,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 1 available)."
+      ],
+      "who": "wind"
+    },
+    "wind/lightning/Pinnacle/-50": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 91,
+      "locked": [],
+      "main": "ByrnabasTornadoLightningPlayer",
+      "missing": [],
+      "points": [
+        115,
+        8,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "res": -50,
+      "segment": "Storm Caster",
+      "sha": "da8cd924013860f22d4eabea52b4d03f82f53351de4b70c08387fbb0b53090f6",
+      "stats": {
+        "Armour": 133,
+        "AverageDamage": 24182.467500000006,
+        "ChaosResist": 75,
+        "ColdResist": 71,
+        "Dex": 12,
+        "EnergyShield": 0,
+        "Evasion": 21,
+        "FireResist": 66,
+        "Int": 283,
+        "Life": 1524,
+        "LifeUnreserved": 518,
+        "LightningMaximumHitTaken": 16118,
+        "LightningResist": 75,
+        "LightningResistTotal": 82,
+        "Mana": 4285,
+        "ManaCost": 1475,
+        "ManaRegenRecovery": 283.7,
+        "ManaUnreserved": 4285,
+        "PhysicalMaximumHitTaken": 5319,
+        "ReqDex": 5,
+        "ReqInt": 147,
+        "ReqStr": 24,
+        "Speed": 0,
+        "Spirit": 130,
+        "SpiritUnreserved": 0,
+        "Str": 27,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 1 available)."
+      ],
+      "who": "wind"
+    },
+    "wind/lightning/Pinnacle/0": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 91,
+      "locked": [],
+      "main": "ByrnabasTornadoLightningPlayer",
+      "missing": [],
+      "points": [
+        115,
+        8,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "res": 0,
+      "segment": "Storm Caster",
+      "sha": "fadb880939775ca227a6c06d0061d396b900d46714802e6556dd1a014fe3b888",
+      "stats": {
+        "Armour": 133,
+        "AverageDamage": 17549,
+        "ChaosResist": 75,
+        "ColdResist": 71,
+        "Dex": 12,
+        "EnergyShield": 0,
+        "Evasion": 21,
+        "FireResist": 66,
+        "Int": 283,
+        "Life": 1524,
+        "LifeUnreserved": 518,
+        "LightningMaximumHitTaken": 16118,
+        "LightningResist": 75,
+        "LightningResistTotal": 82,
+        "Mana": 4285,
+        "ManaCost": 1475,
+        "ManaRegenRecovery": 283.7,
+        "ManaUnreserved": 4285,
+        "PhysicalMaximumHitTaken": 5319,
+        "ReqDex": 5,
+        "ReqInt": 147,
+        "ReqStr": 24,
+        "Speed": 0,
+        "Spirit": 130,
+        "SpiritUnreserved": 0,
+        "Str": 27,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 1 available)."
+      ],
+      "who": "wind"
+    },
+    "wind/lightning/Pinnacle/50": {
+      "class_name": "Infernalist",
+      "foe": "Pinnacle",
+      "kind": "lightning",
+      "level": 91,
+      "locked": [],
+      "main": "ByrnabasTornadoLightningPlayer",
+      "missing": [],
+      "points": [
+        115,
+        8,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "res": 50,
+      "segment": "Storm Caster",
+      "sha": "368bc2fdb7513b2fc75edfad47f7e4791941060635d820d8d535135c3dc98794",
+      "stats": {
+        "Armour": 133,
+        "AverageDamage": 10915.5325,
+        "ChaosResist": 75,
+        "ColdResist": 71,
+        "Dex": 12,
+        "EnergyShield": 0,
+        "Evasion": 21,
+        "FireResist": 66,
+        "Int": 283,
+        "Life": 1524,
+        "LifeUnreserved": 518,
+        "LightningMaximumHitTaken": 16118,
+        "LightningResist": 75,
+        "LightningResistTotal": 82,
+        "Mana": 4285,
+        "ManaCost": 1475,
+        "ManaRegenRecovery": 283.7,
+        "ManaUnreserved": 4285,
+        "PhysicalMaximumHitTaken": 5319,
+        "ReqDex": 5,
+        "ReqInt": 147,
+        "ReqStr": 24,
+        "Speed": 0,
+        "Spirit": 130,
+        "SpiritUnreserved": 0,
+        "Str": 27,
+        "TotalDPS": 0
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 1 available)."
+      ],
+      "who": "wind"
+    }
+  },
+  "reverse_equal": true,
+  "scope": "104d87c68683f87be74f82176e337c710a012a72cb49a37c33cd6ee36ed7bca9",
+  "script": "8b9e2bacdeaa616df1820cce800d1d2016a1ac70176ca134749c8d4fa3862443",
+  "sources": {
+    "113": "f1b9b4f336884ccdd4eccb22119755aeaec3bccf9ffbb81379ae70b125fb5491",
+    "73": "1ab05e25e3ab84ccbe9fbcf912a404536b15dc10842ed5b7ee5849257732af80",
+    "bear94": "cc825ec7ee77665ecfdc739f7ba0cd90c2b62f88b5d2bec91892e93f7de7f8a6",
+    "bear95": "ca10382ba95c83b1ebb84d5d828e4b3433fdb5ce3b4c4825d87c65298ee0e2c6",
+    "disc_base": "c06e06f0fbdac3241d3cb6a45758a5eae4473d6e9ad05f6b0588e878a10350eb",
+    "geyser": "56a0880e8b401eede8a1451273033523b82f68a2dd3c3cb219a0a3fb3232c6d7",
+    "hammer_base": "2b17e86978aadd9f696accc3e1256ab201a0f9fa49176dc07f11a45cc622f689",
+    "staff_base": "41f51095b8ad8c88802a32fb3a04dad346d8820f19271c47bba27d9b43cd698b",
+    "wind": "286ed02208d0692faf9cb0b9af1ffd608b76ede8099a9b9ba0f48753fa5d6738"
+  },
+  "tests": 83
+}

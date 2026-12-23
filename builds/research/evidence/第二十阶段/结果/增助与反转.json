@@ -1,0 +1,954 @@
+{
+  "results": {
+    "0/Fire Attunement/-100": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportAddedFireDamagePlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": false,
+      "expected": [
+        "SupportAddedFireDamagePlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": -100,
+      "result": 1915.6454077903536,
+      "sha": "35af42219a1db9078b5944a08e956d38c63931d29fc6e838105b3f6c5c8761bc",
+      "support": "Fire Attunement",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "0/Fire Attunement/-50": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportAddedFireDamagePlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": false,
+      "expected": [
+        "SupportAddedFireDamagePlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": -50,
+      "result": 1497.2439997903537,
+      "sha": "bfa4694c85cb1141ae30801f9fead7817540dc7f724ed9241bda6dcea260a0a3",
+      "support": "Fire Attunement",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "0/Fire Attunement/0": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportAddedFireDamagePlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": false,
+      "expected": [
+        "SupportAddedFireDamagePlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": 0,
+      "result": 1078.8425917903537,
+      "sha": "838cd349b5fc62bfe66e7667d54bf0f931ed9eb8684f8b5507af5dd106c38609",
+      "support": "Fire Attunement",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "0/Fire Attunement/50": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportAddedFireDamagePlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": false,
+      "expected": [
+        "SupportAddedFireDamagePlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": 50,
+      "result": 718.7175997903536,
+      "sha": "4953807cd6020d37b1090f558b0f3516263964e5cc23d6380e05e6d35189c47b",
+      "support": "Fire Attunement",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "0/Heft/-100": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportHeftPlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": false,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportHeftPlayer",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": -100,
+      "result": 2008.5703140792734,
+      "sha": "5ff6de12f48dfc98df1a07e11f73ed2bc29743adcd0580c47c20524de54aebfe",
+      "support": "Heft",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "0/Heft/-50": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportHeftPlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": false,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportHeftPlayer",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": -50,
+      "result": 1585.7755620792732,
+      "sha": "1042942d6e5e2b3e6b2ae3e588fe0776bc53466b103a10679e37ff5985581606",
+      "support": "Heft",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "0/Heft/0": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportHeftPlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": false,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportHeftPlayer",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": 0,
+      "result": 1162.9808100792732,
+      "sha": "081b0b8041037d19b5717d8fad4fec23337850b4689a8f36c75f005599346d37",
+      "support": "Heft",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "0/Heft/50": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportHeftPlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": false,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportHeftPlayer",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": 50,
+      "result": 765.7139710392731,
+      "sha": "1150f3420f79e64d653d877e6be380ff8f1b4614c3b7c4ab9cc37e2b7facf3ea",
+      "support": "Heft",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "0/original/-100": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportRakiatasFlowPlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": false,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportRakiatasFlowPlayer",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": -100,
+      "result": 1933.2187837903537,
+      "sha": "212222eab77bc66b520113004bb9ac0e701596313a5ee0fba34ef4fe87822f28",
+      "support": "original",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "0/original/-50": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportRakiatasFlowPlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": false,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportRakiatasFlowPlayer",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": -50,
+      "result": 1510.4240317903539,
+      "sha": "a00486ef61e6ae037728dcdf07a0ae9d003f18b379949a32b877841b2b98d3d7",
+      "support": "original",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "0/original/0": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportRakiatasFlowPlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": false,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportRakiatasFlowPlayer",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": 0,
+      "result": 1087.6292797903536,
+      "sha": "396a37169c76df6d9fe976f013e92fbc4ddfd15999f079f3873ce59775f36386",
+      "support": "original",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "0/original/50": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportRakiatasFlowPlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": false,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportRakiatasFlowPlayer",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": 50,
+      "result": 690.3624407503536,
+      "sha": "581be7f3cb798e13375b6bd962c5813e971b44c375d8273a8b4e7c4a6d2c12aa",
+      "support": "original",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "0/remove/-100": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": false,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": -100,
+      "result": 1933.2187837903537,
+      "sha": "e879369a94deb40fd410846c12a8919dbc3ec3b96835c82257f183943c3a68dd",
+      "support": "remove",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "0/remove/-50": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": false,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": -50,
+      "result": 1510.4240317903539,
+      "sha": "a9741b84f60550edeccba80d99a5f3cbe58c28dece6eda57304c96182dcf4cc7",
+      "support": "remove",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "0/remove/0": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": false,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": 0,
+      "result": 1087.6292797903536,
+      "sha": "37c8cadeb8b9115b1a9151ef0d94002f6dd3537d2a5d40ccb2e2485d1fb4d6bb",
+      "support": "remove",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "0/remove/50": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": false,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": 50,
+      "result": 690.3624407503536,
+      "sha": "0faf2b8fe5e3be456875fad4ab3a346fa1a800c237e48cf7310341f3485ad7e4",
+      "support": "remove",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "1/Fire Attunement/-100": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportAddedFireDamagePlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": true,
+      "expected": [
+        "SupportAddedFireDamagePlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": -100,
+      "result": 1944.628064569095,
+      "sha": "4290dc1f8587465f6edd4bd5ea9b624986e0c4000f18144fb916cf3e204897bb",
+      "support": "Fire Attunement",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "1/Fire Attunement/-50": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportAddedFireDamagePlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": true,
+      "expected": [
+        "SupportAddedFireDamagePlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": -50,
+      "result": 1520.2827205690949,
+      "sha": "23ffd82936e1ea94b7111f7d6dfe715bef0a7c3bacdfacd27a04b836d1bdcc4c",
+      "support": "Fire Attunement",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "1/Fire Attunement/0": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportAddedFireDamagePlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": true,
+      "expected": [
+        "SupportAddedFireDamagePlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": 0,
+      "result": 1095.937376569095,
+      "sha": "d360bcb1ab1862dc21404808257cc08a502a3881e221a879eca76d96837413b9",
+      "support": "Fire Attunement",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "1/Fire Attunement/50": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportAddedFireDamagePlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": true,
+      "expected": [
+        "SupportAddedFireDamagePlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": 50,
+      "result": 730.721274169095,
+      "sha": "7c717b5bdf6557fac89381ec708e51e795d43291d9f75ce3cf9e935fe02abd91",
+      "support": "Fire Attunement",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "1/Heft/-100": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportHeftPlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": true,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportHeftPlayer",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": -100,
+      "result": 2039.032207034539,
+      "sha": "c34b0bdac692504fa1b06640f1b9112e1be462af7b09eb53417ceec4007a5362",
+      "support": "Heft",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "1/Heft/-50": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportHeftPlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": true,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportHeftPlayer",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": -50,
+      "result": 1610.2935190345388,
+      "sha": "dedb889aa93e7196edccc44b802d464c3e9c0fd1f0c7188ed6e5a9124fd90fdb",
+      "support": "Heft",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "1/Heft/0": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportHeftPlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": true,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportHeftPlayer",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": 0,
+      "result": 1181.5548310345391,
+      "sha": "da523fb753ee8990585ae7defa4f206cf9c0afd199df56e5687edae9513c9602",
+      "support": "Heft",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "1/Heft/50": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportHeftPlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": true,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportHeftPlayer",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": 50,
+      "result": 778.685186234539,
+      "sha": "2b9845bb97cae7221ccf81806c557441f712fe83396e1a3b8004df243866a081",
+      "support": "Heft",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "1/original/-100": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportRakiatasFlowPlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": true,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportRakiatasFlowPlayer",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 1,
+      "resistance": -100,
+      "result": 273.11573176909485,
+      "sha": "c5dfa079d83d11857534b185bb21ce7ddbbc0edbf3f6e9c0e5f9545e897ba5cc",
+      "support": "original",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "1/original/-50": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportRakiatasFlowPlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": true,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportRakiatasFlowPlayer",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 1,
+      "resistance": -50,
+      "result": 701.8544197690946,
+      "sha": "33a6e7c9910fcede0f2f59e1c17ea39640a997010fe2b42ad562f48ef55f41a7",
+      "support": "original",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "1/original/0": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportRakiatasFlowPlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": true,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportRakiatasFlowPlayer",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 1,
+      "resistance": 0,
+      "result": 1104.724064569095,
+      "sha": "c740ac3d0ff5a6bb0d36a20611c089d912f68c56cef7860badb270e02726bf21",
+      "support": "original",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "1/original/50": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportRakiatasFlowPlayer",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": true,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportRakiatasFlowPlayer",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 1,
+      "resistance": 50,
+      "result": 1533.4627525690948,
+      "sha": "dcb53c4c2859b90eb105e7f7ef238f709e37b1f7e546898b2dc3a394e217b39a",
+      "support": "original",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "1/remove/-100": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": true,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": -100,
+      "result": 1962.2014405690948,
+      "sha": "184ecaea86be421b418d25c445a4519e72954e50b49866e29d008e5ac1f8662b",
+      "support": "remove",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "1/remove/-50": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": true,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": -50,
+      "result": 1533.4627525690948,
+      "sha": "c1c73f73ff6fcdb505f01f417f0cb206068d55e88bc5a537a9434d7e53635931",
+      "support": "remove",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "1/remove/0": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": true,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": 0,
+      "result": 1104.724064569095,
+      "sha": "7fb7d7c8fb45c87fce6d92c1854d3e0fc9788f0ddff6ff7528b7bff997ceaa06",
+      "support": "remove",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    },
+    "1/remove/50": {
+      "active": [
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer",
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo"
+      ],
+      "empowered": true,
+      "expected": [
+        "SupportAftershockChancePlayerTwo",
+        "SupportEfficiencyPlayerTwo",
+        "SupportVoranasSiege",
+        "SupportZerphisLegacyPlayer"
+      ],
+      "invert": 0,
+      "resistance": 50,
+      "result": 701.8544197690946,
+      "sha": "a3915a20922dbb2b23539ca20d309969624965fb56aad369253e9d3827710035",
+      "support": "remove",
+      "verified": true,
+      "warnings": [
+        "You do not meet the Dexterity requirement of 凤鸣 之足, Daggerfoot Shoes",
+        "You do not meet the Intelligence requirement of Rampage",
+        "You do not meet the Strength requirement of Overwhelming Presence",
+        "You have allocated 1 too many weapon set 1 passives",
+        "You have allocated 1 too many weapon set 3 passives"
+      ]
+    }
+  },
+  "reverse_equal": true,
+  "scope": "104d87c68683f87be74f82176e337c710a012a72cb49a37c33cd6ee36ed7bca9",
+  "script": "ddb79620eaf1ec0f1a1f9fe63c414d4242b8a6f910142ea0b760a6828620ad8a",
+  "source": "079def6f846066f59ea5bd104b9fe379fac7aa1635041d61a27b716cdae4be0d",
+  "tests": 32,
+  "variant": "26baa121ccf65057322cca00aa6d22be3fb0c551b81067d1f7cc453d8ae41fda"
+}

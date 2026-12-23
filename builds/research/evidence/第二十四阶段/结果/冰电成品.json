@@ -1,0 +1,1497 @@
+{
+  "cases": {
+    "eff": {
+      "flow": [
+        {
+          "casts": 53,
+          "duration": 30,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2271,
+          "one_hit_per_cast": 8278,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 53,
+          "duration": 30,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2271,
+          "one_hit_per_cast": 8278,
+          "stalls": 0,
+          "tax": 150
+        },
+        {
+          "casts": 82,
+          "duration": 30,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 2271,
+          "one_hit_per_cast": 12808,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 82,
+          "duration": 30,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 1937,
+          "one_hit_per_cast": 12808,
+          "stalls": 0,
+          "tax": 150
+        },
+        {
+          "casts": 107,
+          "duration": 60,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2271,
+          "one_hit_per_cast": 8357,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 107,
+          "duration": 60,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2271,
+          "one_hit_per_cast": 8357,
+          "stalls": 0,
+          "tax": 150
+        },
+        {
+          "casts": 164,
+          "duration": 60,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 2271,
+          "one_hit_per_cast": 12808,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 164,
+          "duration": 60,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 1599,
+          "one_hit_per_cast": 12808,
+          "stalls": 0,
+          "tax": 150
+        }
+      ],
+      "label": "节省魔力",
+      "main": {
+        "AverageDamage": 4685.90484375,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Duration": 2.31,
+        "EnergyShield": 7530,
+        "FireResist": 75,
+        "Life": 2428,
+        "LightningResist": 75,
+        "ManaCost": 91,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "ProjectileCount": 10,
+        "Speed": 2.742857142857143,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "TotalDPS": 12852.76757142857
+      },
+      "mounted": [
+        "SupportAddedLightningDamagePlayer",
+        "SupportArcaneSurgePlayer",
+        "SupportEfficiencyPlayerTwo",
+        "SupportLightningMasteryPlayer",
+        "SupportPiercePlayerThree"
+      ],
+      "seconds": 249.6,
+      "uber": {
+        "AverageDamage": 1405.771453125,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Duration": 2.31,
+        "EnergyShield": 7530,
+        "FireResist": 75,
+        "Life": 2428,
+        "LightningResist": 75,
+        "ManaCost": 91,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "ProjectileCount": 10,
+        "Speed": 2.742857142857143,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "TotalDPS": 3855.830271428572
+      }
+    },
+    "element": {
+      "flow": [
+        {
+          "casts": 53,
+          "duration": 30,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2210,
+          "one_hit_per_cast": 10348,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 53,
+          "duration": 30,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 1256,
+          "one_hit_per_cast": 10348,
+          "stalls": 0,
+          "tax": 150
+        },
+        {
+          "casts": 82,
+          "duration": 30,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 1365,
+          "one_hit_per_cast": 16010,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 62,
+          "duration": 30,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 0,
+          "one_hit_per_cast": 12105,
+          "stalls": 7.4,
+          "tax": 150
+        },
+        {
+          "casts": 107,
+          "duration": 60,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2210,
+          "one_hit_per_cast": 10445,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 107,
+          "duration": 60,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 266,
+          "one_hit_per_cast": 10445,
+          "stalls": 0,
+          "tax": 150
+        },
+        {
+          "casts": 164,
+          "duration": 60,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 510,
+          "one_hit_per_cast": 16010,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 109,
+          "duration": 60,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 0,
+          "one_hit_per_cast": 10641,
+          "stalls": 20.24,
+          "tax": 150
+        }
+      ],
+      "label": "元素集中",
+      "main": {
+        "AverageDamage": 5857.17925,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Duration": 2.31,
+        "EnergyShield": 7530,
+        "FireResist": 75,
+        "Life": 2428,
+        "LightningResist": 75,
+        "ManaCost": 152,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "ProjectileCount": 10,
+        "Speed": 2.742857142857143,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "TotalDPS": 16065.405942857144
+      },
+      "mounted": [
+        "SupportAddedLightningDamagePlayer",
+        "SupportArcaneSurgePlayer",
+        "SupportElementalFocusPlayer",
+        "SupportLightningMasteryPlayer",
+        "SupportPiercePlayerThree"
+      ],
+      "seconds": 416.91,
+      "uber": {
+        "AverageDamage": 1757.153775,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Duration": 2.31,
+        "EnergyShield": 7530,
+        "FireResist": 75,
+        "Life": 2428,
+        "LightningResist": 75,
+        "ManaCost": 152,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "ProjectileCount": 10,
+        "Speed": 2.742857142857143,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "TotalDPS": 4819.6217828571425
+      }
+    },
+    "hold": {
+      "flow": [
+        {
+          "casts": 53,
+          "duration": 30,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2210,
+          "one_hit_per_cast": 8278,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 53,
+          "duration": 30,
+          "duty": 0.65,
+          "effective": 1.15,
+          "lowest": 2210,
+          "one_hit_per_cast": 9520,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 53,
+          "duration": 30,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 1256,
+          "one_hit_per_cast": 8278,
+          "stalls": 0,
+          "tax": 150
+        },
+        {
+          "casts": 53,
+          "duration": 30,
+          "duty": 0.65,
+          "effective": 1.15,
+          "lowest": 1256,
+          "one_hit_per_cast": 9520,
+          "stalls": 0,
+          "tax": 150
+        },
+        {
+          "casts": 82,
+          "duration": 30,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 1365,
+          "one_hit_per_cast": 12808,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 82,
+          "duration": 30,
+          "duty": 1.0,
+          "effective": 1.15,
+          "lowest": 1365,
+          "one_hit_per_cast": 14729,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 62,
+          "duration": 30,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 0,
+          "one_hit_per_cast": 9684,
+          "stalls": 7.4,
+          "tax": 150
+        },
+        {
+          "casts": 62,
+          "duration": 30,
+          "duty": 1.0,
+          "effective": 1.15,
+          "lowest": 0,
+          "one_hit_per_cast": 11137,
+          "stalls": 7.4,
+          "tax": 150
+        },
+        {
+          "casts": 107,
+          "duration": 60,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2210,
+          "one_hit_per_cast": 8357,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 107,
+          "duration": 60,
+          "duty": 0.65,
+          "effective": 1.15,
+          "lowest": 2210,
+          "one_hit_per_cast": 9610,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 107,
+          "duration": 60,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 266,
+          "one_hit_per_cast": 8357,
+          "stalls": 0,
+          "tax": 150
+        },
+        {
+          "casts": 107,
+          "duration": 60,
+          "duty": 0.65,
+          "effective": 1.15,
+          "lowest": 266,
+          "one_hit_per_cast": 9610,
+          "stalls": 0,
+          "tax": 150
+        },
+        {
+          "casts": 164,
+          "duration": 60,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 510,
+          "one_hit_per_cast": 12808,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 164,
+          "duration": 60,
+          "duty": 1.0,
+          "effective": 1.15,
+          "lowest": 510,
+          "one_hit_per_cast": 14729,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 109,
+          "duration": 60,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 0,
+          "one_hit_per_cast": 8513,
+          "stalls": 20.24,
+          "tax": 150
+        },
+        {
+          "casts": 109,
+          "duration": 60,
+          "duty": 1.0,
+          "effective": 1.15,
+          "lowest": 0,
+          "one_hit_per_cast": 9790,
+          "stalls": 20.24,
+          "tax": 150
+        }
+      ],
+      "label": "保留冰灌注",
+      "main": {
+        "AverageDamage": 4685.90484375,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Duration": 2.31,
+        "EnergyShield": 7530,
+        "FireResist": 75,
+        "Life": 2428,
+        "LightningResist": 75,
+        "ManaCost": 152,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "ProjectileCount": 10,
+        "Speed": 2.742857142857143,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "TotalDPS": 12852.76757142857
+      },
+      "mounted": [
+        "SupportAddedLightningDamagePlayer",
+        "SupportArcaneSurgePlayer",
+        "SupportColdInhibitionPlayer",
+        "SupportLightningMasteryPlayer",
+        "SupportPiercePlayerThree"
+      ],
+      "seconds": 416.91,
+      "uber": {
+        "AverageDamage": 1405.771453125,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Duration": 2.31,
+        "EnergyShield": 7530,
+        "FireResist": 75,
+        "Life": 2428,
+        "LightningResist": 75,
+        "ManaCost": 152,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "ProjectileCount": 10,
+        "Speed": 2.742857142857143,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "TotalDPS": 3855.830271428572
+      }
+    },
+    "plain": {
+      "flow": [
+        {
+          "casts": 53,
+          "duration": 30,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2210,
+          "one_hit_per_cast": 8278,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 53,
+          "duration": 30,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 1256,
+          "one_hit_per_cast": 8278,
+          "stalls": 0,
+          "tax": 150
+        },
+        {
+          "casts": 82,
+          "duration": 30,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 1365,
+          "one_hit_per_cast": 12808,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 62,
+          "duration": 30,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 0,
+          "one_hit_per_cast": 9684,
+          "stalls": 7.4,
+          "tax": 150
+        },
+        {
+          "casts": 107,
+          "duration": 60,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2210,
+          "one_hit_per_cast": 8357,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 107,
+          "duration": 60,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 266,
+          "one_hit_per_cast": 8357,
+          "stalls": 0,
+          "tax": 150
+        },
+        {
+          "casts": 164,
+          "duration": 60,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 510,
+          "one_hit_per_cast": 12808,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 109,
+          "duration": 60,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 0,
+          "one_hit_per_cast": 8513,
+          "stalls": 20.24,
+          "tax": 150
+        }
+      ],
+      "label": "空一孔",
+      "main": {
+        "AverageDamage": 4685.90484375,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Duration": 2.31,
+        "EnergyShield": 7530,
+        "FireResist": 75,
+        "Life": 2428,
+        "LightningResist": 75,
+        "ManaCost": 152,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "ProjectileCount": 10,
+        "Speed": 2.742857142857143,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "TotalDPS": 12852.76757142857
+      },
+      "mounted": [
+        "SupportAddedLightningDamagePlayer",
+        "SupportArcaneSurgePlayer",
+        "SupportLightningMasteryPlayer",
+        "SupportPiercePlayerThree"
+      ],
+      "seconds": 416.91,
+      "uber": {
+        "AverageDamage": 1405.771453125,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Duration": 2.31,
+        "EnergyShield": 7530,
+        "FireResist": 75,
+        "Life": 2428,
+        "LightningResist": 75,
+        "ManaCost": 152,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "ProjectileCount": 10,
+        "Speed": 2.742857142857143,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "TotalDPS": 3855.830271428572
+      }
+    },
+    "power": {
+      "flow": [
+        {
+          "casts": 45,
+          "duration": 30,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2187,
+          "one_hit_per_cast": 9489,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 45,
+          "duration": 30,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 1414,
+          "one_hit_per_cast": 9489,
+          "stalls": 0,
+          "tax": 150
+        },
+        {
+          "casts": 69,
+          "duration": 30,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 1626,
+          "one_hit_per_cast": 14550,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 53,
+          "duration": 30,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 0,
+          "one_hit_per_cast": 11176,
+          "stalls": 6.68,
+          "tax": 150
+        },
+        {
+          "casts": 91,
+          "duration": 60,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2187,
+          "one_hit_per_cast": 9595,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 91,
+          "duration": 60,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 607,
+          "one_hit_per_cast": 9595,
+          "stalls": 0,
+          "tax": 150
+        },
+        {
+          "casts": 139,
+          "duration": 60,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 1049,
+          "one_hit_per_cast": 14656,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 94,
+          "duration": 60,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 0,
+          "one_hit_per_cast": 9911,
+          "stalls": 19.18,
+          "tax": 150
+        }
+      ],
+      "label": "审慎施法",
+      "main": {
+        "AverageDamage": 6326.17334375,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Duration": 2.31,
+        "EnergyShield": 7530,
+        "FireResist": 75,
+        "Life": 2428,
+        "LightningResist": 75,
+        "ManaCost": 175,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "ProjectileCount": 10,
+        "Speed": 2.3285714285714283,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "TotalDPS": 14730.946500446425
+      },
+      "mounted": [
+        "SupportAddedLightningDamagePlayer",
+        "SupportArcaneSurgePlayer",
+        "SupportConsideredCastingPlayer",
+        "SupportLightningMasteryPlayer",
+        "SupportPiercePlayerThree"
+      ],
+      "seconds": 407.5,
+      "uber": {
+        "AverageDamage": 1897.852003125,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Duration": 2.31,
+        "EnergyShield": 7530,
+        "FireResist": 75,
+        "Life": 2428,
+        "LightningResist": 75,
+        "ManaCost": 175,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "ProjectileCount": 10,
+        "Speed": 2.3285714285714283,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "TotalDPS": 4419.283950133928
+      }
+    },
+    "rapid": {
+      "flow": [
+        {
+          "casts": 59,
+          "duration": 30,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2210,
+          "one_hit_per_cast": 9216,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 59,
+          "duration": 30,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 415,
+          "one_hit_per_cast": 9216,
+          "stalls": 0,
+          "tax": 150
+        },
+        {
+          "casts": 90,
+          "duration": 30,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 93,
+          "one_hit_per_cast": 14058,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 62,
+          "duration": 30,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 0,
+          "one_hit_per_cast": 9684,
+          "stalls": 9.49,
+          "tax": 150
+        },
+        {
+          "casts": 118,
+          "duration": 60,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2210,
+          "one_hit_per_cast": 9216,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 109,
+          "duration": 60,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 0,
+          "one_hit_per_cast": 8513,
+          "stalls": 4.75,
+          "tax": 150
+        },
+        {
+          "casts": 167,
+          "duration": 60,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 0,
+          "one_hit_per_cast": 13042,
+          "stalls": 4.48,
+          "tax": 0
+        },
+        {
+          "casts": 109,
+          "duration": 60,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 0,
+          "one_hit_per_cast": 8513,
+          "stalls": 23.95,
+          "tax": 150
+        }
+      ],
+      "label": "快速施法",
+      "main": {
+        "AverageDamage": 4685.90484375,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Duration": 2.31,
+        "EnergyShield": 7530,
+        "FireResist": 75,
+        "Life": 2428,
+        "LightningResist": 75,
+        "ManaCost": 152,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "ProjectileCount": 10,
+        "Speed": 3.028571428571429,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "TotalDPS": 14191.597526785714
+      },
+      "mounted": [
+        "SupportAddedLightningDamagePlayer",
+        "SupportArcaneSurgePlayer",
+        "SupportLightningMasteryPlayer",
+        "SupportPiercePlayerThree",
+        "SupportRapidCastingPlayerTwo"
+      ],
+      "seconds": 460.34,
+      "uber": {
+        "AverageDamage": 1405.771453125,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Duration": 2.31,
+        "EnergyShield": 7530,
+        "FireResist": 75,
+        "Life": 2428,
+        "LightningResist": 75,
+        "ManaCost": 152,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "ProjectileCount": 10,
+        "Speed": 3.028571428571429,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "TotalDPS": 4257.479258035715
+      }
+    },
+    "zenith": {
+      "flow": [
+        {
+          "casts": 53,
+          "duration": 30,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2231,
+          "one_hit_per_cast": 8278,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 53,
+          "duration": 30,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2231,
+          "one_hit_per_cast": 8278,
+          "stalls": 0,
+          "tax": 150
+        },
+        {
+          "casts": 82,
+          "duration": 30,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 2231,
+          "one_hit_per_cast": 12808,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 71,
+          "duration": 30,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 0,
+          "one_hit_per_cast": 11090,
+          "stalls": 3.6,
+          "tax": 150
+        },
+        {
+          "casts": 107,
+          "duration": 60,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2231,
+          "one_hit_per_cast": 8357,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 107,
+          "duration": 60,
+          "duty": 0.65,
+          "effective": 1.0,
+          "lowest": 2231,
+          "one_hit_per_cast": 8357,
+          "stalls": 0,
+          "tax": 150
+        },
+        {
+          "casts": 164,
+          "duration": 60,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 2231,
+          "one_hit_per_cast": 12808,
+          "stalls": 0,
+          "tax": 0
+        },
+        {
+          "casts": 126,
+          "duration": 60,
+          "duty": 1.0,
+          "effective": 1.0,
+          "lowest": 0,
+          "one_hit_per_cast": 9840,
+          "stalls": 13.78,
+          "tax": 150
+        }
+      ],
+      "label": "高魔力条件",
+      "main": {
+        "AverageDamage": 4685.90484375,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Duration": 2.31,
+        "EnergyShield": 7530,
+        "FireResist": 75,
+        "Life": 2428,
+        "LightningResist": 75,
+        "ManaCost": 131,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "ProjectileCount": 10,
+        "Speed": 2.742857142857143,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "TotalDPS": 12852.76757142857
+      },
+      "mounted": [
+        "SupportAddedLightningDamagePlayer",
+        "SupportArcaneSurgePlayer",
+        "SupportLightningMasteryPlayer",
+        "SupportPiercePlayerThree",
+        "SupportZenithPlayerTwo"
+      ],
+      "seconds": 359.31,
+      "uber": {
+        "AverageDamage": 1405.771453125,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Duration": 2.31,
+        "EnergyShield": 7530,
+        "FireResist": 75,
+        "Life": 2428,
+        "LightningResist": 75,
+        "ManaCost": 131,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "ProjectileCount": 10,
+        "Speed": 2.742857142857143,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "TotalDPS": 3855.830271428572
+      }
+    }
+  },
+  "freeze": "800ab7bce632e92ad1930c436b8b22b1993e56195215031f87f05b8d90b0d999",
+  "rows": {
+    "P24SPARK-eff": {
+      "asc": "Disciple of Varashta",
+      "ascId": "Sorceress3",
+      "back": {
+        "asc": true,
+        "gems": [],
+        "groups": [
+          [
+            "Spark",
+            "Pierce III",
+            "Lightning Mastery",
+            "Lightning Attunement",
+            "Arcane Surge",
+            "Efficiency II"
+          ],
+          [
+            "Archmage"
+          ],
+          [
+            "Frost Bomb",
+            "Compressed Duration II",
+            "Magnified Area II",
+            "Efficiency II"
+          ]
+        ],
+        "off": 0,
+        "unknown": []
+      },
+      "buildOrigin": "同档导出",
+      "build_ok": true,
+      "files": {
+        "P24SPARK-eff.build": "c4eddf197800dfde36f33b37e6fc803011c5c6f2aa6e5fc906f0cf3440e3f0ba",
+        "P24SPARK-eff.txt": "a3a48eb256019d0dfe0aa943c9f56897c46d2dc94bd45d67a09b6d89435fae11"
+      },
+      "id": "P24SPARK",
+      "ignored": [],
+      "key": "eff",
+      "label": "节省魔力",
+      "level": 95,
+      "lostPrimary": [],
+      "missing": [],
+      "note": "95级门徒，固定剧情奖励和黄装目标。大法师常驻，电球主攻，寒霜爆提供冰灌注。优先保证不断蓝。",
+      "origin": "本期自研",
+      "passives": 135,
+      "skills": [
+        [
+          "Spark",
+          "Pierce III",
+          "Lightning Mastery",
+          "Lightning Attunement",
+          "Arcane Surge",
+          "Efficiency II"
+        ],
+        [
+          "Archmage"
+        ],
+        [
+          "Frost Bomb",
+          "Compressed Duration II",
+          "Magnified Area II",
+          "Efficiency II"
+        ]
+      ],
+      "source": null,
+      "stats": {
+        "AverageDamage": 4685.90484375,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Duration": 2.31,
+        "EnergyShield": 7530,
+        "FireResist": 75,
+        "Life": 2428,
+        "LightningResist": 75,
+        "ManaCost": 91,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "ProjectileCount": 10,
+        "Speed": 2.742857142857143,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "TotalDPS": 12852.76757142857
+      },
+      "uid": "P24SPARK-eff",
+      "warnings": [],
+      "worn": [
+        [
+          "Weapon 1",
+          "Chiming Staff",
+          "RARE"
+        ],
+        [
+          "Helmet",
+          "Ancestral Tiara",
+          "RARE"
+        ],
+        [
+          "Body Armour",
+          "Feathered Raiment",
+          "RARE"
+        ],
+        [
+          "Gloves",
+          "Sirenscale Gloves",
+          "RARE"
+        ],
+        [
+          "Boots",
+          "Sekhema Sandals",
+          "RARE"
+        ],
+        [
+          "Amulet",
+          "Stellar Amulet",
+          "RARE"
+        ],
+        [
+          "Ring 1",
+          "Prismatic Ring",
+          "RARE"
+        ],
+        [
+          "Ring 2",
+          "Prismatic Ring",
+          "RARE"
+        ],
+        [
+          "Belt",
+          "Utility Belt",
+          "RARE"
+        ],
+        [
+          "Weapon 2",
+          "Oracular Focus",
+          "RARE"
+        ],
+        [
+          "Flask 1",
+          "Ultimate Life Flask",
+          "NORMAL"
+        ],
+        [
+          "Flask 2",
+          "Ultimate Mana Flask",
+          "NORMAL"
+        ],
+        [
+          "Charm 1",
+          "Thawing Charm",
+          "NORMAL"
+        ],
+        [
+          "Charm 2",
+          "Stone Charm",
+          "NORMAL"
+        ],
+        [
+          "Charm 3",
+          "Staunching Charm",
+          "NORMAL"
+        ]
+      ]
+    },
+    "P24SPARK-element": {
+      "asc": "Disciple of Varashta",
+      "ascId": "Sorceress3",
+      "back": {
+        "asc": true,
+        "gems": [],
+        "groups": [
+          [
+            "Spark",
+            "Pierce III",
+            "Lightning Mastery",
+            "Lightning Attunement",
+            "Arcane Surge",
+            "Elemental Focus"
+          ],
+          [
+            "Archmage"
+          ],
+          [
+            "Frost Bomb",
+            "Compressed Duration II",
+            "Magnified Area II",
+            "Efficiency II"
+          ]
+        ],
+        "off": 0,
+        "unknown": []
+      },
+      "buildOrigin": "同档导出",
+      "build_ok": true,
+      "files": {
+        "P24SPARK-element.build": "2ffbf88d4f4f78d627e60d6a7025a88c0a4345a4406d596de0f05b3157153431",
+        "P24SPARK-element.txt": "a5f032bc5c96c46fd19537e20db800eb69a9012df28dccb2990f937f48a8afcd"
+      },
+      "id": "P24SPARK",
+      "ignored": [],
+      "key": "element",
+      "label": "元素集中",
+      "level": 95,
+      "lostPrimary": [],
+      "missing": [],
+      "note": "95级门徒，固定剧情奖励和黄装目标。大法师常驻，电球主攻，寒霜爆提供冰灌注。只比较直伤，不能用这次电球施加感电。",
+      "origin": "本期自研",
+      "passives": 135,
+      "skills": [
+        [
+          "Spark",
+          "Pierce III",
+          "Lightning Mastery",
+          "Lightning Attunement",
+          "Arcane Surge",
+          "Elemental Focus"
+        ],
+        [
+          "Archmage"
+        ],
+        [
+          "Frost Bomb",
+          "Compressed Duration II",
+          "Magnified Area II",
+          "Efficiency II"
+        ]
+      ],
+      "source": null,
+      "stats": {
+        "AverageDamage": 5857.17925,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Duration": 2.31,
+        "EnergyShield": 7530,
+        "FireResist": 75,
+        "Life": 2428,
+        "LightningResist": 75,
+        "ManaCost": 152,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "ProjectileCount": 10,
+        "Speed": 2.742857142857143,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "TotalDPS": 16065.405942857144
+      },
+      "uid": "P24SPARK-element",
+      "warnings": [],
+      "worn": [
+        [
+          "Weapon 1",
+          "Chiming Staff",
+          "RARE"
+        ],
+        [
+          "Helmet",
+          "Ancestral Tiara",
+          "RARE"
+        ],
+        [
+          "Body Armour",
+          "Feathered Raiment",
+          "RARE"
+        ],
+        [
+          "Gloves",
+          "Sirenscale Gloves",
+          "RARE"
+        ],
+        [
+          "Boots",
+          "Sekhema Sandals",
+          "RARE"
+        ],
+        [
+          "Amulet",
+          "Stellar Amulet",
+          "RARE"
+        ],
+        [
+          "Ring 1",
+          "Prismatic Ring",
+          "RARE"
+        ],
+        [
+          "Ring 2",
+          "Prismatic Ring",
+          "RARE"
+        ],
+        [
+          "Belt",
+          "Utility Belt",
+          "RARE"
+        ],
+        [
+          "Weapon 2",
+          "Oracular Focus",
+          "RARE"
+        ],
+        [
+          "Flask 1",
+          "Ultimate Life Flask",
+          "NORMAL"
+        ],
+        [
+          "Flask 2",
+          "Ultimate Mana Flask",
+          "NORMAL"
+        ],
+        [
+          "Charm 1",
+          "Thawing Charm",
+          "NORMAL"
+        ],
+        [
+          "Charm 2",
+          "Stone Charm",
+          "NORMAL"
+        ],
+        [
+          "Charm 3",
+          "Staunching Charm",
+          "NORMAL"
+        ]
+      ]
+    },
+    "P24SPARK-hold": {
+      "asc": "Disciple of Varashta",
+      "ascId": "Sorceress3",
+      "back": {
+        "asc": true,
+        "gems": [],
+        "groups": [
+          [
+            "Spark",
+            "Pierce III",
+            "Lightning Mastery",
+            "Lightning Attunement",
+            "Arcane Surge",
+            "Cold Inhibitor"
+          ],
+          [
+            "Archmage"
+          ],
+          [
+            "Frost Bomb",
+            "Compressed Duration II",
+            "Magnified Area II",
+            "Efficiency II"
+          ]
+        ],
+        "off": 0,
+        "unknown": []
+      },
+      "buildOrigin": "同档导出",
+      "build_ok": true,
+      "files": {
+        "P24SPARK-hold.build": "f7b973a050e1d8a078462b7d274a71e5227cc22d83f02b7d48e816322fb89a2a",
+        "P24SPARK-hold.txt": "fb5a6f8cd65c4cda76683e6d9ed664dbdb8c5c71d44e1c05c888a29136d73d56"
+      },
+      "id": "P24SPARK",
+      "ignored": [],
+      "key": "hold",
+      "label": "保留冰灌注",
+      "level": 95,
+      "lostPrimary": [],
+      "missing": [],
+      "note": "95级门徒，固定剧情奖励和黄装目标。大法师常驻，电球主攻，寒霜爆提供冰灌注。保留冰灌注对照。条件增益未被本版模型完整识别，勿当成毕业结论。",
+      "origin": "本期自研",
+      "passives": 135,
+      "skills": [
+        [
+          "Spark",
+          "Pierce III",
+          "Lightning Mastery",
+          "Lightning Attunement",
+          "Arcane Surge",
+          "Cold Inhibitor"
+        ],
+        [
+          "Archmage"
+        ],
+        [
+          "Frost Bomb",
+          "Compressed Duration II",
+          "Magnified Area II",
+          "Efficiency II"
+        ]
+      ],
+      "source": null,
+      "stats": {
+        "AverageDamage": 4685.90484375,
+        "ChaosResist": 75,
+        "ColdResist": 75,
+        "Duration": 2.31,
+        "EnergyShield": 7530,
+        "FireResist": 75,
+        "Life": 2428,
+        "LightningResist": 75,
+        "ManaCost": 152,
+        "ManaRegenRecovery": 388.3,
+        "ManaUnreserved": 2362,
+        "ProjectileCount": 10,
+        "Speed": 2.742857142857143,
+        "Spirit": 100,
+        "SpiritUnreserved": 9,
+        "TotalDPS": 12852.76757142857
+      },
+      "uid": "P24SPARK-hold",
+      "warnings": [],
+      "worn": [
+        [
+          "Weapon 1",
+          "Chiming Staff",
+          "RARE"
+        ],
+        [
+          "Helmet",
+          "Ancestral Tiara",
+          "RARE"
+        ],
+        [
+          "Body Armour",
+          "Feathered Raiment",
+          "RARE"
+        ],
+        [
+          "Gloves",
+          "Sirenscale Gloves",
+          "RARE"
+        ],
+        [
+          "Boots",
+          "Sekhema Sandals",
+          "RARE"
+        ],
+        [
+          "Amulet",
+          "Stellar Amulet",
+          "RARE"
+        ],
+        [
+          "Ring 1",
+          "Prismatic Ring",
+          "RARE"
+        ],
+        [
+          "Ring 2",
+          "Prismatic Ring",
+          "RARE"
+        ],
+        [
+          "Belt",
+          "Utility Belt",
+          "RARE"
+        ],
+        [
+          "Weapon 2",
+          "Oracular Focus",
+          "RARE"
+        ],
+        [
+          "Flask 1",
+          "Ultimate Life Flask",
+          "NORMAL"
+        ],
+        [
+          "Flask 2",
+          "Ultimate Mana Flask",
+          "NORMAL"
+        ],
+        [
+          "Charm 1",
+          "Thawing Charm",
+          "NORMAL"
+        ],
+        [
+          "Charm 2",
+          "Stone Charm",
+          "NORMAL"
+        ],
+        [
+          "Charm 3",
+          "Staunching Charm",
+          "NORMAL"
+        ]
+      ]
+    }
+  },
+  "schema": 1,
+  "scope": "104d87c68683f87be74f82176e337c710a012a72cb49a37c33cd6ee36ed7bca9",
+  "script": "66d41532551fccac4b775faab7152fcda591474045cece1a0b86ab975e6cb298",
+  "second": {
+    "AverageDamage": 9113.0040625,
+    "ChaosResist": 75,
+    "ColdResist": 75,
+    "Cooldown": 6.006,
+    "EnergyShield": 7530,
+    "FireResist": 75,
+    "Life": 2428,
+    "LightningResist": 75,
+    "ManaCost": 144,
+    "ManaRegenRecovery": 388.3,
+    "ManaUnreserved": 2362,
+    "Speed": 0.1665001665001665,
+    "Spirit": 100,
+    "SpiritUnreserved": 9,
+    "TotalDPS": 1517.3166937229437
+  },
+  "selected": "d02bd5ac98faee8d",
+  "source": "231abe0d6427e38f59e2f7e12ac11d48173ab50e359db16a92ec4b2ad4ea4647"
+}

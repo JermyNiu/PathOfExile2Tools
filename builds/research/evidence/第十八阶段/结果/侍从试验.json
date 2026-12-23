@@ -1,0 +1,484 @@
+{
+  "cases": {
+    "False:": {
+      "compatible": {},
+      "disabled": null,
+      "expected": [],
+      "groups": [
+        {
+          "effects": [
+            "SquireCompanionPlayer"
+          ],
+          "gems": [
+            "Summon Squire"
+          ],
+          "source": null
+        }
+      ],
+      "main": "SquireCompanionPlayer",
+      "minion_output": {},
+      "nodes": false,
+      "proxy_game_proven": false,
+      "warnings": []
+    },
+    "False:Arc": {
+      "compatible": {
+        "Arc": false
+      },
+      "disabled": null,
+      "expected": [
+        "Arc"
+      ],
+      "groups": [
+        {
+          "effects": [
+            "SquireCompanionPlayer",
+            "ArcPlayer"
+          ],
+          "gems": [
+            "Summon Squire",
+            "Arc"
+          ],
+          "source": null
+        }
+      ],
+      "main": "SquireCompanionPlayer",
+      "minion_output": {},
+      "nodes": false,
+      "proxy_game_proven": false,
+      "warnings": [
+        "You do not meet the Intelligence requirement of Arc"
+      ]
+    },
+    "False:Earthshatter": {
+      "compatible": {
+        "Earthshatter": true
+      },
+      "disabled": null,
+      "expected": [
+        "Earthshatter"
+      ],
+      "groups": [
+        {
+          "effects": [
+            "SquireCompanionPlayer",
+            "EarthshatterPlayer"
+          ],
+          "gems": [
+            "Summon Squire",
+            "Earthshatter"
+          ],
+          "source": null
+        }
+      ],
+      "main": "SquireCompanionPlayer",
+      "minion_output": {},
+      "nodes": false,
+      "proxy_game_proven": false,
+      "warnings": [
+        "You do not meet the Strength requirement of Earthshatter"
+      ]
+    },
+    "False:Earthshatter,Infernal Cry": {
+      "compatible": {
+        "Earthshatter": true,
+        "Infernal Cry": true
+      },
+      "disabled": null,
+      "expected": [
+        "Earthshatter",
+        "Infernal Cry"
+      ],
+      "groups": [
+        {
+          "effects": [
+            "SquireCompanionPlayer",
+            "EarthshatterPlayer",
+            "InfernalCryPlayer",
+            "InfernalCryCorpseExplosionPlayer"
+          ],
+          "gems": [
+            "Summon Squire",
+            "Earthshatter",
+            "Infernal Cry"
+          ],
+          "source": null
+        }
+      ],
+      "main": "SquireCompanionPlayer",
+      "minion_output": {},
+      "nodes": false,
+      "proxy_game_proven": false,
+      "warnings": [
+        "You do not meet the Strength requirement of Earthshatter"
+      ]
+    },
+    "False:Earthshatter,Seismic Cry": {
+      "compatible": {
+        "Earthshatter": true,
+        "Seismic Cry": true
+      },
+      "disabled": null,
+      "expected": [
+        "Earthshatter",
+        "Seismic Cry"
+      ],
+      "groups": [
+        {
+          "effects": [
+            "SquireCompanionPlayer",
+            "EarthshatterPlayer",
+            "SeismicCryPlayer"
+          ],
+          "gems": [
+            "Summon Squire",
+            "Earthshatter",
+            "Seismic Cry"
+          ],
+          "source": null
+        }
+      ],
+      "main": "SquireCompanionPlayer",
+      "minion_output": {},
+      "nodes": false,
+      "proxy_game_proven": false,
+      "warnings": [
+        "You do not meet the Strength requirement of Earthshatter"
+      ]
+    },
+    "False:Falling Thunder": {
+      "compatible": {
+        "Falling Thunder": true
+      },
+      "disabled": null,
+      "expected": [
+        "Falling Thunder"
+      ],
+      "groups": [
+        {
+          "effects": [
+            "SquireCompanionPlayer",
+            "FallingThunderPlayer"
+          ],
+          "gems": [
+            "Summon Squire",
+            "Falling Thunder"
+          ],
+          "source": null
+        }
+      ],
+      "main": "SquireCompanionPlayer",
+      "minion_output": {},
+      "nodes": false,
+      "proxy_game_proven": false,
+      "warnings": [
+        "You do not meet the Dexterity requirement of Falling Thunder",
+        "You do not meet the Intelligence requirement of Falling Thunder"
+      ]
+    },
+    "False:Seismic Cry": {
+      "compatible": {
+        "Seismic Cry": true
+      },
+      "disabled": null,
+      "expected": [
+        "Seismic Cry"
+      ],
+      "groups": [
+        {
+          "effects": [
+            "SquireCompanionPlayer",
+            "SeismicCryPlayer"
+          ],
+          "gems": [
+            "Summon Squire",
+            "Seismic Cry"
+          ],
+          "source": null
+        }
+      ],
+      "main": "SquireCompanionPlayer",
+      "minion_output": {},
+      "nodes": false,
+      "proxy_game_proven": false,
+      "warnings": [
+        "You do not meet the Strength requirement of Seismic Cry"
+      ]
+    },
+    "False:Seismic Cry,Earthshatter": {
+      "compatible": {
+        "Earthshatter": true,
+        "Seismic Cry": true
+      },
+      "disabled": null,
+      "expected": [
+        "Seismic Cry",
+        "Earthshatter"
+      ],
+      "groups": [
+        {
+          "effects": [
+            "SquireCompanionPlayer",
+            "SeismicCryPlayer",
+            "EarthshatterPlayer"
+          ],
+          "gems": [
+            "Summon Squire",
+            "Seismic Cry",
+            "Earthshatter"
+          ],
+          "source": null
+        }
+      ],
+      "main": "SquireCompanionPlayer",
+      "minion_output": {},
+      "nodes": false,
+      "proxy_game_proven": false,
+      "warnings": [
+        "You do not meet the Strength requirement of Seismic Cry"
+      ]
+    },
+    "True:": {
+      "compatible": {},
+      "disabled": null,
+      "expected": [],
+      "groups": [
+        {
+          "effects": [
+            "SquireCompanionPlayer"
+          ],
+          "gems": [
+            "Summon Squire"
+          ],
+          "source": "Tree:52006"
+        }
+      ],
+      "main": "SquireCompanionPlayer",
+      "minion_output": {},
+      "nodes": true,
+      "proxy_game_proven": false,
+      "warnings": []
+    },
+    "True:Arc": {
+      "compatible": {
+        "Arc": false
+      },
+      "disabled": null,
+      "expected": [
+        "Arc"
+      ],
+      "groups": [
+        {
+          "effects": [
+            "SquireCompanionPlayer",
+            "ArcPlayer"
+          ],
+          "gems": [
+            "Summon Squire",
+            "Arc"
+          ],
+          "source": "Tree:52006"
+        }
+      ],
+      "main": "SquireCompanionPlayer",
+      "minion_output": {},
+      "nodes": true,
+      "proxy_game_proven": false,
+      "warnings": [
+        "You do not meet the Intelligence requirement of Arc"
+      ]
+    },
+    "True:Earthshatter": {
+      "compatible": {
+        "Earthshatter": true
+      },
+      "disabled": null,
+      "expected": [
+        "Earthshatter"
+      ],
+      "groups": [
+        {
+          "effects": [
+            "SquireCompanionPlayer",
+            "EarthshatterPlayer"
+          ],
+          "gems": [
+            "Summon Squire",
+            "Earthshatter"
+          ],
+          "source": "Tree:52006"
+        }
+      ],
+      "main": "SquireCompanionPlayer",
+      "minion_output": {},
+      "nodes": true,
+      "proxy_game_proven": false,
+      "warnings": [
+        "You do not meet the Strength requirement of Earthshatter"
+      ]
+    },
+    "True:Earthshatter,Infernal Cry": {
+      "compatible": {
+        "Earthshatter": true,
+        "Infernal Cry": true
+      },
+      "disabled": null,
+      "expected": [
+        "Earthshatter",
+        "Infernal Cry"
+      ],
+      "groups": [
+        {
+          "effects": [
+            "SquireCompanionPlayer",
+            "EarthshatterPlayer",
+            "InfernalCryPlayer",
+            "InfernalCryCorpseExplosionPlayer"
+          ],
+          "gems": [
+            "Summon Squire",
+            "Earthshatter",
+            "Infernal Cry"
+          ],
+          "source": "Tree:52006"
+        }
+      ],
+      "main": "SquireCompanionPlayer",
+      "minion_output": {},
+      "nodes": true,
+      "proxy_game_proven": false,
+      "warnings": [
+        "You do not meet the Strength requirement of Earthshatter"
+      ]
+    },
+    "True:Earthshatter,Seismic Cry": {
+      "compatible": {
+        "Earthshatter": true,
+        "Seismic Cry": true
+      },
+      "disabled": null,
+      "expected": [
+        "Earthshatter",
+        "Seismic Cry"
+      ],
+      "groups": [
+        {
+          "effects": [
+            "SquireCompanionPlayer",
+            "EarthshatterPlayer",
+            "SeismicCryPlayer"
+          ],
+          "gems": [
+            "Summon Squire",
+            "Earthshatter",
+            "Seismic Cry"
+          ],
+          "source": "Tree:52006"
+        }
+      ],
+      "main": "SquireCompanionPlayer",
+      "minion_output": {},
+      "nodes": true,
+      "proxy_game_proven": false,
+      "warnings": [
+        "You do not meet the Strength requirement of Earthshatter"
+      ]
+    },
+    "True:Falling Thunder": {
+      "compatible": {
+        "Falling Thunder": true
+      },
+      "disabled": null,
+      "expected": [
+        "Falling Thunder"
+      ],
+      "groups": [
+        {
+          "effects": [
+            "SquireCompanionPlayer",
+            "FallingThunderPlayer"
+          ],
+          "gems": [
+            "Summon Squire",
+            "Falling Thunder"
+          ],
+          "source": "Tree:52006"
+        }
+      ],
+      "main": "SquireCompanionPlayer",
+      "minion_output": {},
+      "nodes": true,
+      "proxy_game_proven": false,
+      "warnings": [
+        "You do not meet the Dexterity requirement of Falling Thunder",
+        "You do not meet the Intelligence requirement of Falling Thunder"
+      ]
+    },
+    "True:Seismic Cry": {
+      "compatible": {
+        "Seismic Cry": true
+      },
+      "disabled": null,
+      "expected": [
+        "Seismic Cry"
+      ],
+      "groups": [
+        {
+          "effects": [
+            "SquireCompanionPlayer",
+            "SeismicCryPlayer"
+          ],
+          "gems": [
+            "Summon Squire",
+            "Seismic Cry"
+          ],
+          "source": "Tree:52006"
+        }
+      ],
+      "main": "SquireCompanionPlayer",
+      "minion_output": {},
+      "nodes": true,
+      "proxy_game_proven": false,
+      "warnings": [
+        "You do not meet the Strength requirement of Seismic Cry"
+      ]
+    },
+    "True:Seismic Cry,Earthshatter": {
+      "compatible": {
+        "Earthshatter": true,
+        "Seismic Cry": true
+      },
+      "disabled": null,
+      "expected": [
+        "Seismic Cry",
+        "Earthshatter"
+      ],
+      "groups": [
+        {
+          "effects": [
+            "SquireCompanionPlayer",
+            "SeismicCryPlayer",
+            "EarthshatterPlayer"
+          ],
+          "gems": [
+            "Summon Squire",
+            "Seismic Cry",
+            "Earthshatter"
+          ],
+          "source": "Tree:52006"
+        }
+      ],
+      "main": "SquireCompanionPlayer",
+      "minion_output": {},
+      "nodes": true,
+      "proxy_game_proven": false,
+      "warnings": [
+        "You do not meet the Strength requirement of Seismic Cry"
+      ]
+    }
+  },
+  "freeze": "42071c2b924e16d30a3142190e6826bffcd5982516db368ac68af51964fc7a00",
+  "reverse_equal": true,
+  "scope": "104d87c68683f87be74f82176e337c710a012a72cb49a37c33cd6ee36ed7bca9",
+  "script": "61f28bae782a81aea6ff742c498cf8025705479c9ab13b0b2e60dfab38566135"
+}

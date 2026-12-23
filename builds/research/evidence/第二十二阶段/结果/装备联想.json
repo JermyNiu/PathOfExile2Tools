@@ -1,0 +1,2129 @@
+{
+  "input": "b934aa9a1ec3b8cf9be9d824531e741a4f59ace05e74684aa16feab7b2b39fc2",
+  "limit": "只做词条供需和基础槽位筛选。两个事件共享一件装备，不保证前一个引起后一个。还要独立核实条件、时序、持有者、耗费及收益。",
+  "n": 514,
+  "patterns": 13,
+  "rows": [
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:46",
+          "b": "unique:ArmourUnique:93",
+          "check": "实际消费技能与获得奖励者须一致。进空房不预设有尸体。",
+          "event": "消费灵柩",
+          "produces": "Trigger Decompose every 1.2 metres travelled",
+          "requires": "Gain (1 — 3) Mana Flask Charges when you Consume a Corpse"
+        },
+        {
+          "a": "unique:ArmourUnique:93",
+          "b": "unique:OtherUnique:6",
+          "check": "恢复、消耗充能、实际用药是三件事。查额外使用限制与溢出。",
+          "event": "魔力药剂充能",
+          "produces": "Gain (1 — 3) Mana Flask Charges when you Consume a Corpse",
+          "requires": "Consumes all charges when used to grant Bloodwell for (8 — 12) seconds"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [],
+          "base": "Iron Greaves",
+          "category": "Boots",
+          "cn": "涉灵",
+          "name": "Corpsewade",
+          "ref": "Corpsewade",
+          "source": "https://poe2db.tw/us/Corpsewade"
+        },
+        {
+          "actions": [
+            "reworked"
+          ],
+          "base": "Rhoahide Coat",
+          "category": "Body Armours",
+          "cn": "荒途",
+          "name": "Briskwrap",
+          "ref": "Briskwrap",
+          "source": "https://poe2db.tw/us/Briskwrap"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Anemic Flask",
+          "category": "Mana Flasks",
+          "cn": "血色摇篮",
+          "name": "Cradle of Blood",
+          "ref": "Cradle_of_Blood",
+          "source": "https://poe2db.tw/us/Cradle_of_Blood"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:46",
+          "b": "unique:ArmourUnique:93",
+          "check": "实际消费技能与获得奖励者须一致。进空房不预设有尸体。",
+          "event": "消费灵柩",
+          "produces": "Trigger Decompose every 1.2 metres travelled",
+          "requires": "Gain (1 — 3) Mana Flask Charges when you Consume a Corpse"
+        },
+        {
+          "a": "unique:ArmourUnique:93",
+          "b": "unique:OtherUnique:20",
+          "check": "恢复、消耗充能、实际用药是三件事。查额外使用限制与溢出。",
+          "event": "魔力药剂充能",
+          "produces": "Gain (1 — 3) Mana Flask Charges when you Consume a Corpse",
+          "requires": "When you cast a Spell, set a Mana Flask with greater than 50% of maximum Charges remaining to 50% That Spell deals 2% more Chaos Damage over Time per Flask Charge removed this way"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [],
+          "base": "Iron Greaves",
+          "category": "Boots",
+          "cn": "涉灵",
+          "name": "Corpsewade",
+          "ref": "Corpsewade",
+          "source": "https://poe2db.tw/us/Corpsewade"
+        },
+        {
+          "actions": [
+            "reworked"
+          ],
+          "base": "Rhoahide Coat",
+          "category": "Body Armours",
+          "cn": "荒途",
+          "name": "Briskwrap",
+          "ref": "Briskwrap",
+          "source": "https://poe2db.tw/us/Briskwrap"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Lapis Amulet",
+          "category": "Amulets",
+          "cn": "邪血圣餐",
+          "name": "Vile Communion",
+          "ref": "Vile_Communion",
+          "source": "https://poe2db.tw/us/Vile_Communion"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:185",
+          "b": "unique:WeaponUnique:61",
+          "check": "先对已掉血的目标完全破甲。确认效果读取命中前后的哪一刻。",
+          "event": "敌人视为满血",
+          "produces": "Targets you Fully Armour Break count as on Full Life",
+          "requires": "Hits with this Weapon always Ignite targets that are on Full Life"
+        },
+        {
+          "a": "unique:WeaponUnique:61",
+          "b": "unique:OtherUnique:51",
+          "check": "必须用该武器命中。若需要满血或致盲，额外条件分开验证。",
+          "event": "本人施加点燃",
+          "produces": "Hits with this Weapon always Ignite targets that are on Full Life",
+          "requires": "Ignites you inflict spread to other Enemies that stay within 1.5 metres for 0.5 seconds"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Closed Helm",
+          "category": "Helmets",
+          "cn": "以死为荣",
+          "name": "The Honoured Dead",
+          "ref": "The_Honoured_Dead",
+          "source": "https://poe2db.tw/us/The_Honoured_Dead"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Twilight Longsword",
+          "category": "Two Hand Swords",
+          "cn": "欧罗的贡品",
+          "name": "Oro's Sacrifice",
+          "ref": "Oros_Sacrifice",
+          "source": "https://poe2db.tw/us/Oros_Sacrifice"
+        },
+        {
+          "actions": [],
+          "base": "Ruby Ring",
+          "category": "Rings",
+          "cn": "爆裂蔓延",
+          "name": "Cracklecreep",
+          "ref": "Cracklecreep",
+          "source": "https://poe2db.tw/us/Cracklecreep"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:185",
+          "b": "unique:WeaponUnique:61",
+          "check": "先对已掉血的目标完全破甲。确认效果读取命中前后的哪一刻。",
+          "event": "敌人视为满血",
+          "produces": "Targets you Fully Armour Break count as on Full Life",
+          "requires": "Hits with this Weapon always Ignite targets that are on Full Life"
+        },
+        {
+          "a": "unique:WeaponUnique:61",
+          "b": "unique:OtherUnique:33",
+          "check": "必须用该武器命中。若需要满血或致盲，额外条件分开验证。",
+          "event": "本人施加点燃",
+          "produces": "Hits with this Weapon always Ignite targets that are on Full Life",
+          "requires": "Take 100 Fire Damage when you Ignite an Enemy"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Closed Helm",
+          "category": "Helmets",
+          "cn": "以死为荣",
+          "name": "The Honoured Dead",
+          "ref": "The_Honoured_Dead",
+          "source": "https://poe2db.tw/us/The_Honoured_Dead"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Twilight Longsword",
+          "category": "Two Hand Swords",
+          "cn": "欧罗的贡品",
+          "name": "Oro's Sacrifice",
+          "ref": "Oros_Sacrifice",
+          "source": "https://poe2db.tw/us/Oros_Sacrifice"
+        },
+        {
+          "actions": [],
+          "base": "Solar Amulet",
+          "category": "Amulets",
+          "cn": "烈火繁花",
+          "name": "Fireflower",
+          "ref": "Fireflower",
+          "source": "https://poe2db.tw/us/Fireflower"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:185",
+          "b": "unique:WeaponUnique:61",
+          "check": "先对已掉血的目标完全破甲。确认效果读取命中前后的哪一刻。",
+          "event": "敌人视为满血",
+          "produces": "Targets you Fully Armour Break count as on Full Life",
+          "requires": "Hits with this Weapon always Ignite targets that are on Full Life"
+        },
+        {
+          "a": "unique:WeaponUnique:61",
+          "b": "unique:OtherUnique:99",
+          "check": "必须用该武器命中。若需要满血或致盲，额外条件分开验证。",
+          "event": "本人施加点燃",
+          "produces": "Hits with this Weapon always Ignite targets that are on Full Life",
+          "requires": "Ignites you inflict on Blinded targets deal Damage (80 — 100)% faster"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Closed Helm",
+          "category": "Helmets",
+          "cn": "以死为荣",
+          "name": "The Honoured Dead",
+          "ref": "The_Honoured_Dead",
+          "source": "https://poe2db.tw/us/The_Honoured_Dead"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Twilight Longsword",
+          "category": "Two Hand Swords",
+          "cn": "欧罗的贡品",
+          "name": "Oro's Sacrifice",
+          "ref": "Oros_Sacrifice",
+          "source": "https://poe2db.tw/us/Oros_Sacrifice"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Plate Belt",
+          "category": "Belts",
+          "cn": "索瑞的辉光",
+          "name": "Solerai's Radiance",
+          "ref": "Solerais_Radiance",
+          "source": "https://poe2db.tw/us/Solerais_Radiance"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:93",
+          "b": "unique:OtherUnique:6",
+          "check": "恢复、消耗充能、实际用药是三件事。查额外使用限制与溢出。",
+          "event": "魔力药剂充能",
+          "produces": "Gain (1 — 3) Mana Flask Charges when you Consume a Corpse",
+          "requires": "Consumes all charges when used to grant Bloodwell for (8 — 12) seconds"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "reworked"
+          ],
+          "base": "Rhoahide Coat",
+          "category": "Body Armours",
+          "cn": "荒途",
+          "name": "Briskwrap",
+          "ref": "Briskwrap",
+          "source": "https://poe2db.tw/us/Briskwrap"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Anemic Flask",
+          "category": "Mana Flasks",
+          "cn": "血色摇篮",
+          "name": "Cradle of Blood",
+          "ref": "Cradle_of_Blood",
+          "source": "https://poe2db.tw/us/Cradle_of_Blood"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:93",
+          "b": "unique:ArmourUnique:52",
+          "check": "产生不代表消费。另加合法消费技能。查王房第二轮来源。",
+          "event": "本人获得狂怒球",
+          "produces": "25% chance to gain a Frenzy Charge when you Consume a Corpse",
+          "requires": "5% increased Movement Speed per Frenzy Charge"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "reworked"
+          ],
+          "base": "Rhoahide Coat",
+          "category": "Body Armours",
+          "cn": "荒途",
+          "name": "Briskwrap",
+          "ref": "Briskwrap",
+          "source": "https://poe2db.tw/us/Briskwrap"
+        },
+        {
+          "actions": [],
+          "base": "Braced Sabatons",
+          "category": "Boots",
+          "cn": "暗雷",
+          "name": "Darkray Vectors",
+          "ref": "Darkray_Vectors",
+          "source": "https://poe2db.tw/us/Darkray_Vectors"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:93",
+          "b": "unique:OtherUnique:20",
+          "check": "恢复、消耗充能、实际用药是三件事。查额外使用限制与溢出。",
+          "event": "魔力药剂充能",
+          "produces": "Gain (1 — 3) Mana Flask Charges when you Consume a Corpse",
+          "requires": "When you cast a Spell, set a Mana Flask with greater than 50% of maximum Charges remaining to 50% That Spell deals 2% more Chaos Damage over Time per Flask Charge removed this way"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "reworked"
+          ],
+          "base": "Rhoahide Coat",
+          "category": "Body Armours",
+          "cn": "荒途",
+          "name": "Briskwrap",
+          "ref": "Briskwrap",
+          "source": "https://poe2db.tw/us/Briskwrap"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Lapis Amulet",
+          "category": "Amulets",
+          "cn": "邪血圣餐",
+          "name": "Vile Communion",
+          "ref": "Vile_Communion",
+          "source": "https://poe2db.tw/us/Vile_Communion"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:46",
+          "b": "unique:ArmourUnique:93",
+          "check": "实际消费技能与获得奖励者须一致。进空房不预设有尸体。",
+          "event": "消费灵柩",
+          "produces": "Trigger Decompose every 1.2 metres travelled",
+          "requires": "25% chance to gain a Frenzy Charge when you Consume a Corpse"
+        },
+        {
+          "a": "unique:ArmourUnique:46",
+          "b": "unique:ArmourUnique:93",
+          "check": "实际消费技能与获得奖励者须一致。进空房不预设有尸体。",
+          "event": "消费灵柩",
+          "produces": "Trigger Decompose every 1.2 metres travelled",
+          "requires": "Gain (1 — 3) Life Flask Charges when you Consume a Corpse"
+        },
+        {
+          "a": "unique:ArmourUnique:46",
+          "b": "unique:ArmourUnique:93",
+          "check": "实际消费技能与获得奖励者须一致。进空房不预设有尸体。",
+          "event": "消费灵柩",
+          "produces": "Trigger Decompose every 1.2 metres travelled",
+          "requires": "Gain (1 — 3) Mana Flask Charges when you Consume a Corpse"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [],
+          "base": "Iron Greaves",
+          "category": "Boots",
+          "cn": "涉灵",
+          "name": "Corpsewade",
+          "ref": "Corpsewade",
+          "source": "https://poe2db.tw/us/Corpsewade"
+        },
+        {
+          "actions": [
+            "reworked"
+          ],
+          "base": "Rhoahide Coat",
+          "category": "Body Armours",
+          "cn": "荒途",
+          "name": "Briskwrap",
+          "ref": "Briskwrap",
+          "source": "https://poe2db.tw/us/Briskwrap"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:14",
+          "b": "unique:WeaponUnique:3",
+          "check": "需有独立提取动作。核使用武器和伤害类型。",
+          "event": "穿刺计数",
+          "produces": "Critical Hits Impale 1 times",
+          "requires": "Extracting Impales causes you to recover 1% of Extracted damage as life over 4 seconds"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [],
+          "base": "Bolstered Mitts",
+          "category": "Gloves",
+          "cn": "恐惧之拳",
+          "name": "Dreadfist",
+          "ref": "Dreadfist",
+          "source": "https://poe2db.tw/us/Dreadfist"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Winged Dagger",
+          "category": "Daggers",
+          "cn": "贝尔蒙德之厄",
+          "name": "Belmund's Bane",
+          "ref": "Belmunds_Bane",
+          "source": "https://poe2db.tw/us/Belmunds_Bane"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:14",
+          "b": "unique:WeaponUnique:112",
+          "check": "需有独立提取动作。核使用武器和伤害类型。",
+          "event": "穿刺计数",
+          "produces": "Critical Hits Impale 1 times",
+          "requires": "You can apply +(10 — 15) Maximum Impales on targets"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [],
+          "base": "Bolstered Mitts",
+          "category": "Gloves",
+          "cn": "恐惧之拳",
+          "name": "Dreadfist",
+          "ref": "Dreadfist",
+          "source": "https://poe2db.tw/us/Dreadfist"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Conscripted Instrument",
+          "category": "Crossbows",
+          "cn": "悔恨",
+          "name": "Penance",
+          "ref": "Penance",
+          "source": "https://poe2db.tw/us/Penance"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:83",
+          "b": "unique:OtherUnique:99",
+          "check": "先核王是否能致盲，再比较近身和离开。检查是否要求由本人施加。",
+          "event": "目标致盲",
+          "produces": "Enemies in your Presence are Blinded",
+          "requires": "Ignites you inflict on Blinded targets deal Damage (80 — 100)% faster"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "reworked"
+          ],
+          "base": "Waxed Jacket",
+          "category": "Body Armours",
+          "cn": "幽邃之躯",
+          "name": "Gloomform",
+          "ref": "Gloomform",
+          "source": "https://poe2db.tw/us/Gloomform"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Plate Belt",
+          "category": "Belts",
+          "cn": "索瑞的辉光",
+          "name": "Solerai's Radiance",
+          "ref": "Solerais_Radiance",
+          "source": "https://poe2db.tw/us/Solerais_Radiance"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:OtherUnique:44",
+          "b": "unique:OtherUnique:6",
+          "check": "恢复、消耗充能、实际用药是三件事。查额外使用限制与溢出。",
+          "event": "魔力药剂充能",
+          "produces": "Mana Flasks gain (0.3 — 0.5) charges per Second",
+          "requires": "Consumes all charges when used to grant Bloodwell for (8 — 12) seconds"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "rebalanced"
+          ],
+          "base": "Lazuli Ring",
+          "category": "Rings",
+          "cn": "微光虫",
+          "name": "Glowswarm",
+          "ref": "Glowswarm",
+          "source": "https://poe2db.tw/us/Glowswarm"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Anemic Flask",
+          "category": "Mana Flasks",
+          "cn": "血色摇篮",
+          "name": "Cradle of Blood",
+          "ref": "Cradle_of_Blood",
+          "source": "https://poe2db.tw/us/Cradle_of_Blood"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:OtherUnique:44",
+          "b": "unique:OtherUnique:20",
+          "check": "恢复、消耗充能、实际用药是三件事。查额外使用限制与溢出。",
+          "event": "魔力药剂充能",
+          "produces": "Mana Flasks gain (0.3 — 0.5) charges per Second",
+          "requires": "When you cast a Spell, set a Mana Flask with greater than 50% of maximum Charges remaining to 50% That Spell deals 2% more Chaos Damage over Time per Flask Charge removed this way"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "rebalanced"
+          ],
+          "base": "Lazuli Ring",
+          "category": "Rings",
+          "cn": "微光虫",
+          "name": "Glowswarm",
+          "ref": "Glowswarm",
+          "source": "https://poe2db.tw/us/Glowswarm"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Lapis Amulet",
+          "category": "Amulets",
+          "cn": "邪血圣餐",
+          "name": "Vile Communion",
+          "ref": "Vile_Communion",
+          "source": "https://poe2db.tw/us/Vile_Communion"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:OtherUnique:68",
+          "b": "unique:WeaponUnique:86",
+          "check": "缩短复活不负责使召唤物死亡。另核召唤物类型、死亡和满员情况。",
+          "event": "召唤物复活",
+          "produces": "Minions Revive (10 — 15)% faster",
+          "requires": "Gain Unholy Might for 10 seconds when your Minions Revive"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [],
+          "base": "Pearl Ring",
+          "category": "Rings",
+          "cn": "结魂之环",
+          "name": "Heartbound Loop",
+          "ref": "Heartbound_Loop",
+          "source": "https://poe2db.tw/us/Heartbound_Loop"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Clasped Sceptre",
+          "category": "Sceptres",
+          "cn": "死神之手",
+          "name": "Death's Hand",
+          "ref": "Deaths_Hand",
+          "source": "https://poe2db.tw/us/Deaths_Hand"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:OtherUnique:91",
+          "b": "unique:OtherUnique:6",
+          "check": "恢复、消耗充能、实际用药是三件事。查额外使用限制与溢出。",
+          "event": "魔力药剂充能",
+          "produces": "Mana Flasks gain (1 — 2) charges per Second",
+          "requires": "Consumes all charges when used to grant Bloodwell for (8 — 12) seconds"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "reworked"
+          ],
+          "base": "Linen Belt",
+          "category": "Belts",
+          "cn": "罪罚拖绳",
+          "name": "Keelhaul",
+          "ref": "Keelhaul",
+          "source": "https://poe2db.tw/us/Keelhaul"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Anemic Flask",
+          "category": "Mana Flasks",
+          "cn": "血色摇篮",
+          "name": "Cradle of Blood",
+          "ref": "Cradle_of_Blood",
+          "source": "https://poe2db.tw/us/Cradle_of_Blood"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:OtherUnique:91",
+          "b": "unique:OtherUnique:20",
+          "check": "恢复、消耗充能、实际用药是三件事。查额外使用限制与溢出。",
+          "event": "魔力药剂充能",
+          "produces": "Mana Flasks gain (1 — 2) charges per Second",
+          "requires": "When you cast a Spell, set a Mana Flask with greater than 50% of maximum Charges remaining to 50% That Spell deals 2% more Chaos Damage over Time per Flask Charge removed this way"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "reworked"
+          ],
+          "base": "Linen Belt",
+          "category": "Belts",
+          "cn": "罪罚拖绳",
+          "name": "Keelhaul",
+          "ref": "Keelhaul",
+          "source": "https://poe2db.tw/us/Keelhaul"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Lapis Amulet",
+          "category": "Amulets",
+          "cn": "邪血圣餐",
+          "name": "Vile Communion",
+          "ref": "Vile_Communion",
+          "source": "https://poe2db.tw/us/Vile_Communion"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:89",
+          "b": "unique:WeaponUnique:86",
+          "check": "缩短复活不负责使召唤物死亡。另核召唤物类型、死亡和满员情况。",
+          "event": "召唤物复活",
+          "produces": "Minions Revive 50% faster",
+          "requires": "Gain Unholy Might for 10 seconds when your Minions Revive"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [],
+          "base": "Bone Raiment",
+          "category": "Body Armours",
+          "cn": "通灵披风",
+          "name": "Necromantle",
+          "ref": "Necromantle",
+          "source": "https://poe2db.tw/us/Necromantle"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Clasped Sceptre",
+          "category": "Sceptres",
+          "cn": "死神之手",
+          "name": "Death's Hand",
+          "ref": "Deaths_Hand",
+          "source": "https://poe2db.tw/us/Deaths_Hand"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:OtherUnique:123",
+          "b": "unique:OtherUnique:25",
+          "check": "复核触发物、冷却，不能把达到上限和下次战吼时仍满怒等同。",
+          "event": "获得怒火上限",
+          "produces": "Grants up to your maximum Rage on use",
+          "requires": "Recover 1% of maximum Life per maximum Rage over 4 seconds when you Warcry while at maximum Rage"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [],
+          "base": "Ruby Charm",
+          "category": "Charms",
+          "cn": "努葛玛呼的亲选",
+          "name": "Ngamahu's Chosen",
+          "ref": "Ngamahus_Chosen",
+          "source": "https://poe2db.tw/us/Ngamahus_Chosen"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Bloodstone Amulet",
+          "category": "Amulets",
+          "cn": "裂胆之吼",
+          "name": "Dreadroar",
+          "ref": "Dreadroar",
+          "source": "https://poe2db.tw/us/Dreadroar"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:OtherUnique:21",
+          "b": "unique:WeaponUnique:63",
+          "check": "给不同装备复核武器限制，孤立王另验冻结或流血门槛。",
+          "event": "本人造成流血",
+          "produces": "Hits that Freeze targets always inflict Bleeding",
+          "requires": "Bleeding you inflict deals damage 100% faster"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Lunar Amulet",
+          "category": "Amulets",
+          "cn": "月夜长啸",
+          "name": "Nighthowl",
+          "ref": "Nighthowl",
+          "source": "https://poe2db.tw/us/Nighthowl"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Covetous Blade",
+          "category": "Two Hand Swords",
+          "cn": "玄锋",
+          "name": "Sable Edge",
+          "ref": "Sable_Edge",
+          "source": "https://poe2db.tw/us/Sable_Edge"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:OtherUnique:21",
+          "b": "unique:WeaponUnique:102",
+          "check": "给不同装备复核武器限制，孤立王另验冻结或流血门槛。",
+          "event": "本人造成流血",
+          "produces": "Hits that Freeze targets always inflict Bleeding",
+          "requires": "Bleeding you inflict deals damage (10 — 20)% faster"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Lunar Amulet",
+          "category": "Amulets",
+          "cn": "月夜长啸",
+          "name": "Nighthowl",
+          "ref": "Nighthowl",
+          "source": "https://poe2db.tw/us/Nighthowl"
+        },
+        {
+          "actions": [],
+          "base": "Barbed Spear",
+          "category": "Spears",
+          "cn": "赛萨之矛",
+          "name": "Saitha's Spear",
+          "ref": "Saithas_Spear",
+          "source": "https://poe2db.tw/us/Saithas_Spear"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:61",
+          "b": "unique:OtherUnique:51",
+          "check": "必须用该武器命中。若需要满血或致盲，额外条件分开验证。",
+          "event": "本人施加点燃",
+          "produces": "Hits with this Weapon always Ignite targets that are on Full Life",
+          "requires": "Ignites you inflict spread to other Enemies that stay within 1.5 metres for 0.5 seconds"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Twilight Longsword",
+          "category": "Two Hand Swords",
+          "cn": "欧罗的贡品",
+          "name": "Oro's Sacrifice",
+          "ref": "Oros_Sacrifice",
+          "source": "https://poe2db.tw/us/Oros_Sacrifice"
+        },
+        {
+          "actions": [],
+          "base": "Ruby Ring",
+          "category": "Rings",
+          "cn": "爆裂蔓延",
+          "name": "Cracklecreep",
+          "ref": "Cracklecreep",
+          "source": "https://poe2db.tw/us/Cracklecreep"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:61",
+          "b": "unique:ArmourUnique:128",
+          "check": "产生不代表消费。另加合法消费技能。查王房第二轮来源。",
+          "event": "本人获得狂怒球",
+          "produces": "Gain 1 Frenzy Charge every 1 second while at maximum Sacrificial Flame",
+          "requires": "Gain 1 Daresso's Dance whenever you Consume a Frenzy Charge"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Twilight Longsword",
+          "category": "Two Hand Swords",
+          "cn": "欧罗的贡品",
+          "name": "Oro's Sacrifice",
+          "ref": "Oros_Sacrifice",
+          "source": "https://poe2db.tw/us/Oros_Sacrifice"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Gladiator Armour",
+          "category": "Body Armours",
+          "cn": "德瑞索的卫衣",
+          "name": "Daresso's Defiance",
+          "ref": "Daressos_Defiance",
+          "source": "https://poe2db.tw/us/Daressos_Defiance"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:61",
+          "b": "unique:ArmourUnique:52",
+          "check": "产生不代表消费。另加合法消费技能。查王房第二轮来源。",
+          "event": "本人获得狂怒球",
+          "produces": "Gain 1 Frenzy Charge every 1 second while at maximum Sacrificial Flame",
+          "requires": "5% increased Movement Speed per Frenzy Charge"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Twilight Longsword",
+          "category": "Two Hand Swords",
+          "cn": "欧罗的贡品",
+          "name": "Oro's Sacrifice",
+          "ref": "Oros_Sacrifice",
+          "source": "https://poe2db.tw/us/Oros_Sacrifice"
+        },
+        {
+          "actions": [],
+          "base": "Braced Sabatons",
+          "category": "Boots",
+          "cn": "暗雷",
+          "name": "Darkray Vectors",
+          "ref": "Darkray_Vectors",
+          "source": "https://poe2db.tw/us/Darkray_Vectors"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:61",
+          "b": "unique:OtherUnique:33",
+          "check": "必须用该武器命中。若需要满血或致盲，额外条件分开验证。",
+          "event": "本人施加点燃",
+          "produces": "Hits with this Weapon always Ignite targets that are on Full Life",
+          "requires": "Take 100 Fire Damage when you Ignite an Enemy"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Twilight Longsword",
+          "category": "Two Hand Swords",
+          "cn": "欧罗的贡品",
+          "name": "Oro's Sacrifice",
+          "ref": "Oros_Sacrifice",
+          "source": "https://poe2db.tw/us/Oros_Sacrifice"
+        },
+        {
+          "actions": [],
+          "base": "Solar Amulet",
+          "category": "Amulets",
+          "cn": "烈火繁花",
+          "name": "Fireflower",
+          "ref": "Fireflower",
+          "source": "https://poe2db.tw/us/Fireflower"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:61",
+          "b": "unique:OtherUnique:99",
+          "check": "必须用该武器命中。若需要满血或致盲，额外条件分开验证。",
+          "event": "本人施加点燃",
+          "produces": "Hits with this Weapon always Ignite targets that are on Full Life",
+          "requires": "Ignites you inflict on Blinded targets deal Damage (80 — 100)% faster"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Twilight Longsword",
+          "category": "Two Hand Swords",
+          "cn": "欧罗的贡品",
+          "name": "Oro's Sacrifice",
+          "ref": "Oros_Sacrifice",
+          "source": "https://poe2db.tw/us/Oros_Sacrifice"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Plate Belt",
+          "category": "Belts",
+          "cn": "索瑞的辉光",
+          "name": "Solerai's Radiance",
+          "ref": "Solerais_Radiance",
+          "source": "https://poe2db.tw/us/Solerais_Radiance"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:166",
+          "b": "unique:OtherUnique:99",
+          "check": "先核王是否能致盲，再比较近身和离开。检查是否要求由本人施加。",
+          "event": "目标致盲",
+          "produces": "Enemies in your Presence are Blinded",
+          "requires": "Ignites you inflict on Blinded targets deal Damage (80 — 100)% faster"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [],
+          "base": "Chain Tiara",
+          "category": "Helmets",
+          "cn": "禁域面容",
+          "name": "Sandstorm Visage",
+          "ref": "Sandstorm_Visage",
+          "source": "https://poe2db.tw/us/Sandstorm_Visage"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Plate Belt",
+          "category": "Belts",
+          "cn": "索瑞的辉光",
+          "name": "Solerai's Radiance",
+          "ref": "Solerais_Radiance",
+          "source": "https://poe2db.tw/us/Solerais_Radiance"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:OtherUnique:101",
+          "b": "unique:WeaponUnique:86",
+          "check": "缩短复活不负责使召唤物死亡。另核召唤物类型、死亡和满员情况。",
+          "event": "召唤物复活",
+          "produces": "- 1.5 seconds to Minion Revival timer when you cast Bunkerbuster",
+          "requires": "Gain Unholy Might for 10 seconds when your Minions Revive"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Ornate Belt",
+          "category": "Belts",
+          "cn": "突围者",
+          "name": "Siegebreaker",
+          "ref": "Siegebreaker",
+          "source": "https://poe2db.tw/us/Siegebreaker"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Clasped Sceptre",
+          "category": "Sceptres",
+          "cn": "死神之手",
+          "name": "Death's Hand",
+          "ref": "Deaths_Hand",
+          "source": "https://poe2db.tw/us/Deaths_Hand"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:185",
+          "b": "unique:WeaponUnique:61",
+          "check": "先对已掉血的目标完全破甲。确认效果读取命中前后的哪一刻。",
+          "event": "敌人视为满血",
+          "produces": "Targets you Fully Armour Break count as on Full Life",
+          "requires": "Hits with this Weapon always Ignite targets that are on Full Life"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Closed Helm",
+          "category": "Helmets",
+          "cn": "以死为荣",
+          "name": "The Honoured Dead",
+          "ref": "The_Honoured_Dead",
+          "source": "https://poe2db.tw/us/The_Honoured_Dead"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Twilight Longsword",
+          "category": "Two Hand Swords",
+          "cn": "欧罗的贡品",
+          "name": "Oro's Sacrifice",
+          "ref": "Oros_Sacrifice",
+          "source": "https://poe2db.tw/us/Oros_Sacrifice"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:185",
+          "b": "unique:WeaponUnique:1",
+          "check": "先对已掉血的目标完全破甲。确认效果读取命中前后的哪一刻。",
+          "event": "敌人视为满血",
+          "produces": "Targets you Fully Armour Break count as on Full Life",
+          "requires": "Hits Daze enemies that are on full life"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Closed Helm",
+          "category": "Helmets",
+          "cn": "以死为荣",
+          "name": "The Honoured Dead",
+          "ref": "The_Honoured_Dead",
+          "source": "https://poe2db.tw/us/The_Honoured_Dead"
+        },
+        {
+          "actions": [],
+          "base": "Crone Knife",
+          "category": "Daggers",
+          "cn": "塞丝克的汤匙",
+          "name": "Seske's Spoon",
+          "ref": "Seskes_Spoon",
+          "source": "https://poe2db.tw/us/Seskes_Spoon"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:OtherUnique:125",
+          "b": "unique:ArmourUnique:128",
+          "check": "产生不代表消费。另加合法消费技能。查王房第二轮来源。",
+          "event": "本人获得狂怒球",
+          "produces": "Grants a Frenzy Charge on use",
+          "requires": "Gain 1 Daresso's Dance whenever you Consume a Frenzy Charge"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [],
+          "base": "Topaz Charm",
+          "category": "Charms",
+          "cn": "瓦拉克怒吼",
+          "name": "Valako's Roar",
+          "ref": "Valakos_Roar",
+          "source": "https://poe2db.tw/us/Valakos_Roar"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Gladiator Armour",
+          "category": "Body Armours",
+          "cn": "德瑞索的卫衣",
+          "name": "Daresso's Defiance",
+          "ref": "Daressos_Defiance",
+          "source": "https://poe2db.tw/us/Daressos_Defiance"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:200",
+          "b": "unique:OtherUnique:99",
+          "check": "先核王是否能致盲，再比较近身和离开。检查是否要求由本人施加。",
+          "event": "目标致盲",
+          "produces": "Enemies in your Presence are Blinded",
+          "requires": "Ignites you inflict on Blinded targets deal Damage (80 — 100)% faster"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [],
+          "base": "Tenebrous Crown",
+          "category": "Helmets",
+          "cn": "黑暗残迹",
+          "name": "Vestige of Darkness",
+          "ref": "Vestige_of_Darkness",
+          "source": "https://poe2db.tw/us/Vestige_of_Darkness"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Plate Belt",
+          "category": "Belts",
+          "cn": "索瑞的辉光",
+          "name": "Solerai's Radiance",
+          "ref": "Solerais_Radiance",
+          "source": "https://poe2db.tw/us/Solerais_Radiance"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:OtherUnique:20",
+          "b": "unique:OtherUnique:6",
+          "check": "恢复、消耗充能、实际用药是三件事。查额外使用限制与溢出。",
+          "event": "魔力药剂充能",
+          "produces": "Mana Flasks gain 0.5 charges per Second",
+          "requires": "Consumes all charges when used to grant Bloodwell for (8 — 12) seconds"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Lapis Amulet",
+          "category": "Amulets",
+          "cn": "邪血圣餐",
+          "name": "Vile Communion",
+          "ref": "Vile_Communion",
+          "source": "https://poe2db.tw/us/Vile_Communion"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Anemic Flask",
+          "category": "Mana Flasks",
+          "cn": "血色摇篮",
+          "name": "Cradle of Blood",
+          "ref": "Cradle_of_Blood",
+          "source": "https://poe2db.tw/us/Cradle_of_Blood"
+        }
+      ],
+      "status": "未见基础槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:46",
+          "b": "unique:ArmourUnique:93",
+          "check": "实际消费技能与获得奖励者须一致。进空房不预设有尸体。",
+          "event": "消费灵柩",
+          "produces": "Trigger Decompose every 1.2 metres travelled",
+          "requires": "25% chance to gain a Frenzy Charge when you Consume a Corpse"
+        },
+        {
+          "a": "unique:ArmourUnique:93",
+          "b": "unique:ArmourUnique:128",
+          "check": "产生不代表消费。另加合法消费技能。查王房第二轮来源。",
+          "event": "本人获得狂怒球",
+          "produces": "25% chance to gain a Frenzy Charge when you Consume a Corpse",
+          "requires": "Gain 1 Daresso's Dance whenever you Consume a Frenzy Charge"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [],
+          "base": "Iron Greaves",
+          "category": "Boots",
+          "cn": "涉灵",
+          "name": "Corpsewade",
+          "ref": "Corpsewade",
+          "source": "https://poe2db.tw/us/Corpsewade"
+        },
+        {
+          "actions": [
+            "reworked"
+          ],
+          "base": "Rhoahide Coat",
+          "category": "Body Armours",
+          "cn": "荒途",
+          "name": "Briskwrap",
+          "ref": "Briskwrap",
+          "source": "https://poe2db.tw/us/Briskwrap"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Gladiator Armour",
+          "category": "Body Armours",
+          "cn": "德瑞索的卫衣",
+          "name": "Daresso's Defiance",
+          "ref": "Daressos_Defiance",
+          "source": "https://poe2db.tw/us/Daressos_Defiance"
+        }
+      ],
+      "status": "同槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:46",
+          "b": "unique:ArmourUnique:93",
+          "check": "实际消费技能与获得奖励者须一致。进空房不预设有尸体。",
+          "event": "消费灵柩",
+          "produces": "Trigger Decompose every 1.2 metres travelled",
+          "requires": "25% chance to gain a Frenzy Charge when you Consume a Corpse"
+        },
+        {
+          "a": "unique:ArmourUnique:93",
+          "b": "unique:ArmourUnique:52",
+          "check": "产生不代表消费。另加合法消费技能。查王房第二轮来源。",
+          "event": "本人获得狂怒球",
+          "produces": "25% chance to gain a Frenzy Charge when you Consume a Corpse",
+          "requires": "5% increased Movement Speed per Frenzy Charge"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [],
+          "base": "Iron Greaves",
+          "category": "Boots",
+          "cn": "涉灵",
+          "name": "Corpsewade",
+          "ref": "Corpsewade",
+          "source": "https://poe2db.tw/us/Corpsewade"
+        },
+        {
+          "actions": [
+            "reworked"
+          ],
+          "base": "Rhoahide Coat",
+          "category": "Body Armours",
+          "cn": "荒途",
+          "name": "Briskwrap",
+          "ref": "Briskwrap",
+          "source": "https://poe2db.tw/us/Briskwrap"
+        },
+        {
+          "actions": [],
+          "base": "Braced Sabatons",
+          "category": "Boots",
+          "cn": "暗雷",
+          "name": "Darkray Vectors",
+          "ref": "Darkray_Vectors",
+          "source": "https://poe2db.tw/us/Darkray_Vectors"
+        }
+      ],
+      "status": "同槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:185",
+          "b": "unique:WeaponUnique:61",
+          "check": "先对已掉血的目标完全破甲。确认效果读取命中前后的哪一刻。",
+          "event": "敌人视为满血",
+          "produces": "Targets you Fully Armour Break count as on Full Life",
+          "requires": "Hits with this Weapon always Ignite targets that are on Full Life"
+        },
+        {
+          "a": "unique:WeaponUnique:61",
+          "b": "unique:WeaponUnique:39",
+          "check": "必须用该武器命中。若需要满血或致盲，额外条件分开验证。",
+          "event": "本人施加点燃",
+          "produces": "Hits with this Weapon always Ignite targets that are on Full Life",
+          "requires": "Ignites you inflict deal Damage (50 — 100)% faster"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Closed Helm",
+          "category": "Helmets",
+          "cn": "以死为荣",
+          "name": "The Honoured Dead",
+          "ref": "The_Honoured_Dead",
+          "source": "https://poe2db.tw/us/The_Honoured_Dead"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Twilight Longsword",
+          "category": "Two Hand Swords",
+          "cn": "欧罗的贡品",
+          "name": "Oro's Sacrifice",
+          "ref": "Oros_Sacrifice",
+          "source": "https://poe2db.tw/us/Oros_Sacrifice"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Tribal Bow",
+          "category": "Bows",
+          "cn": "希望之火",
+          "name": "The Flame of Hope",
+          "ref": "The_Flame_of_Hope",
+          "source": "https://poe2db.tw/us/The_Flame_of_Hope"
+        }
+      ],
+      "status": "双手冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:185",
+          "b": "unique:WeaponUnique:61",
+          "check": "先对已掉血的目标完全破甲。确认效果读取命中前后的哪一刻。",
+          "event": "敌人视为满血",
+          "produces": "Targets you Fully Armour Break count as on Full Life",
+          "requires": "Hits with this Weapon always Ignite targets that are on Full Life"
+        },
+        {
+          "a": "unique:WeaponUnique:61",
+          "b": "unique:WeaponUnique:48",
+          "check": "必须用该武器命中。若需要满血或致盲，额外条件分开验证。",
+          "event": "本人施加点燃",
+          "produces": "Hits with this Weapon always Ignite targets that are on Full Life",
+          "requires": "Ignites you inflict spread to other Enemies that stay within 1.5 metres for 0.5 seconds"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Closed Helm",
+          "category": "Helmets",
+          "cn": "以死为荣",
+          "name": "The Honoured Dead",
+          "ref": "The_Honoured_Dead",
+          "source": "https://poe2db.tw/us/The_Honoured_Dead"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Twilight Longsword",
+          "category": "Two Hand Swords",
+          "cn": "欧罗的贡品",
+          "name": "Oro's Sacrifice",
+          "ref": "Oros_Sacrifice",
+          "source": "https://poe2db.tw/us/Oros_Sacrifice"
+        },
+        {
+          "actions": [],
+          "base": "Pyrophyte Staff",
+          "category": "Staves",
+          "cn": "炽炎之使",
+          "name": "The Searing Touch",
+          "ref": "The_Searing_Touch",
+          "source": "https://poe2db.tw/us/The_Searing_Touch"
+        }
+      ],
+      "status": "双手冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:185",
+          "b": "unique:WeaponUnique:61",
+          "check": "先对已掉血的目标完全破甲。确认效果读取命中前后的哪一刻。",
+          "event": "敌人视为满血",
+          "produces": "Targets you Fully Armour Break count as on Full Life",
+          "requires": "Hits with this Weapon always Ignite targets that are on Full Life"
+        },
+        {
+          "a": "unique:WeaponUnique:61",
+          "b": "unique:WeaponUnique:90",
+          "check": "必须用该武器命中。若需要满血或致盲，额外条件分开验证。",
+          "event": "本人施加点燃",
+          "produces": "Hits with this Weapon always Ignite targets that are on Full Life",
+          "requires": "Ignites you inflict deal Damage 10% faster per Ignite you have inflicted Recently, up to a maximum of 200%"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Closed Helm",
+          "category": "Helmets",
+          "cn": "以死为荣",
+          "name": "The Honoured Dead",
+          "ref": "The_Honoured_Dead",
+          "source": "https://poe2db.tw/us/The_Honoured_Dead"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Twilight Longsword",
+          "category": "Two Hand Swords",
+          "cn": "欧罗的贡品",
+          "name": "Oro's Sacrifice",
+          "ref": "Oros_Sacrifice",
+          "source": "https://poe2db.tw/us/Oros_Sacrifice"
+        },
+        {
+          "actions": [
+            "rebalanced"
+          ],
+          "base": "Gothic Quarterstaff",
+          "category": "Quarterstaves",
+          "cn": "哨望",
+          "name": "The Sentry",
+          "ref": "The_Sentry",
+          "source": "https://poe2db.tw/us/The_Sentry"
+        }
+      ],
+      "status": "双手冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:3",
+          "b": "unique:WeaponUnique:112",
+          "check": "需有独立提取动作。核使用武器和伤害类型。",
+          "event": "穿刺计数",
+          "produces": "Hits with this Weapon Impale 5 times",
+          "requires": "You can apply +(10 — 15) Maximum Impales on targets"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Winged Dagger",
+          "category": "Daggers",
+          "cn": "贝尔蒙德之厄",
+          "name": "Belmund's Bane",
+          "ref": "Belmunds_Bane",
+          "source": "https://poe2db.tw/us/Belmunds_Bane"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Conscripted Instrument",
+          "category": "Crossbows",
+          "cn": "悔恨",
+          "name": "Penance",
+          "ref": "Penance",
+          "source": "https://poe2db.tw/us/Penance"
+        }
+      ],
+      "status": "双手冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:ArmourUnique:93",
+          "b": "unique:ArmourUnique:128",
+          "check": "产生不代表消费。另加合法消费技能。查王房第二轮来源。",
+          "event": "本人获得狂怒球",
+          "produces": "25% chance to gain a Frenzy Charge when you Consume a Corpse",
+          "requires": "Gain 1 Daresso's Dance whenever you Consume a Frenzy Charge"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "reworked"
+          ],
+          "base": "Rhoahide Coat",
+          "category": "Body Armours",
+          "cn": "荒途",
+          "name": "Briskwrap",
+          "ref": "Briskwrap",
+          "source": "https://poe2db.tw/us/Briskwrap"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Gladiator Armour",
+          "category": "Body Armours",
+          "cn": "德瑞索的卫衣",
+          "name": "Daresso's Defiance",
+          "ref": "Daressos_Defiance",
+          "source": "https://poe2db.tw/us/Daressos_Defiance"
+        }
+      ],
+      "status": "同槽冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:17",
+          "b": "unique:OtherUnique:163",
+          "check": "保留副手限制。武器组不兼容时不能当作同组触发。",
+          "event": "施加招架",
+          "produces": "Engage applies Parried on Hit while in Off-hand Hits do not remove the Parried Debuff while in your Main Hand All Hits count as Consuming the Parried Debuff while in your Main Hand",
+          "requires": "Parried enemies take more Spell Damage instead of more Attack Damage"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Sanctuary Sword",
+          "category": "One Hand Swords",
+          "cn": "翠绿獠牙",
+          "name": "Greentusk",
+          "ref": "Greentusk",
+          "source": "https://poe2db.tw/us/Greentusk"
+        },
+        {
+          "actions": [],
+          "base": "Wooden Buckler",
+          "category": "Bucklers",
+          "cn": "夜曲",
+          "name": "Nocturne",
+          "ref": "Nocturne",
+          "source": "https://poe2db.tw/us/Nocturne"
+        }
+      ],
+      "status": "副手冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:17",
+          "b": "unique:WeaponUnique:103",
+          "check": "保留副手限制。武器组不兼容时不能当作同组触发。",
+          "event": "施加招架",
+          "produces": "Engage applies Parried on Hit while in Off-hand Hits do not remove the Parried Debuff while in your Main Hand All Hits count as Consuming the Parried Debuff while in your Main Hand",
+          "requires": "(200 — 300)% increased Freeze Buildup inflicted on Parried targets"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Sanctuary Sword",
+          "category": "One Hand Swords",
+          "cn": "翠绿獠牙",
+          "name": "Greentusk",
+          "ref": "Greentusk",
+          "source": "https://poe2db.tw/us/Greentusk"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Seaglass Spear",
+          "category": "Spears",
+          "cn": "激流猎手",
+          "name": "Riptide",
+          "ref": "Riptide",
+          "source": "https://poe2db.tw/us/Riptide"
+        }
+      ],
+      "status": "须核双持或副手"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:17",
+          "b": "unique:OtherUnique:168",
+          "check": "保留副手限制。武器组不兼容时不能当作同组触发。",
+          "event": "施加招架",
+          "produces": "Engage applies Parried on Hit while in Off-hand Hits do not remove the Parried Debuff while in your Main Hand All Hits count as Consuming the Parried Debuff while in your Main Hand",
+          "requires": "Gain 1 Magic Barrier when you inflict Parried"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Sanctuary Sword",
+          "category": "One Hand Swords",
+          "cn": "翠绿獠牙",
+          "name": "Greentusk",
+          "ref": "Greentusk",
+          "source": "https://poe2db.tw/us/Greentusk"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Laminate Buckler",
+          "category": "Bucklers",
+          "cn": "坚毅颂歌",
+          "name": "Stalwart Ode",
+          "ref": "Stalwart_Ode",
+          "source": "https://poe2db.tw/us/Stalwart_Ode"
+        }
+      ],
+      "status": "副手冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:61",
+          "b": "unique:WeaponUnique:39",
+          "check": "必须用该武器命中。若需要满血或致盲，额外条件分开验证。",
+          "event": "本人施加点燃",
+          "produces": "Hits with this Weapon always Ignite targets that are on Full Life",
+          "requires": "Ignites you inflict deal Damage (50 — 100)% faster"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Twilight Longsword",
+          "category": "Two Hand Swords",
+          "cn": "欧罗的贡品",
+          "name": "Oro's Sacrifice",
+          "ref": "Oros_Sacrifice",
+          "source": "https://poe2db.tw/us/Oros_Sacrifice"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Tribal Bow",
+          "category": "Bows",
+          "cn": "希望之火",
+          "name": "The Flame of Hope",
+          "ref": "The_Flame_of_Hope",
+          "source": "https://poe2db.tw/us/The_Flame_of_Hope"
+        }
+      ],
+      "status": "双手冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:61",
+          "b": "unique:WeaponUnique:48",
+          "check": "必须用该武器命中。若需要满血或致盲，额外条件分开验证。",
+          "event": "本人施加点燃",
+          "produces": "Hits with this Weapon always Ignite targets that are on Full Life",
+          "requires": "Ignites you inflict spread to other Enemies that stay within 1.5 metres for 0.5 seconds"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Twilight Longsword",
+          "category": "Two Hand Swords",
+          "cn": "欧罗的贡品",
+          "name": "Oro's Sacrifice",
+          "ref": "Oros_Sacrifice",
+          "source": "https://poe2db.tw/us/Oros_Sacrifice"
+        },
+        {
+          "actions": [],
+          "base": "Pyrophyte Staff",
+          "category": "Staves",
+          "cn": "炽炎之使",
+          "name": "The Searing Touch",
+          "ref": "The_Searing_Touch",
+          "source": "https://poe2db.tw/us/The_Searing_Touch"
+        }
+      ],
+      "status": "双手冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:61",
+          "b": "unique:WeaponUnique:90",
+          "check": "必须用该武器命中。若需要满血或致盲，额外条件分开验证。",
+          "event": "本人施加点燃",
+          "produces": "Hits with this Weapon always Ignite targets that are on Full Life",
+          "requires": "Ignites you inflict deal Damage 10% faster per Ignite you have inflicted Recently, up to a maximum of 200%"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Twilight Longsword",
+          "category": "Two Hand Swords",
+          "cn": "欧罗的贡品",
+          "name": "Oro's Sacrifice",
+          "ref": "Oros_Sacrifice",
+          "source": "https://poe2db.tw/us/Oros_Sacrifice"
+        },
+        {
+          "actions": [
+            "rebalanced"
+          ],
+          "base": "Gothic Quarterstaff",
+          "category": "Quarterstaves",
+          "cn": "哨望",
+          "name": "The Sentry",
+          "ref": "The_Sentry",
+          "source": "https://poe2db.tw/us/The_Sentry"
+        }
+      ],
+      "status": "双手冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:102",
+          "b": "unique:WeaponUnique:63",
+          "check": "给不同装备复核武器限制，孤立王另验冻结或流血门槛。",
+          "event": "本人造成流血",
+          "produces": "(15 — 25)% chance to inflict Bleeding on Hit",
+          "requires": "Bleeding you inflict deals damage 100% faster"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [],
+          "base": "Barbed Spear",
+          "category": "Spears",
+          "cn": "赛萨之矛",
+          "name": "Saitha's Spear",
+          "ref": "Saithas_Spear",
+          "source": "https://poe2db.tw/us/Saithas_Spear"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Covetous Blade",
+          "category": "Two Hand Swords",
+          "cn": "玄锋",
+          "name": "Sable Edge",
+          "ref": "Sable_Edge",
+          "source": "https://poe2db.tw/us/Sable_Edge"
+        }
+      ],
+      "status": "双手冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:OtherUnique:86",
+          "b": "unique:WeaponUnique:86",
+          "check": "缩短复活不负责使召唤物死亡。另核召唤物类型、死亡和满员情况。",
+          "event": "召唤物复活",
+          "produces": "Minions Revive (60 — 80)% faster",
+          "requires": "Gain Unholy Might for 10 seconds when your Minions Revive"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Penetrating Quiver",
+          "category": "Quivers",
+          "cn": "棘刺冰雹",
+          "name": "Spinehail",
+          "ref": "Spinehail",
+          "source": "https://poe2db.tw/us/Spinehail"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Clasped Sceptre",
+          "category": "Sceptres",
+          "cn": "死神之手",
+          "name": "Death's Hand",
+          "ref": "Deaths_Hand",
+          "source": "https://poe2db.tw/us/Deaths_Hand"
+        }
+      ],
+      "status": "箭袋冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:115",
+          "b": "unique:WeaponUnique:63",
+          "check": "给不同装备复核武器限制，孤立王另验冻结或流血门槛。",
+          "event": "本人造成流血",
+          "produces": "50% chance to inflict Bleeding on Hit",
+          "requires": "Bleeding you inflict deals damage 100% faster"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [],
+          "base": "Nettle Talisman",
+          "category": "Talismans",
+          "cn": "怨毒之花",
+          "name": "Spiteful Floret",
+          "ref": "Spiteful_Floret",
+          "source": "https://poe2db.tw/us/Spiteful_Floret"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Covetous Blade",
+          "category": "Two Hand Swords",
+          "cn": "玄锋",
+          "name": "Sable Edge",
+          "ref": "Sable_Edge",
+          "source": "https://poe2db.tw/us/Sable_Edge"
+        }
+      ],
+      "status": "双手冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:69",
+          "b": "unique:WeaponUnique:63",
+          "check": "给不同装备复核武器限制，孤立王另验冻结或流血门槛。",
+          "event": "本人造成流血",
+          "produces": "(10 — 20)% chance to inflict Bleeding on Hit",
+          "requires": "Bleeding you inflict deals damage 100% faster"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [],
+          "base": "Cultist Greathammer",
+          "category": "Two Hand Maces",
+          "cn": "空荡怒吼",
+          "name": "The Empty Roar",
+          "ref": "The_Empty_Roar",
+          "source": "https://poe2db.tw/us/The_Empty_Roar"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Covetous Blade",
+          "category": "Two Hand Swords",
+          "cn": "玄锋",
+          "name": "Sable Edge",
+          "ref": "Sable_Edge",
+          "source": "https://poe2db.tw/us/Sable_Edge"
+        }
+      ],
+      "status": "双手冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:2",
+          "b": "unique:WeaponUnique:63",
+          "check": "给不同装备复核武器限制，孤立王另验冻结或流血门槛。",
+          "event": "本人造成流血",
+          "produces": "50% chance to inflict Bleeding on Hit",
+          "requires": "Bleeding you inflict deals damage 100% faster"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [],
+          "base": "Bloodletting Dagger",
+          "category": "Daggers",
+          "cn": "毒蛇之誓",
+          "name": "Viper's Pledge",
+          "ref": "Vipers_Pledge",
+          "source": "https://poe2db.tw/us/Vipers_Pledge"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Covetous Blade",
+          "category": "Two Hand Swords",
+          "cn": "玄锋",
+          "name": "Sable Edge",
+          "ref": "Sable_Edge",
+          "source": "https://poe2db.tw/us/Sable_Edge"
+        }
+      ],
+      "status": "双手冲突"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:0",
+          "b": "unique:WeaponUnique:3",
+          "check": "需有独立提取动作。核使用武器和伤害类型。",
+          "event": "穿刺计数",
+          "produces": "Hits with this Weapon Impale Frozen Enemies 5 times",
+          "requires": "Extracting Impales causes you to recover 1% of Extracted damage as life over 4 seconds"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Glass Shank",
+          "category": "Daggers",
+          "cn": "寒冬噬咬",
+          "name": "Winter's Bite",
+          "ref": "Winters_Bite",
+          "source": "https://poe2db.tw/us/Winters_Bite"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Winged Dagger",
+          "category": "Daggers",
+          "cn": "贝尔蒙德之厄",
+          "name": "Belmund's Bane",
+          "ref": "Belmunds_Bane",
+          "source": "https://poe2db.tw/us/Belmunds_Bane"
+        }
+      ],
+      "status": "须核双持或副手"
+    },
+    {
+      "events": [
+        {
+          "a": "unique:WeaponUnique:0",
+          "b": "unique:WeaponUnique:112",
+          "check": "需有独立提取动作。核使用武器和伤害类型。",
+          "event": "穿刺计数",
+          "produces": "Hits with this Weapon Impale Frozen Enemies 5 times",
+          "requires": "You can apply +(10 — 15) Maximum Impales on targets"
+        }
+      ],
+      "parts": [
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Glass Shank",
+          "category": "Daggers",
+          "cn": "寒冬噬咬",
+          "name": "Winter's Bite",
+          "ref": "Winters_Bite",
+          "source": "https://poe2db.tw/us/Winters_Bite"
+        },
+        {
+          "actions": [
+            "new"
+          ],
+          "base": "Conscripted Instrument",
+          "category": "Crossbows",
+          "cn": "悔恨",
+          "name": "Penance",
+          "ref": "Penance",
+          "source": "https://poe2db.tw/us/Penance"
+        }
+      ],
+      "status": "双手冲突"
+    }
+  ],
+  "schema": 1,
+  "script": "cd8574b02e573e9f67c8eb2d6e4fc6bff4e14232d1793d37cedf26c17c86523c",
+  "snapshot": "104d87c68683f87be74f82176e337c710a012a72cb49a37c33cd6ee36ed7bca9",
+  "summary": {
+    "副手冲突": 2,
+    "双手冲突": 12,
+    "同槽冲突": 3,
+    "未见基础槽冲突": 33,
+    "箭袋冲突": 1,
+    "须核双持或副手": 2
+  },
+  "three": 10
+}

@@ -1,0 +1,954 @@
+{
+  "input": "529e01978fcc03897100d96fd754b1b152f7b187e36880a6b032ec8b94e1b7aa",
+  "results": {
+    "clean": {
+      "groups": [
+        {
+          "effects": [
+            "PyromanticPactPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Pyromantic Pact"
+          ],
+          "index": 1,
+          "source": "Tree:34419"
+        },
+        {
+          "effects": [
+            "ShardOfWinterPlayer",
+            "ShardOfWinterFragmentsPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Shard of Winter"
+          ],
+          "index": 2,
+          "source": "Item:3:Entropy Bite, Frigid Wand"
+        },
+        {
+          "effects": [
+            "FrostflameReservationPlayer",
+            "TriggeredFrostflamePlayer",
+            "TriggeredElementalDischargePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Frostflame",
+            "Elemental Discharge",
+            "Execute III",
+            "Controlled Destruction",
+            "Cold Mastery",
+            "Zenith II"
+          ],
+          "index": 3,
+          "source": "Item:6:Blueflame Bracers, Goldcast Cuffs"
+        },
+        {
+          "effects": [
+            "ByrnabasTornadoLightningPlayer",
+            "ByrnabasLightningPlayer",
+            "TriggeredLundarasGalePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Storm Caster",
+            "Lundara's Gale",
+            "Projectile Acceleration",
+            "Execute III",
+            "Zenith II",
+            "Sione's Temper"
+          ],
+          "index": 4,
+          "source": null
+        },
+        {
+          "effects": [
+            "ManaRemnantsPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Mana Remnants",
+            "Harmonic Remnants II",
+            "Abundant Remnants II"
+          ],
+          "index": 5,
+          "source": null
+        },
+        {
+          "effects": [
+            "ArchmagePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Archmage"
+          ],
+          "index": 6,
+          "source": null
+        },
+        {
+          "effects": [
+            "TriggeredElementalDischargePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Elemental Discharge"
+          ],
+          "index": 7,
+          "source": "Item:3:Entropy Bite, Frigid Wand"
+        },
+        {
+          "effects": [
+            "ByrnabasTornadoColdPlayer",
+            "ByrnabasColdPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Storm Caster"
+          ],
+          "index": 8,
+          "source": "Item:11:Byrnabas, Wide Belt"
+        }
+      ],
+      "level": 91,
+      "main": "ByrnabasTornadoLightningPlayer",
+      "stats": {
+        "AverageDamage": 10915.5325,
+        "ChaosResist": 75,
+        "ColdResist": 71,
+        "EffectiveTriggerRate": null,
+        "EnergyShield": 0,
+        "FireResist": 66,
+        "Life": 1524,
+        "LifeUnreserved": 518,
+        "LightningResist": 75,
+        "Mana": 4285,
+        "ManaCost": 1475,
+        "ManaUnreserved": 4285,
+        "Spirit": 130,
+        "SpiritUnreserved": 0,
+        "TotalDPS": 0,
+        "TriggerRate": null
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 1 available)."
+      ]
+    },
+    "no_archmage": {
+      "groups": [
+        {
+          "effects": [
+            "PyromanticPactPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Pyromantic Pact"
+          ],
+          "index": 1,
+          "source": "Tree:34419"
+        },
+        {
+          "effects": [
+            "ShardOfWinterPlayer",
+            "ShardOfWinterFragmentsPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Shard of Winter"
+          ],
+          "index": 2,
+          "source": "Item:3:Entropy Bite, Frigid Wand"
+        },
+        {
+          "effects": [
+            "FrostflameReservationPlayer",
+            "TriggeredFrostflamePlayer",
+            "TriggeredElementalDischargePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Frostflame",
+            "Elemental Discharge",
+            "Execute III",
+            "Controlled Destruction",
+            "Cold Mastery",
+            "Zenith II"
+          ],
+          "index": 3,
+          "source": "Item:6:Blueflame Bracers, Goldcast Cuffs"
+        },
+        {
+          "effects": [
+            "ByrnabasTornadoLightningPlayer",
+            "ByrnabasLightningPlayer",
+            "TriggeredLundarasGalePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Storm Caster",
+            "Lundara's Gale",
+            "Projectile Acceleration",
+            "Execute III",
+            "Zenith II",
+            "Sione's Temper"
+          ],
+          "index": 4,
+          "source": null
+        },
+        {
+          "effects": [
+            "ManaRemnantsPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Mana Remnants",
+            "Harmonic Remnants II",
+            "Abundant Remnants II"
+          ],
+          "index": 5,
+          "source": null
+        },
+        {
+          "effects": [],
+          "enabled": false,
+          "gems": [
+            "Archmage"
+          ],
+          "index": 6,
+          "source": null
+        },
+        {
+          "effects": [
+            "TriggeredElementalDischargePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Elemental Discharge"
+          ],
+          "index": 7,
+          "source": "Item:3:Entropy Bite, Frigid Wand"
+        },
+        {
+          "effects": [
+            "ByrnabasTornadoColdPlayer",
+            "ByrnabasColdPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Storm Caster"
+          ],
+          "index": 8,
+          "source": "Item:11:Byrnabas, Wide Belt"
+        }
+      ],
+      "level": 91,
+      "main": "ByrnabasTornadoLightningPlayer",
+      "stats": {
+        "AverageDamage": 6757.1825,
+        "ChaosResist": 75,
+        "ColdResist": 71,
+        "EffectiveTriggerRate": null,
+        "EnergyShield": 0,
+        "FireResist": 66,
+        "Life": 1524,
+        "LifeUnreserved": 518,
+        "LightningResist": 75,
+        "Mana": 4285,
+        "ManaCost": 709,
+        "ManaUnreserved": 4285,
+        "Spirit": 130,
+        "SpiritUnreserved": 100,
+        "TotalDPS": 0,
+        "TriggerRate": null
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 1 available)."
+      ]
+    },
+    "no_belt": {
+      "groups": [
+        {
+          "effects": [
+            "PyromanticPactPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Pyromantic Pact"
+          ],
+          "index": 1,
+          "source": "Tree:34419"
+        },
+        {
+          "effects": [
+            "ShardOfWinterPlayer",
+            "ShardOfWinterFragmentsPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Shard of Winter"
+          ],
+          "index": 2,
+          "source": "Item:3:Entropy Bite, Frigid Wand"
+        },
+        {
+          "effects": [
+            "FrostflameReservationPlayer",
+            "TriggeredFrostflamePlayer",
+            "TriggeredElementalDischargePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Frostflame",
+            "Elemental Discharge",
+            "Execute III",
+            "Controlled Destruction",
+            "Cold Mastery",
+            "Zenith II"
+          ],
+          "index": 3,
+          "source": "Item:6:Blueflame Bracers, Goldcast Cuffs"
+        },
+        {
+          "effects": [
+            "ByrnabasTornadoLightningPlayer",
+            "ByrnabasLightningPlayer",
+            "TriggeredLundarasGalePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Storm Caster",
+            "Lundara's Gale",
+            "Projectile Acceleration",
+            "Execute III",
+            "Zenith II",
+            "Sione's Temper"
+          ],
+          "index": 4,
+          "source": null
+        },
+        {
+          "effects": [
+            "ManaRemnantsPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Mana Remnants",
+            "Harmonic Remnants II",
+            "Abundant Remnants II"
+          ],
+          "index": 5,
+          "source": null
+        },
+        {
+          "effects": [
+            "ArchmagePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Archmage"
+          ],
+          "index": 6,
+          "source": null
+        },
+        {
+          "effects": [
+            "TriggeredElementalDischargePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Elemental Discharge"
+          ],
+          "index": 7,
+          "source": "Item:3:Entropy Bite, Frigid Wand"
+        }
+      ],
+      "level": 91,
+      "main": "ByrnabasTornadoLightningPlayer",
+      "stats": {
+        "AverageDamage": 10915.5325,
+        "ChaosResist": 75,
+        "ColdResist": 41,
+        "EffectiveTriggerRate": null,
+        "EnergyShield": 0,
+        "FireResist": 66,
+        "Life": 1524,
+        "LifeUnreserved": 518,
+        "LightningResist": 75,
+        "Mana": 4210,
+        "ManaCost": 1448,
+        "ManaUnreserved": 4210,
+        "Spirit": 130,
+        "SpiritUnreserved": 0,
+        "TotalDPS": 0,
+        "TriggerRate": null
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 0 available)."
+      ]
+    },
+    "no_gloves": {
+      "groups": [
+        {
+          "effects": [
+            "PyromanticPactPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Pyromantic Pact"
+          ],
+          "index": 1,
+          "source": "Tree:34419"
+        },
+        {
+          "effects": [
+            "ShardOfWinterPlayer",
+            "ShardOfWinterFragmentsPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Shard of Winter"
+          ],
+          "index": 2,
+          "source": "Item:3:Entropy Bite, Frigid Wand"
+        },
+        {
+          "effects": [
+            "FrostflameReservationPlayer",
+            "TriggeredFrostflamePlayer",
+            "TriggeredElementalDischargePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Frostflame",
+            "Elemental Discharge",
+            "Execute III",
+            "Controlled Destruction",
+            "Cold Mastery",
+            "Zenith II"
+          ],
+          "index": 3,
+          "source": null
+        },
+        {
+          "effects": [
+            "ByrnabasTornadoLightningPlayer",
+            "ByrnabasLightningPlayer",
+            "TriggeredLundarasGalePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Storm Caster",
+            "Lundara's Gale",
+            "Projectile Acceleration",
+            "Execute III",
+            "Zenith II",
+            "Sione's Temper"
+          ],
+          "index": 4,
+          "source": null
+        },
+        {
+          "effects": [
+            "ManaRemnantsPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Mana Remnants",
+            "Harmonic Remnants II",
+            "Abundant Remnants II"
+          ],
+          "index": 5,
+          "source": null
+        },
+        {
+          "effects": [
+            "ArchmagePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Archmage"
+          ],
+          "index": 6,
+          "source": null
+        },
+        {
+          "effects": [
+            "TriggeredElementalDischargePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Elemental Discharge"
+          ],
+          "index": 7,
+          "source": "Item:3:Entropy Bite, Frigid Wand"
+        },
+        {
+          "effects": [
+            "ByrnabasTornadoColdPlayer",
+            "ByrnabasColdPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Storm Caster"
+          ],
+          "index": 8,
+          "source": "Item:11:Byrnabas, Wide Belt"
+        }
+      ],
+      "level": 91,
+      "main": "ByrnabasTornadoLightningPlayer",
+      "stats": {
+        "AverageDamage": 10915.5325,
+        "ChaosResist": 75,
+        "ColdResist": 44,
+        "EffectiveTriggerRate": null,
+        "EnergyShield": 0,
+        "FireResist": 42,
+        "Life": 1524,
+        "LifeUnreserved": 518,
+        "LightningResist": 75,
+        "Mana": 4234,
+        "ManaCost": 1461,
+        "ManaUnreserved": 4234,
+        "Spirit": 130,
+        "SpiritUnreserved": 0,
+        "TotalDPS": 0,
+        "TriggerRate": null
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 1 available)."
+      ]
+    },
+    "no_weapon": {
+      "groups": [
+        {
+          "effects": [
+            "PyromanticPactPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Pyromantic Pact"
+          ],
+          "index": 1,
+          "source": "Tree:34419"
+        },
+        {
+          "effects": [
+            "ShardOfWinterPlayer",
+            "ShardOfWinterFragmentsPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Shard of Winter"
+          ],
+          "index": 2,
+          "source": null
+        },
+        {
+          "effects": [
+            "FrostflameReservationPlayer",
+            "TriggeredFrostflamePlayer",
+            "TriggeredElementalDischargePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Frostflame",
+            "Elemental Discharge",
+            "Execute III",
+            "Controlled Destruction",
+            "Cold Mastery",
+            "Zenith II"
+          ],
+          "index": 3,
+          "source": "Item:6:Blueflame Bracers, Goldcast Cuffs"
+        },
+        {
+          "effects": [
+            "ByrnabasTornadoLightningPlayer",
+            "ByrnabasLightningPlayer",
+            "TriggeredLundarasGalePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Storm Caster",
+            "Lundara's Gale",
+            "Projectile Acceleration",
+            "Execute III",
+            "Zenith II",
+            "Sione's Temper"
+          ],
+          "index": 4,
+          "source": null
+        },
+        {
+          "effects": [
+            "ManaRemnantsPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Mana Remnants",
+            "Harmonic Remnants II",
+            "Abundant Remnants II"
+          ],
+          "index": 5,
+          "source": null
+        },
+        {
+          "effects": [
+            "ArchmagePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Archmage"
+          ],
+          "index": 6,
+          "source": null
+        },
+        {
+          "effects": [
+            "ByrnabasTornadoColdPlayer",
+            "ByrnabasColdPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Storm Caster"
+          ],
+          "index": 7,
+          "source": "Item:11:Byrnabas, Wide Belt"
+        }
+      ],
+      "level": 91,
+      "main": "ByrnabasTornadoLightningPlayer",
+      "stats": {
+        "AverageDamage": 3225.855,
+        "ChaosResist": 75,
+        "ColdResist": 71,
+        "EffectiveTriggerRate": null,
+        "EnergyShield": 0,
+        "FireResist": 66,
+        "Life": 1524,
+        "LifeUnreserved": 518,
+        "LightningResist": 75,
+        "Mana": 4225,
+        "ManaCost": 1453,
+        "ManaUnreserved": 4225,
+        "Spirit": 130,
+        "SpiritUnreserved": 0,
+        "TotalDPS": 0,
+        "TriggerRate": null
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 1 available)."
+      ]
+    },
+    "raw": {
+      "groups": [
+        {
+          "effects": [
+            "PyromanticPactPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Pyromantic Pact"
+          ],
+          "index": 1,
+          "source": "Tree:34419"
+        },
+        {
+          "effects": [
+            "ShardOfWinterPlayer",
+            "ShardOfWinterFragmentsPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Shard of Winter"
+          ],
+          "index": 2,
+          "source": "Item:3:Entropy Bite, Frigid Wand"
+        },
+        {
+          "effects": [
+            "FrostflameReservationPlayer",
+            "TriggeredFrostflamePlayer",
+            "TriggeredElementalDischargePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Frostflame",
+            "Elemental Discharge",
+            "Execute III",
+            "Controlled Destruction",
+            "Cold Mastery",
+            "Zenith II"
+          ],
+          "index": 3,
+          "source": "Item:6:Blueflame Bracers, Goldcast Cuffs"
+        },
+        {
+          "effects": [
+            "ByrnabasTornadoLightningPlayer",
+            "ByrnabasLightningPlayer",
+            "TriggeredLundarasGalePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Storm Caster",
+            "Lundara's Gale",
+            "Projectile Acceleration",
+            "Execute III",
+            "Zenith II",
+            "Sione's Temper"
+          ],
+          "index": 4,
+          "source": null
+        },
+        {
+          "effects": [
+            "ManaRemnantsPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Mana Remnants",
+            "Harmonic Remnants II",
+            "Abundant Remnants II"
+          ],
+          "index": 5,
+          "source": null
+        },
+        {
+          "effects": [
+            "ArchmagePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Archmage"
+          ],
+          "index": 6,
+          "source": null
+        },
+        {
+          "effects": [
+            "TriggeredElementalDischargePlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Elemental Discharge"
+          ],
+          "index": 7,
+          "source": "Item:3:Entropy Bite, Frigid Wand"
+        },
+        {
+          "effects": [
+            "ByrnabasTornadoColdPlayer",
+            "ByrnabasColdPlayer"
+          ],
+          "enabled": true,
+          "gems": [
+            "Storm Caster"
+          ],
+          "index": 8,
+          "source": "Item:11:Byrnabas, Wide Belt"
+        }
+      ],
+      "level": 91,
+      "main": "ByrnabasTornadoLightningPlayer",
+      "stats": {
+        "AverageDamage": 11029.165,
+        "ChaosResist": 75,
+        "ColdResist": 61,
+        "EffectiveTriggerRate": null,
+        "EnergyShield": 0,
+        "FireResist": 56,
+        "Life": 1436,
+        "LifeUnreserved": 488,
+        "LightningResist": 72,
+        "Mana": 4082,
+        "ManaCost": 1408,
+        "ManaUnreserved": 4082,
+        "Spirit": 30,
+        "SpiritUnreserved": -100,
+        "TotalDPS": 0,
+        "TriggerRate": null
+      },
+      "unparsed": [
+        [
+          "Charm 1",
+          "Used when you become Stunned"
+        ],
+        [
+          "Charm 2",
+          "Used when you become Frozen"
+        ],
+        [
+          "Charm 2",
+          "22% Chance to gain a charge when you kill an enemy"
+        ],
+        [
+          "Gloves",
+          "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes"
+        ],
+        [
+          "Ring 1",
+          "Enemies in your Storms have -23% to all Elemental Resistances"
+        ],
+        [
+          "Ring 2",
+          "Enemies in your Storms have -19% to all Elemental Resistances"
+        ],
+        [
+          "Weapon 1",
+          "Trigger Elemental Discharge when you Consume Ignite"
+        ]
+      ],
+      "warnings": [
+        "Enabled charms exceed available charm slots (2 enabled, 1 available).",
+        "Your unreserved Spirit is negative"
+      ]
+    }
+  },
+  "reverse_equal": true,
+  "scope": "104d87c68683f87be74f82176e337c710a012a72cb49a37c33cd6ee36ed7bca9",
+  "script": "db2be48d6f8383f86d9943195ecbed840f3c05630457c558abea73ab1b015336"
+}

@@ -7,7 +7,7 @@
 
   const navItems = [
     { id: 'home', text: '首页', href: 'index.html', i18n: 'home' },
-    { id: 'builds', text: '开荒', href: 'builds/index.html', i18n: 'buildsNav' },
+    { id: 'builds', text: 'BD 库', href: 'builds/index.html' },
     { id: 'gear', text: '装备制作', href: 'tools/gear-crafting.html', i18n: 'gearCraftingNav' },
     { id: 'regex', text: '正则搜索', href: 'tools/regex-search.html', i18n: 'regexNav' },
     { id: 'hideout', text: '藏身处战神', href: 'tools/hideout-flip.html', i18n: 'hideoutNav' },

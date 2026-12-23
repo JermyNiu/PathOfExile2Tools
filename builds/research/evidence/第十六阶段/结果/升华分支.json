@@ -1,0 +1,911 @@
+{
+  "choices": [
+    {
+      "aliases": [
+        "遁入暗影"
+      ],
+      "asc": "Assassin",
+      "branch": "Veil of Night",
+      "description": "Your supernaturally enhanced reflexes allow you to turn the tables on enemies. This Skill is automatically Triggered when you are Hit, causing you to enter Stealth, create a Shade, and dull the senses of enemies around you, reducing their ability to detect you as if they were Blinded.",
+      "effect": "effect:IntoTheShadowsPlayer",
+      "effect_id": 176,
+      "game": "Metadata/Items/Gems/SkillGemAscendancyIntoTheShadows",
+      "gem": "gem:Metadata/Items/Gems/SkillGemIntoTheShadows",
+      "match": "tree_and_gem",
+      "node": "node:11312",
+      "node_cn": "遁入暗影",
+      "node_name": "Into the Shadows",
+      "parent_status": "tree",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Into The Shadows",
+      "source": "tree_choice",
+      "variant": "IntoTheShadows"
+    },
+    {
+      "aliases": [
+        "遁入暗影"
+      ],
+      "asc": "Assassin",
+      "branch": "Elusive Shade",
+      "description": "Your supernaturally enhanced reflexes allow you to turn the tables on enemies. This Skill is automatically Triggered when you are Hit, causing you to enter Stealth, create a Shade, and dull the senses of enemies around you, reducing their ability to detect you as if they were Blinded.",
+      "effect": "effect:IntoTheShadowsPlayer",
+      "effect_id": 7897,
+      "game": "Metadata/Items/Gems/SkillGemAscendancyIntoTheShadows",
+      "gem": "gem:Metadata/Items/Gems/SkillGemIntoTheShadows",
+      "match": "tree_and_gem",
+      "node": "node:11312",
+      "node_cn": "遁入暗影",
+      "node_name": "Into the Shadows",
+      "parent_status": "tree",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Into The Shadows",
+      "source": "tree_choice",
+      "variant": "IntoTheShadows"
+    },
+    {
+      "aliases": [
+        "地脉"
+      ],
+      "asc": "Infiltrator",
+      "branch": "Target: Cadigan's Forge",
+      "description": "While active, areas of intense runic energy are revealed to you. Standing over them grants you a powerful damage boost but constantly drains your Runic Ward. Running out of Runic Ward causes the energy to temporarily dissipate.",
+      "effect": "effect:AscendancyLeylinesPlayer",
+      "effect_id": 53147,
+      "match": "tree_effect_only",
+      "node": "node:15622",
+      "node_cn": "目标：卡迪甘的锻炉",
+      "node_name": "Target: Cadigan's Forge",
+      "parent_status": "tree",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Leylines",
+      "source": "tree_choice"
+    },
+    {
+      "aliases": [
+        "卡古兰残片"
+      ],
+      "asc": "Infiltrator",
+      "branch": "Target: Cadigan's Forge",
+      "description": "While active, enemies you Immobilise or kill have a chance to generate a Runic Ward Remnant. These Remnants can Overflow your Runic Ward.",
+      "effect": "effect:AscendancyMetaRemnantsOfKalguurPlayer",
+      "effect_id": 51605,
+      "match": "tree_effect_only",
+      "node": "node:15622",
+      "node_cn": "目标：卡迪甘的锻炉",
+      "node_name": "Target: Cadigan's Forge",
+      "parent_status": "tree",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Remnants of Kalguur",
+      "source": "tree_choice"
+    },
+    {
+      "aliases": [
+        "导电符文"
+      ],
+      "asc": "Infiltrator",
+      "branch": "Target: Cadigan's Forge",
+      "description": "Spend Runic Ward to create a number of Hazardous Runes in a cone in front of you, which arm after a time. After arming, these Runes will activate when enemies step on them, exploding to deal Attack damage that is not based on your Weapon's damage and apply Electrocution buildup.",
+      "effect": "effect:AscendancyConductiveRunesPlayer",
+      "effect_id": 9043,
+      "match": "tree_effect_only",
+      "node": "node:15622",
+      "node_cn": "目标：卡迪甘的锻炉",
+      "node_name": "Target: Cadigan's Forge",
+      "parent_status": "tree",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Conductive Runes",
+      "source": "tree_choice"
+    },
+    {
+      "aliases": [
+        "往昔碎片"
+      ],
+      "asc": "Infiltrator",
+      "branch": "Target: Cadigan's Forge",
+      "description": "Spend Runic Ward to create a Verisium volcano that deals damage on initial eruption and Triggers Ice Fragments.",
+      "effect": "effect:AscendancyFragmentsOfThePastPlayer",
+      "effect_id": 53928,
+      "match": "tree_effect_only",
+      "node": "node:15622",
+      "node_cn": "目标：卡迪甘的锻炉",
+      "node_name": "Target: Cadigan's Forge",
+      "parent_status": "tree",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Fragments Of The Past",
+      "source": "tree_choice"
+    },
+    {
+      "aliases": [
+        "贝达特契约"
+      ],
+      "asc": "Infernalist",
+      "branch": "Surrender to Beidat",
+      "description": "Forms a Covenant of Beidat, draining your Mana while active and sacrificing all your Undead Minions on Cast to grant you Tribute of Beidat. You and Allies deal more Spell Damage and recover Mana on Kill while within the Covenant.",
+      "effect": "effect:CovenantOfBeidatPlayer",
+      "effect_id": 60556,
+      "game": "Metadata/Items/Gem/SkillGemAscendancyCovenantOfBeidat",
+      "gem": "gem:Metadata/Items/Gems/SkillGemAscendancyCovenantOfBeidat",
+      "match": "tree_and_gem",
+      "node": "node:18158",
+      "node_cn": "炼狱契约",
+      "node_name": "Infernal Covenant",
+      "parent_status": "structural",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Covenant of Beidat",
+      "source": "tree_choice",
+      "variant": "AscendancyCovenantOfBeidat"
+    },
+    {
+      "aliases": [
+        "咕尔契约"
+      ],
+      "asc": "Infernalist",
+      "branch": "Surrender to Ghorr",
+      "description": "Forms a Covenant of Ghorr that drains your Life while active to create a Swarm of Withering Bloatflies every few seconds. You and Allies deal more Damage over Time and recover Life on Kill while within the Covenant.",
+      "effect": "effect:CovenantOfGhorrPlayer",
+      "effect_id": 14424,
+      "game": "Metadata/Items/Gem/SkillGemAscendancyCovenantOfGhorr",
+      "gem": "gem:Metadata/Items/Gems/SkillGemAscendancyCovenantOfGhorr",
+      "match": "tree_and_gem",
+      "node": "node:18158",
+      "node_cn": "炼狱契约",
+      "node_name": "Infernal Covenant",
+      "parent_status": "structural",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Covenant of Ghorr",
+      "source": "tree_choice",
+      "variant": "AscendancyCovenantOfGhorr"
+    },
+    {
+      "aliases": [
+        "科塔席契约"
+      ],
+      "asc": "Infernalist",
+      "branch": "Surrender to K'Tash",
+      "description": "Forms a Covenant of K'Tash that drains your Energy Shield and interrupts Energy Shield Recharge while it is active. You and Allies have more Minion Damage and recover Energy Shield on Kill while within the Covenant. All Allied Minions within the Covenant gain a Soul when any Ally within the Covenant Kills.",
+      "effect": "effect:CovenantOfKtashPlayer",
+      "effect_id": 10155,
+      "game": "Metadata/Items/Gem/SkillGemAscendancyCovenantOfKtash",
+      "gem": "gem:Metadata/Items/Gems/SkillGemAscendancyCovenantOfKtash",
+      "match": "tree_and_gem",
+      "node": "node:18158",
+      "node_cn": "炼狱契约",
+      "node_name": "Infernal Covenant",
+      "parent_status": "structural",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Covenant of K'Tash",
+      "source": "tree_choice",
+      "variant": "AscendancyCovenantOfKtash"
+    },
+    {
+      "aliases": [
+        "乌旗守卫之刃"
+      ],
+      "asc": "Master at Arms",
+      "branch": "Blackguard Training",
+      "description": "Your Blackguard training showed you the power of shocking brutality. Your Slams Trigger Blades of the Blackguard to erupt at their target location, dealing damage to nearby targets. These blades can be charged with Chaining Lightning beams, causing them to fire their own periodic Chain Lightning.",
+      "effect": "effect:WeaponmasterTriggeredBladePillarPlayer",
+      "effect_id": 19496,
+      "game": "Metadata/Items/Gems/SkillGemWeaponmasterTriggeredBladePillar",
+      "gem": "gem:Metadata/Items/Gems/SkillGemWeaponmasterTriggeredBladePillar",
+      "match": "tree_and_gem",
+      "node": "node:30726",
+      "node_cn": "青葱岁月",
+      "node_name": "Formative Years",
+      "parent_status": "tree",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Blades of the Blackguard",
+      "source": "tree_choice",
+      "variant": "WeaponmasterTriggeredBladePillar"
+    },
+    {
+      "aliases": [
+        "斗场之血"
+      ],
+      "asc": "Master at Arms",
+      "branch": "Pit Fighter",
+      "description": "Your formative years were bathed in blood. Your Physical Hits cause Blood Loss, and Leech Life based on the target's Blood Loss.",
+      "effect": "effect:WeaponmasterBloodLossReservationPlayer",
+      "effect_id": 49529,
+      "game": "Metadata/Items/Gems/SkillGemAscendancyBloodOfTheArena",
+      "gem": "gem:Metadata/Items/Gems/SkillGemWeaponmasterBloodLossReservation",
+      "match": "tree_and_gem",
+      "node": "node:30726",
+      "node_cn": "青葱岁月",
+      "node_name": "Formative Years",
+      "parent_status": "tree",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Blood of the Arena",
+      "source": "tree_choice",
+      "variant": "WeaponmasterBloodLossReservation"
+    },
+    {
+      "aliases": [
+        "大漠之沙"
+      ],
+      "asc": "Master at Arms",
+      "branch": "Slumborn Cunning",
+      "description": "Barely scraping a living surrounded by the sands of a harsh desert has taught you many tricks. Trigger a Sand Disk when you Heavy Stun a target.",
+      "effect": "effect:SandDiskPlayer",
+      "effect_id": 52303,
+      "game": "Metadata/Items/Gems/SkillGemAscendancySandOfTheSlums",
+      "gem": "gem:Metadata/Items/Gems/SkillGemWeaponmasterEncrust",
+      "match": "tree_and_gem",
+      "node": "node:30726",
+      "node_cn": "青葱岁月",
+      "node_name": "Formative Years",
+      "parent_status": "tree",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Sand of the Dunes",
+      "source": "tree_choice",
+      "variant": "WeaponmasterEncrust"
+    },
+    {
+      "aliases": [],
+      "asc": "Knight",
+      "branch": "Bannerlord of the Maraketh",
+      "description": "Your placed Banners periodically kick up Whirlwinds, Slowing enemies and Blinding them in its area of effect. Entering or leaving the Whirlwind collapses it, dealing damage, causing Knockback and Buffing nearby Allies.",
+      "effect": "effect:CulturalBannerMarakethPlayer",
+      "effect_id": 20710,
+      "game": "Metadata/Items/Gems/SkillGemCulturalBannerMaraketh",
+      "gem": "gem:Metadata/Items/Gems/SkillGemCulturalBannerMaraketh",
+      "match": "tree_and_gem",
+      "node": "node:36189",
+      "node_cn": "战旗领主",
+      "node_name": "Bannerlord",
+      "parent_status": "structural",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Maraketh Standard",
+      "source": "tree_choice",
+      "variant": "CulturalBannerMaraketh"
+    },
+    {
+      "aliases": [],
+      "asc": "Knight",
+      "branch": "Bannerlord of the Karui",
+      "description": "Your placed Banners periodically thrust Earthen protrusions from the ground. Warcries performed near these protrusions will cause them to shatter, Slamming surrounding enemies and Buffing nearby Allies.",
+      "effect": "effect:CulturalBannerKaruiPlayer",
+      "effect_id": 21650,
+      "game": "Metadata/Items/Gems/SkillGemCulturalBannerKarui",
+      "gem": "gem:Metadata/Items/Gems/SkillGemCulturalBannerKarui",
+      "match": "tree_and_gem",
+      "node": "node:36189",
+      "node_cn": "战旗领主",
+      "node_name": "Bannerlord",
+      "parent_status": "structural",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Karui Standard",
+      "source": "tree_choice",
+      "variant": "CulturalBannerKarui"
+    },
+    {
+      "aliases": [],
+      "asc": "Knight",
+      "branch": "Bannerlord of the Vaal",
+      "description": "Your placed Banners periodically forms fields of Blood Ground, dealing damage over time to enemies in its area of effect, and Buffing Allies that enter them for a short time.",
+      "effect": "effect:CulturalBannerVaalPlayer",
+      "effect_id": 44073,
+      "game": "Metadata/Items/Gems/SkillGemCulturalBannerVaal",
+      "gem": "gem:Metadata/Items/Gems/SkillGemCulturalBannerVaal",
+      "match": "tree_and_gem",
+      "node": "node:36189",
+      "node_cn": "战旗领主",
+      "node_name": "Bannerlord",
+      "parent_status": "structural",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Vaal Standard",
+      "source": "tree_choice",
+      "variant": "CulturalBannerVaal"
+    },
+    {
+      "aliases": [],
+      "asc": "Knight",
+      "branch": "Bannerlord of the Ezomyte",
+      "description": "Your placed Banners apply the socketed Curse Skill to any enemies within their area.",
+      "effect": "effect:CulturalBannerEzomytePlayer",
+      "effect_id": 55212,
+      "game": "Metadata/Items/Gems/SkillGemCulturalBannerEzomyte",
+      "gem": "gem:Metadata/Items/Gems/SkillGemCulturalBannerEzomyte",
+      "match": "tree_and_gem",
+      "node": "node:36189",
+      "node_cn": "战旗领主",
+      "node_name": "Bannerlord",
+      "parent_status": "structural",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Ezomyte Standard",
+      "source": "tree_choice",
+      "variant": "CulturalBannerEzomyte"
+    },
+    {
+      "aliases": [],
+      "asc": "Knight",
+      "branch": "Bannerlord of the Kalguur",
+      "description": "Your placed Banners periodically mark the ground with runes. These Runemarks explode when enemies approach dealing Attack damage that is not based on your Weapon's damage, applying Electrocution Buildup, and Buffing nearby Allies.",
+      "effect": "effect:CulturalBannerKalguurPlayer",
+      "effect_id": 4106,
+      "game": "Metadata/Items/Gems/SkillGemCulturalBannerKalguur",
+      "gem": "gem:Metadata/Items/Gems/SkillGemCulturalBannerKalguur",
+      "match": "tree_and_gem",
+      "node": "node:36189",
+      "node_cn": "战旗领主",
+      "node_name": "Bannerlord",
+      "parent_status": "structural",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Kalguuran Standard",
+      "source": "tree_choice",
+      "variant": "CulturalBannerKalguur"
+    },
+    {
+      "aliases": [
+        "伊泽洛的原型"
+      ],
+      "asc": "Infiltrator",
+      "branch": "Izaro's Prototype",
+      "description": "Raise Izaro's Prototype Totem, which holds your Hazards in stasis, preventing them from being triggered by enemies. It periodically releases a Pulse, triggering and Rearming the Hazards.",
+      "effect": "effect:IzarosPrototypePlayer",
+      "effect_id": 42117,
+      "game": "Metadata/Items/Gems/SkillGemIzarosPrototype",
+      "gem": "gem:Metadata/Items/Gems/SkillGemIzarosPrototype",
+      "match": "tree_and_gem",
+      "node": "node:42151",
+      "node_cn": "惊天劫案",
+      "node_name": "The Grand Heist",
+      "parent_status": "structural",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Izaro's Prototype",
+      "source": "tree_choice",
+      "variant": "IzarosPrototype"
+    },
+    {
+      "aliases": [
+        "卡迪甘的杰作"
+      ],
+      "asc": "Infiltrator",
+      "branch": "Cadigan's Masterwork",
+      "description": "You are accompanied by a Masterwork Verisium Sentry that grants you random Runic Modifiers. The Modifiers granted change randomly between areas. ",
+      "effect": "effect:CadigansMasterworkPlayer",
+      "effect_id": 54955,
+      "game": "Metadata/Items/Gem/SkillGemAscendancyCadigansMasterwork",
+      "gem": "gem:Metadata/Items/Gems/SkillGemCadigansMasterwork",
+      "match": "tree_and_gem",
+      "node": "node:42151",
+      "node_cn": "惊天劫案",
+      "node_name": "The Grand Heist",
+      "parent_status": "structural",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Cadigan's Masterwork",
+      "source": "tree_choice",
+      "variant": "CadigansMasterwork"
+    },
+    {
+      "aliases": [
+        "爆破灵药"
+      ],
+      "asc": "Pathfinder",
+      "branch": "Explosive Concoction",
+      "description": "Consume charges from your Mana Flask to throw a flask that explodes, dealing Fire Attack damage in an area. Additional smaller flasks are thrown at nearby Ignited Enemies. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack.",
+      "effect": "effect:ExplosiveConcoctionPlayer",
+      "effect_id": 38004,
+      "game": "Metadata/Items/Gem/SkillGemAscendancyExplosiveConcoction",
+      "gem": "gem:Metadata/Items/Gems/SkillGemAscendancyExplosiveConcoction",
+      "match": "tree_and_gem",
+      "node": "node:57141",
+      "node_cn": "酿造灵药",
+      "node_name": "Brew Concoction",
+      "parent_status": "structural",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Explosive Concoction",
+      "source": "tree_choice",
+      "variant": "AscendancyExplosiveConcoction"
+    },
+    {
+      "aliases": [
+        "碎冰灵药"
+      ],
+      "asc": "Pathfinder",
+      "branch": "Shattering Concoction",
+      "description": "Consume charges from your Mana Flask to throw a flask that explodes, dealing Cold Attack damage in an area and inflicting Exposure. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack.",
+      "effect": "effect:ShatteringConcoctionPlayer",
+      "effect_id": 18940,
+      "game": "Metadata/Items/Gem/SkillGemAscendancyShatteringConcoction",
+      "gem": "gem:Metadata/Items/Gems/SkillGemAscendancyShatteringConcoction",
+      "match": "tree_and_gem",
+      "node": "node:57141",
+      "node_cn": "酿造灵药",
+      "node_name": "Brew Concoction",
+      "parent_status": "structural",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Shattering Concoction",
+      "source": "tree_choice",
+      "variant": "AscendancyShatteringConcoction"
+    },
+    {
+      "aliases": [
+        "雷鸣灵药"
+      ],
+      "asc": "Pathfinder",
+      "branch": "Fulminating Concoction",
+      "description": "Consume charges from your Mana Flask to throw a flask that explodes, dealing Lightning Attack damage in an area with high chance to Shock. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack.",
+      "effect": "effect:FulminatingConcoctionPlayer",
+      "effect_id": 56618,
+      "game": "Metadata/Items/Gem/SkillGemAscendancyFulminatingConcoction",
+      "gem": "gem:Metadata/Items/Gems/SkillGemAscendancyFulminatingConcoction",
+      "match": "tree_and_gem",
+      "node": "node:57141",
+      "node_cn": "酿造灵药",
+      "node_name": "Brew Concoction",
+      "parent_status": "structural",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Fulminating Concoction",
+      "source": "tree_choice",
+      "variant": "AscendancyFulminatingConcoction"
+    },
+    {
+      "aliases": [
+        "酸性灵药"
+      ],
+      "asc": "Pathfinder",
+      "branch": "Acidic Concoction",
+      "description": "Consume charges from your Mana Flask to throw a flask that explodes, dealing Physical Attack damage in an area and creating a cloud of flammable Poisonous gas if hitting a target that is Poisoned. The cloud will explode if hit by a Detonator Skill, creating a fiery blast. If a target that is hit is Poisoned, all regular Poison on the target is transformed into Necrotic Poison and its duration is refreshed. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack.",
+      "effect": "effect:AcidicConcoctionPlayer",
+      "effect_id": 58379,
+      "game": "Metadata/Items/Gem/SkillGemAscendancyPoisonousConcoction",
+      "gem": "gem:Metadata/Items/Gems/SkillGemAscendancyPoisonousConcoction",
+      "match": "tree_and_gem",
+      "node": "node:57141",
+      "node_cn": "酿造灵药",
+      "node_name": "Brew Concoction",
+      "parent_status": "structural",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Acidic Concoction",
+      "source": "tree_choice",
+      "variant": "AscendancyPoisonousConcoction"
+    },
+    {
+      "aliases": [
+        "创伤灵药"
+      ],
+      "asc": "Pathfinder",
+      "branch": "Bleeding Concoction",
+      "description": "Consume charges from your Mana Flask to throw a flask that explodes, dealing Physical Attack damage in an area and Aggravating Bleeding on Enemies hit. This damage is not based on your unarmed damage, so this is not considered an Unarmed Attack.",
+      "effect": "effect:BleedingConcoctionPlayer",
+      "effect_id": 9710,
+      "game": "Metadata/Items/Gem/SkillGemAscendancyBleedingConcoction",
+      "gem": "gem:Metadata/Items/Gems/SkillGemAscendancyBleedingConcoction",
+      "match": "tree_and_gem",
+      "node": "node:57141",
+      "node_cn": "酿造灵药",
+      "node_name": "Brew Concoction",
+      "parent_status": "structural",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Bleeding Concoction",
+      "source": "tree_choice",
+      "variant": "AscendancyBleedingConcoction"
+    },
+    {
+      "aliases": [
+        "熔岩者的锻炉"
+      ],
+      "asc": "Master at Arms",
+      "branch": "Redblade",
+      "description": "Superheat your weapon and hurl it at the target location, encapsulating it in a molten sphere. Standing near the sphere periodically grants you Redblade-Forged, which is Consumed by your Strikes to unleash a fiery flare. Slams that hit the sphere cause an eruption of lava. Reusing this Skill recalls your weapon.",
+      "effect": "effect:RedbladeForgePlayer",
+      "effect_id": 19007,
+      "game": "Metadata/Items/Gem/SkillGemAscendancyRedbladeForge",
+      "gem": "gem:Metadata/Items/Gems/SkillGemRedbladeForge",
+      "match": "tree_and_gem",
+      "node": "node:635",
+      "node_cn": "战火历练",
+      "node_name": "Lessons in War",
+      "parent_status": "tree",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Forge of the Molten One",
+      "source": "tree_choice",
+      "variant": "RedbladeForge"
+    },
+    {
+      "aliases": [
+        "雪峰风暴"
+      ],
+      "asc": "Master at Arms",
+      "branch": "Mutewind",
+      "description": "Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. Non-Returning Projectiles that touch the Tempest are copied and Trigger a burst of ice at the end of their flight. Slamming the Tempest Triggers bursts of ice under nearby enemies. Reusing this Skill recalls your weapon.",
+      "effect": "effect:MutewindTempestPlayer",
+      "effect_id": 19993,
+      "game": "Metadata/Items/Gems/SkillGemTempestOfTheMutewind",
+      "gem": "gem:Metadata/Items/Gems/SkillGemMutewindTempest",
+      "match": "tree_and_gem",
+      "node": "node:635",
+      "node_cn": "战火历练",
+      "node_name": "Lessons in War",
+      "parent_status": "tree",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Tempest of the Snowy Peaks",
+      "source": "tree_choice",
+      "variant": "MutewindTempest"
+    },
+    {
+      "aliases": [
+        "怒海导体"
+      ],
+      "asc": "Master at Arms",
+      "branch": "Brinerot",
+      "description": "Charge your weapon and hurl it at the target location, creating an electrified Conduit. Striking the Conduit Triggers Living Conduits to emerge and fire lightning bolts at enemies. Projectiles that pass through the Conduit cause it to Trigger deadly Brinerot Arcs. Reusing this Skill recalls your weapon.",
+      "effect": "effect:BrinerotConduitPlayer",
+      "effect_id": 20051,
+      "game": "Metadata/Items/Gems/SkillGemBrinerotConduit",
+      "gem": "gem:Metadata/Items/Gems/SkillGemBrinerotConduit",
+      "match": "tree_and_gem",
+      "node": "node:635",
+      "node_cn": "战火历练",
+      "node_name": "Lessons in War",
+      "parent_status": "tree",
+      "qualified": false,
+      "rule": "只认该升华的对应选择，同一节点的多个选项不能并用。原码光有分组或父节点，不证明选中。",
+      "skill": "Conduit of the Stormy Seas",
+      "source": "tree_choice",
+      "variant": "BrinerotConduit"
+    }
+  ],
+  "reader": "3ad63023c6a40723bb68b8cb32a0dff25dcf703239cd7fd11fe01ced6fc5d081",
+  "results": {
+    "94_19496_0": {
+      "asc": "Master at Arms",
+      "clean": false,
+      "loaded": [
+        {
+          "count": 6,
+          "on": true,
+          "skill": "Sand of the Dunes",
+          "source": null
+        },
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Blades of the Blackguard",
+          "source": "Tree:30726"
+        }
+      ],
+      "option": "Blackguard Training",
+      "override": 19496,
+      "sha": "101cb894bf6730f5cb7f2b4fc4eb87fe4b210bf692ab1195df47b5432d59df46",
+      "text": "other_branch"
+    },
+    "94_19496_1": {
+      "asc": "Master at Arms",
+      "clean": true,
+      "loaded": [
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Blades of the Blackguard",
+          "source": "Tree:30726"
+        }
+      ],
+      "option": "Blackguard Training",
+      "override": 19496,
+      "sha": "371aa452efae4df4239f08433aa0412ad0f0ac7559ac6ab57c62c776a8355fd3",
+      "text": "other_branch"
+    },
+    "94_49529_0": {
+      "asc": "Master at Arms",
+      "clean": false,
+      "loaded": [
+        {
+          "count": 6,
+          "on": true,
+          "skill": "Sand of the Dunes",
+          "source": null
+        },
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Blood of the Arena",
+          "source": "Tree:30726"
+        }
+      ],
+      "option": "Pit Fighter",
+      "override": 49529,
+      "sha": "ce9d69a531f9b9f41436ef4aaf00a4aa63e0d7a8bd1ec7b84a1da6dec6de31b5",
+      "text": "other_branch"
+    },
+    "94_49529_1": {
+      "asc": "Master at Arms",
+      "clean": true,
+      "loaded": [
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Blood of the Arena",
+          "source": "Tree:30726"
+        }
+      ],
+      "option": "Pit Fighter",
+      "override": 49529,
+      "sha": "f30d69e55124333dfb665610f30b06fe62e0dc161b3e3b84eca7b98751cf352d",
+      "text": "other_branch"
+    },
+    "94_52303_0": {
+      "asc": "Master at Arms",
+      "clean": false,
+      "loaded": [
+        {
+          "count": 6,
+          "on": true,
+          "skill": "Sand of the Dunes",
+          "source": "Tree:30726"
+        }
+      ],
+      "option": "Slumborn Cunning",
+      "override": 52303,
+      "sha": "4062335da0353adfe64515b8d597a45d57953eb7bd09ddade9297f59453d7180",
+      "text": "selected_in_xml"
+    },
+    "94_52303_1": {
+      "asc": "Master at Arms",
+      "clean": true,
+      "loaded": [
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Sand of the Dunes",
+          "source": "Tree:30726"
+        }
+      ],
+      "option": "Slumborn Cunning",
+      "override": 52303,
+      "sha": "bd9f55ad13528c64409f2761af2ac2f471995db5618ab1cf8132dc8dfb9dfc20",
+      "text": "selected_in_xml"
+    },
+    "94_None_0": {
+      "asc": "Master at Arms",
+      "clean": false,
+      "loaded": [
+        {
+          "count": 6,
+          "on": true,
+          "skill": "Sand of the Dunes",
+          "source": "Tree:30726"
+        },
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Blades of the Blackguard",
+          "source": "Tree:30726"
+        },
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Blood of the Arena",
+          "source": "Tree:30726"
+        }
+      ],
+      "option": null,
+      "override": null,
+      "sha": "f6e4edb456b629385764d4ede4e29f0f92293884acd4c9f5947f6c0309d0e629",
+      "text": "not_recorded"
+    },
+    "94_None_1": {
+      "asc": "Master at Arms",
+      "clean": true,
+      "loaded": [
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Blades of the Blackguard",
+          "source": "Tree:30726"
+        },
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Blood of the Arena",
+          "source": "Tree:30726"
+        },
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Sand of the Dunes",
+          "source": "Tree:30726"
+        }
+      ],
+      "option": null,
+      "override": null,
+      "sha": "ed9376e7b3067dd9cb66d22b2b7d817ae55fb74603e253fa5ece4dada4e9c59f",
+      "text": "not_recorded"
+    },
+    "95_19496_0": {
+      "asc": "Master at Arms",
+      "clean": false,
+      "loaded": [
+        {
+          "count": 6,
+          "on": true,
+          "skill": "Sand of the Dunes",
+          "source": null
+        },
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Blades of the Blackguard",
+          "source": "Tree:30726"
+        }
+      ],
+      "option": "Blackguard Training",
+      "override": 19496,
+      "sha": "1702799c20bd673fd9ae321c058a3d71b8eae937f626ba3a04eb3040aeaf0f0c",
+      "text": "other_branch"
+    },
+    "95_19496_1": {
+      "asc": "Master at Arms",
+      "clean": true,
+      "loaded": [
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Blades of the Blackguard",
+          "source": "Tree:30726"
+        }
+      ],
+      "option": "Blackguard Training",
+      "override": 19496,
+      "sha": "573ecd183bcff02b3f5b2d486655fc5ef1ca6b451ca2d528acb1e7541b6117fe",
+      "text": "other_branch"
+    },
+    "95_49529_0": {
+      "asc": "Master at Arms",
+      "clean": false,
+      "loaded": [
+        {
+          "count": 6,
+          "on": true,
+          "skill": "Sand of the Dunes",
+          "source": null
+        },
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Blood of the Arena",
+          "source": "Tree:30726"
+        }
+      ],
+      "option": "Pit Fighter",
+      "override": 49529,
+      "sha": "fdbdbdf00aa9d42bc68998f783f353dd67501769a4fe6e5f46f99515b9fe02a4",
+      "text": "other_branch"
+    },
+    "95_49529_1": {
+      "asc": "Master at Arms",
+      "clean": true,
+      "loaded": [
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Blood of the Arena",
+          "source": "Tree:30726"
+        }
+      ],
+      "option": "Pit Fighter",
+      "override": 49529,
+      "sha": "438c2d7b15c60975e4e92d9ac1aac062490b1107ab0583ecd69d2236d58aba79",
+      "text": "other_branch"
+    },
+    "95_52303_0": {
+      "asc": "Master at Arms",
+      "clean": false,
+      "loaded": [
+        {
+          "count": 6,
+          "on": true,
+          "skill": "Sand of the Dunes",
+          "source": "Tree:30726"
+        }
+      ],
+      "option": "Slumborn Cunning",
+      "override": 52303,
+      "sha": "498d2ce39ed2afa4ab25dff4be59581ca5f7bf444cb9a0dd9af501ae852fa860",
+      "text": "selected_in_xml"
+    },
+    "95_52303_1": {
+      "asc": "Master at Arms",
+      "clean": true,
+      "loaded": [
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Sand of the Dunes",
+          "source": "Tree:30726"
+        }
+      ],
+      "option": "Slumborn Cunning",
+      "override": 52303,
+      "sha": "b66740c42abfe0c9da86888a78d0ae0ba2da95985a2fb748376721462eeb01e2",
+      "text": "selected_in_xml"
+    },
+    "95_None_0": {
+      "asc": "Master at Arms",
+      "clean": false,
+      "loaded": [
+        {
+          "count": 6,
+          "on": true,
+          "skill": "Sand of the Dunes",
+          "source": "Tree:30726"
+        },
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Blades of the Blackguard",
+          "source": "Tree:30726"
+        },
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Blood of the Arena",
+          "source": "Tree:30726"
+        }
+      ],
+      "option": null,
+      "override": null,
+      "sha": "b33f44a0239f7ba6dbd20c4d8da7846c30585cdda470ee2ad6f373948e107a29",
+      "text": "not_recorded"
+    },
+    "95_None_1": {
+      "asc": "Master at Arms",
+      "clean": true,
+      "loaded": [
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Blades of the Blackguard",
+          "source": "Tree:30726"
+        },
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Blood of the Arena",
+          "source": "Tree:30726"
+        },
+        {
+          "count": 1,
+          "on": true,
+          "skill": "Sand of the Dunes",
+          "source": "Tree:30726"
+        }
+      ],
+      "option": null,
+      "override": null,
+      "sha": "11d46a50cf11a774bdbe69480f3a893390535b9f8f49146e9bf0b3a77eea06bd",
+      "text": "not_recorded"
+    }
+  },
+  "reverse_equal": true,
+  "scope": "104d87c68683f87be74f82176e337c710a012a72cb49a37c33cd6ee36ed7bca9",
+  "script": "3cdcf3741e7ea1c00a42c350af01f68492556f04832a35acc83eca783c8a448f",
+  "tests": 16
+}

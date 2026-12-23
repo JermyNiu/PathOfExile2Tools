@@ -1,0 +1,150 @@
+{
+  "checked": "2026-12-22T09:18:54+08:00",
+  "realm": "international-pc",
+  "league": "Conquerors of Wraeclast",
+  "patch": "1.0.0c Hotfix 5",
+  "official": "https://pathofexile2.com/community/patch-notes",
+  "method": "读取 GGG 渲染后的公开补丁目录、最新帖正文和前一帖。按官方链接逐项对照上轮清单。评论不入规则。",
+  "posts": [
+    {
+      "id": 683,
+      "title": "1.0.0",
+      "url": "https://pathofexile2.com/community/post/683"
+    },
+    {
+      "id": 1956,
+      "title": "1.0.0 Hotfix",
+      "url": "https://pathofexile2.com/community/post/1956"
+    },
+    {
+      "id": 2301,
+      "title": "1.0.0 Hotfix 2",
+      "url": "https://pathofexile2.com/community/post/2301"
+    },
+    {
+      "id": 2591,
+      "title": "1.0.0 Hotfix 3",
+      "url": "https://pathofexile2.com/community/post/2591"
+    },
+    {
+      "id": 2895,
+      "title": "1.0.0 Hotfix 4",
+      "url": "https://pathofexile2.com/community/post/2895"
+    },
+    {
+      "id": 2941,
+      "title": "1.0.0 Hotfix 5",
+      "url": "https://pathofexile2.com/community/post/2941"
+    },
+    {
+      "id": 4349,
+      "title": "1.0.0 Hotfix 6",
+      "url": "https://pathofexile2.com/community/post/4349"
+    },
+    {
+      "id": 4505,
+      "title": "1.0.0 Hotfix 7",
+      "url": "https://pathofexile2.com/community/post/4505"
+    },
+    {
+      "id": 6360,
+      "title": "1.0.0 Hotfix 8",
+      "url": "https://pathofexile2.com/community/post/6360"
+    },
+    {
+      "id": 7232,
+      "title": "1.0.0 Hotfix 9",
+      "url": "https://pathofexile2.com/community/post/7232"
+    },
+    {
+      "id": 8442,
+      "title": "1.0.0b",
+      "url": "https://pathofexile2.com/community/post/8442"
+    },
+    {
+      "id": 8957,
+      "title": "1.0.0b Hotfix",
+      "url": "https://pathofexile2.com/community/post/8957"
+    },
+    {
+      "id": 9380,
+      "title": "1.0.0b Hotfix 2",
+      "url": "https://pathofexile2.com/community/post/9380"
+    },
+    {
+      "id": 10735,
+      "title": "1.0.0b Hotfix 3",
+      "url": "https://pathofexile2.com/community/post/10735"
+    },
+    {
+      "id": 12865,
+      "title": "1.0.0c",
+      "url": "https://pathofexile2.com/community/post/12865"
+    },
+    {
+      "id": 13080,
+      "title": "1.0.0c Hotfix",
+      "url": "https://pathofexile2.com/community/post/13080"
+    },
+    {
+      "id": 13417,
+      "title": "1.0.0c Hotfix 2",
+      "url": "https://pathofexile2.com/community/post/13417"
+    },
+    {
+      "id": 13854,
+      "title": "1.0.0c Hotfix 3",
+      "url": "https://pathofexile2.com/community/post/13854"
+    },
+    {
+      "id": 15301,
+      "title": "1.0.0c Hotfix 4",
+      "url": "https://pathofexile2.com/community/post/15301"
+    },
+    {
+      "id": 15409,
+      "title": "1.0.0c Hotfix 5",
+      "url": "https://pathofexile2.com/community/post/15409"
+    }
+  ],
+  "added": [],
+  "latest": 15409,
+  "summary": "自 12 月 21 日的复查以来，未见更新的公告。最近一次热修改了堡垒首领再出现条件和终局敌军军力下限。",
+  "details": [
+    {
+      "id": 15409,
+      "title": "1.0.0c Hotfix 5",
+      "author": "Alexander_GGG",
+      "items": [
+        "受 Civil Contentment 影响的入侵堡垒首领，在玩家打地图首领死亡后不再重生。",
+        "终局敌军军力下限为 1800。"
+      ]
+    },
+    {
+      "id": 15301,
+      "title": "1.0.0c Hotfix 4",
+      "items": [
+        "血色摇篮每秒最多使用一次，物品说明可能滞后。",
+        "旋风斩会受冰缓地面影响。",
+        "第六章最终首领阶段间药剂充能修复，不能推成所有巅峰王持续回药。"
+      ]
+    }
+  ],
+  "scope": {
+    "league": "Conquerors of Wraeclast",
+    "patch": "1.0.0c Hotfix 5",
+    "pob": "4ca8cb203a5220c38c9be970bf7124c62391b790",
+    "realm": "international-pc",
+    "tree": "1_0"
+  },
+  "previous": "第二十二阶段/证据/公告复核.json",
+  "model": {
+    "source": "https://api.github.com/repos/PathOfBuildingCommunity/PathOfBuilding-PoE2/commits/dev",
+    "previous": "4ca8cb203a5220c38c9be970bf7124c62391b790",
+    "sha": "4ca8cb203a5220c38c9be970bf7124c62391b790",
+    "checked": "2026-12-22T09:17:55.659560+08:00",
+    "authored": "2026-12-20T23:17:44Z",
+    "summary": "Fix importing item-triggered skills with socketed supports (#2979)",
+    "delta": []
+  }
+}

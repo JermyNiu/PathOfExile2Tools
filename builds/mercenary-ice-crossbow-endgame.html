@@ -91,9 +91,10 @@
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><strong>流放之路 2 · 战术家冰喷</strong><a href="http://niou126.cn/">返回首页</a></div></header>
+<header class="top"><div class="wrap"><strong>流放之路 2 · 战术家冰喷</strong><a href="index.html#home/ICE-CN">返回冰喷路线</a></div></header>
 <main class="wrap">
   <nav class="tabs" aria-label="攻略页签">
+    <a class="tab" href="index.html">BD 库</a>
     <a class="tab" href="mercenary-ice-crossbow.html">开荒</a>
     <a class="tab" href="#top" aria-current="page">异界进阶</a>
   </nav>
@@ -314,7 +315,10 @@
   const weaponSet = document.getElementById('weapon-set');
   const showAll = document.getElementById('show-all');
   const treeUrl = 'mercenary-ice-crossbow-tree-b33e0dba6d32.html';
-  let level = 59;
+  // A copied level link must open the matching tree, including both weapon sets at 92.
+  const levels = [59, 80, 92];
+  const requestedLevel = Number(new URLSearchParams(location.search).get('level'));
+  let level = levels.includes(requestedLevel) ? requestedLevel : 59;
   let ready = false;
   let loading = false;
   let focusNode = null;
@@ -435,8 +439,13 @@
     }
   });
   for (const button of document.querySelectorAll('[data-tree-level]')) {
+    button.setAttribute('aria-pressed', String(Number(button.dataset.treeLevel) === level));
     button.addEventListener('click', () => {
       level = Number(button.dataset.treeLevel);
+      const target = new URL(location.href);
+      target.searchParams.set('level', String(level));
+      target.hash = 'talents';
+      history.replaceState(null, '', target);
       for (const option of document.querySelectorAll('[data-tree-level]')) option.setAttribute('aria-pressed', String(option === button));
       updateStage();
       mountTree();
