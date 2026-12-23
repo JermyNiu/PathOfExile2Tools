@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="打开奥格姆之影或运输船，在浏览器里开始一场冒险。">
+  <link rel="icon" href="data:,">
+  <title>小游戏 · POE2 Tools</title>
+  <style>
+    :root { color-scheme: dark; --bg: #0f172a; --panel: #111827; --text: #e5e7eb; --muted: #9ca3af; --line: #334155; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    a:focus-visible { outline: 2px solid #7dd3fc; outline-offset: 4px; }
+    .shell { width: min(1160px, calc(100% - 32px)); margin: 0 auto; padding: 44px 0 36px; }
+    .intro { margin-bottom: 28px; }
+    .eyebrow { margin: 0 0 12px; color: #7dd3fc; font-size: 12px; letter-spacing: .16em; }
+    h2 { margin: 0 0 12px; font-size: clamp(26px, 4vw, 36px); }
+    p { line-height: 1.7; }
+    .intro > p:last-child, .note { color: var(--muted); font-size: 14px; }
+    .games { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    .game { overflow: hidden; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); display: flex; flex-direction: column; }
+    .art { height: 210px; position: relative; overflow: hidden; display: grid; place-items: center; border-bottom: 1px solid var(--line); }
+    .art svg { width: 100%; height: 100%; }
+    .art-label { position: absolute; left: 22px; bottom: 17px; font: 11px ui-monospace, monospace; letter-spacing: .2em; color: #cbd5e1; }
+    .copy { padding: 24px; display: flex; flex-direction: column; flex: 1; }
+    .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 14px; }
+    .tag { padding: 4px 9px; border: 1px solid var(--line); border-radius: 999px; font-size: 12px; color: #cbd5e1; }
+    h3 { font-size: 24px; margin: 0; }
+    .description { color: #b8c2d2; font-size: 14px; margin: 12px 0 16px; }
+    .controls { color: var(--muted); font-size: 12px; margin: 0 0 24px; }
+    .launch { display: flex; justify-content: space-between; align-items: center; gap: 12px; min-height: 46px; padding: 12px 16px; margin-top: auto; border: 1px solid #0284c7; border-radius: 6px; background: #075985; font-size: 14px; font-weight: 600; }
+    .launch:hover { background: #0369a1; }
+    .note { margin: 24px 0 0; }
+    @media (max-width: 700px) { .games { grid-template-columns: 1fr; } .shell { padding-top: 28px; } .art { height: 180px; } .copy { padding: 20px; } }
+  </style>
+</head>
+<body>
+  <header><a href="../index.html">POE2 Tools · 返回首页</a></header>
+  <script src="../assets/site-header.js?v=20261218-filter-c2cb4ecbe740" data-root=".." data-active="games" data-title="POE2 Tools"></script>
+  <main class="shell">
+    <section class="intro" aria-labelledby="games-title">
+      <p class="eyebrow">PLAY / 小游戏</p>
+      <h2 id="games-title">换个世界，玩一会儿。</h2>
+      <p>选择一款游戏，在新标签页直接开始。</p>
+    </section>
+    <div class="games">
+      <article class="game">
+        <div class="art" aria-hidden="true" style="background:linear-gradient(transparent 65%,#071724cc),url('tidefall/cover.jpg') center 39% / cover">
+          <span class="art-label">TIDEFALL / COASTAL RIDE</span>
+        </div>
+        <div class="copy">
+          <div class="tags"><span class="tag">3D 骑行</span><span class="tag">自由漫游</span><span class="tag">单人</span></div>
+          <h3>潮隐 · 逐风</h3>
+          <p class="description">陪鹈鹕骑车穿过枫林，或策马奔向海岸。沿途收集 12 枚风铃，冲过赤枫渡的旗门。也可以选择自由骑行，慢慢看海。</p>
+          <p class="controls">WASD 骑行 · 空格冲刺 · E 换装 · C 切换视角</p>
+          <a class="launch" href="tidefall/index.html" target="_blank" rel="noopener noreferrer" aria-label="打开潮隐（新标签页）">打开潮隐 <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="game">
+        <div class="art" aria-hidden="true" style="background:linear-gradient(transparent 65%,#071724cc),url('whalesong/breach.jpg') center 36% / cover">
+          <span class="art-label">WHALESONG / NORTH ATLANTIC</span>
+        </div>
+        <div class="copy">
+          <div class="tags"><span class="tag">3D 观鲸</span><span class="tag">自由驾驶</span><span class="tag">单人</span></div>
+          <h3>鲸迹 · 北大西洋</h3>
+          <p class="description">驾驶观测船跟随声呐上的金点，近距离看座头鲸跃出海面。保持默认航向和速度，约 52 秒就能看到跃水。</p>
+          <p class="controls">空格启航 · WASD 驾驶 · 鼠标拖动环视 · F 追踪视角</p>
+          <a class="launch" href="whalesong/index.html" target="_blank" rel="noopener noreferrer" aria-label="打开鲸迹（新标签页）">打开鲸迹 <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="game">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 600 240" preserveAspectRatio="xMidYMid slice">
+            <defs><linearGradient id="forest" x2="0" y2="1"><stop stop-color="#243539"/><stop offset="1" stop-color="#101c26"/></linearGradient></defs>
+            <path fill="url(#forest)" d="M0 0h600v240H0z"/>
+            <circle cx="305" cy="75" r="47" fill="#b6a779" opacity=".22"/>
+            <path d="M0 188 103 125 206 181 306 128 432 175 540 121 600 167V240H0Z" fill="#1b3035"/>
+            <g fill="#0d1b23"><path d="m67 25-52 143h104Zm73 26-48 151h103Zm342-31-57 179h109Zm81 29-50 153h101Z"/><path d="M62 118h10v122H62Z"/><path d="M135 140h11v100h-11Zm341-8h11v108h-11Z"/></g>
+            <path d="m299 107-34 84h72l-23-63-7-21Z" fill="#111722" stroke="#a48c57" stroke-width="2"/>
+            <path d="m282 183-8 57m39-57 13 57m-9-99 29 35m-5-41-3 73" fill="none" stroke="#b49c68" stroke-width="3"/>
+          </svg>
+          <span class="art-label">ACT I / OGHAM</span>
+        </div>
+        <div class="copy">
+          <div class="tags"><span class="tag">3D 冒险</span><span class="tag">单人</span><span class="tag">地图工坊</span></div>
+          <h3>奥格姆之影</h3>
+          <p class="description">选择六种职业之一，探索第一章，挑战首领、收集装备与搭配技能，也可以进入工坊创造自己的地图。</p>
+          <p class="controls">WASD 移动 · 鼠标瞄准 · 空格翻滚 · 支持触屏</p>
+          <a class="launch" href="ogham-exile/index.html" target="_blank" rel="noopener noreferrer" aria-label="打开奥格姆之影（新标签页）">打开奥格姆之影 <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="game">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 600 240" preserveAspectRatio="xMidYMid slice">
+            <defs><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#28434a"/><stop offset="1" stop-color="#101e2b"/></linearGradient></defs>
+            <path fill="url(#sea)" d="M0 0h600v240H0z"/>
+            <path d="M0 145h600v95H0Z" fill="#172f3a"/><path d="m70 170 79 49h318l70-49Z" fill="#0d1c27" stroke="#789299"/>
+            <path d="M91 159h420v15H91Z" fill="#8b8970"/>
+            <path d="M143 104h133v55H143Z" fill="#456e7b" stroke="#94b4b6"/><path d="M289 105h148v54H289Z" fill="#a8874f" stroke="#d0b57e"/>
+            <path d="M178 50h135v52H178Z" fill="#8b5d49" stroke="#c38e70"/>
+            <path d="M160 110v42m22-42v42m22-42v42m22-42v42m22-42v42m61-40v39m25-39v39m25-39v39m25-39v39m25-39v39M196 57v38m24-38v38m24-38v38m24-38v38m24-38v38" stroke="#091923" opacity=".4" stroke-width="3"/>
+            <path d="M450 61v97m-16-73h41m-25-23 26 24" fill="none" stroke="#b8c4bc" stroke-width="3"/>
+          </svg>
+          <span class="art-label">FIRELINE / TRANSPORT SHIP</span>
+        </div>
+        <div class="copy">
+          <div class="tags"><span class="tag">第一人称射击</span><span class="tag">4v4 AI 对战</span><span class="tag">单人</span></div>
+          <h3>运输船</h3>
+          <p class="description">登上运输船甲板，与 AI 队友并肩作战。切换步枪与手枪，在集装箱之间寻找掩护，率先拿下 40 次击杀。</p>
+          <p class="controls">WASD 移动 · 鼠标射击 · R 换弹 · Esc 暂停</p>
+          <a class="launch" href="transport-ship/index.html" target="_blank" rel="noopener noreferrer" aria-label="打开运输船（新标签页）">打开运输船 <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="game">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 600 240" preserveAspectRatio="xMidYMid slice">
+            <path fill="#554839" d="M0 0h600v240H0z"/>
+            <circle cx="440" cy="64" r="34" fill="#d9ae68"/>
+            <path d="M0 150 80 95 160 160 250 105 340 155 460 115 600 165V240H0Z" fill="#8a7050"/>
+            <path d="M0 196 145 167 280 197 420 171 600 193V240H0Z" fill="#b09262"/>
+            <path d="M103 107h105v80H103Zm115 28h79v57h-79Zm137-30h71v77h-71Z" fill="#c6ab78" stroke="#534536" stroke-width="3"/>
+            <path d="M125 126h22v25h-22Zm42 0h22v25h-22Zm81 28h22v38h-22Zm125-30h33v58h-33Z" fill="#514739"/>
+            <path d="M88 105h130m125-2h95" stroke="#dfc799" stroke-width="7"/>
+          </svg>
+          <span class="art-label">DESERT STRIKE / SOLO</span>
+        </div>
+        <div class="copy">
+          <div class="tags"><span class="tag">第一人称射击</span><span class="tag">单人 AI 对战</span><span class="tag">三种模式</span></div>
+          <h3>沙漠突袭</h3>
+          <p class="description">坚守阵地迎战敌潮，搜刮物资并撤离，或空降荒漠挑战吃鸡战场。经典波次、搜打撤与单人吃鸡，任选一种开始。</p>
+          <p class="controls">WASD 移动 · 鼠标射击 · R 换弹 · E 拾取 · 建议电脑游玩</p>
+          <a class="launch" href="cf-desert-strike/index.html" target="_blank" rel="noopener noreferrer" aria-label="打开沙漠突袭（新标签页）">打开沙漠突袭 <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="game">
+        <div class="art" aria-hidden="true">
+          <svg viewBox="0 0 600 240" preserveAspectRatio="xMidYMid slice">
+            <path fill="#243239" d="M0 0h600v240H0z"/>
+            <circle cx="457" cy="65" r="36" fill="#b99157" opacity=".75"/>
+            <path d="M0 169 95 118 190 166 300 110 435 173 520 125 600 163V240H0Z" fill="#374447"/>
+            <path d="M0 213h600v27H0z" fill="#172327"/>
+            <g fill="#1b262d" stroke="#778080" stroke-width="3">
+              <path d="M91 169h412v34H91zM120 106h103v63H120zM239 76h111v93H239zM366 116h108v53H366z"/>
+              <path d="M237 76V62h22v14h25V62h22v14h25V62h21v14"/>
+              <circle cx="134" cy="207" r="18"/><circle cx="222" cy="207" r="18"/><circle cx="371" cy="207" r="18"/><circle cx="462" cy="207" r="18"/>
+            </g>
+            <path d="M143 124h20v23h-20zm39 0h20v23h-20zm80-26h23v27h-23zm43 0h23v27h-23zm82 36h22v20h-22zm39 0h22v20h-22z" fill="#d7b472"/>
+          </svg>
+          <span class="art-label">LAST HAVEN / THE WANDERING CITADEL</span>
+        </div>
+        <div class="copy">
+          <div class="tags"><span class="tag">生存经营</span><span class="tag">移动城堡</span><span class="tag">单人</span></div>
+          <h3>最后避难所 · 流亡城堡</h3>
+          <p class="description">让荒原中的灯火继续亮着。白昼分配人员、收集资源与扩建城堡，夜晚守住防线，带领幸存者继续远征。</p>
+          <p class="controls">鼠标点击操作 · 白昼经营 / 夜晚防守 · 建议电脑游玩</p>
+          <a class="launch" href="wandering-citadel/index.html" target="_blank" rel="noopener noreferrer" aria-label="打开流亡城堡（新标签页）">打开流亡城堡 <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </div>
+    <p class="note">建议使用支持 WebGL 的新版浏览器。存档和设置保存在当前浏览器中。</p>
+  </main>
+  <script src="../assets/site-footer.js"></script>
+</body>
+</html>

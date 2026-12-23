@@ -1,0 +1,42 @@
+{
+  "id": "v1.0",
+  "label": "1.0",
+  "versionId": "v1.0",
+  "updatedAt": "2026-12-11",
+  "tree": {
+    "poe2dbVersion": "1.0",
+    "viewer": "tree/planner.html",
+    "nodeCount": 5593,
+    "raw": {
+      "version": "1.0",
+      "en": "tree/raw/data_us.json",
+      "zhCN": "tree/raw/data_cn.json"
+    },
+    "sources": {
+      "en": "https://poe2db.tw/data/passive-skill-tree/1.0/data_us.json?23",
+      "zhCN": "中文版离线天赋盘",
+      "official": "https://github.com/grindinggear/poe2-skilltree-export/releases/tag/1.0.0"
+    },
+    "routes": []
+  },
+  "skills": {
+    "catalog": "skills/catalog-poe2db-1.0-verified.json",
+    "schema": "skills/schema-v1.md",
+    "coverage": "verified-subset"
+  },
+  "builds": [],
+  "buildCandidates": "builds/candidates.json",
+  "modules": {
+    "passiveTree": "已接入 1.0 中文天赋树",
+    "skillCatalog": "已核验 2 个 1.0 技能宝石",
+    "gearCrafting": "1.0 底子和词缀待接入",
+    "market": "1.0 市场数据待接入"
+  },
+  "standaloneGuides": [
+    {
+      "id": "mercenary-ice-crossbow",
+      "title": "佣兵冰弩开荒 BD",
+      "guide": "../../../builds/mercenary-ice-crossbow.html"
+    }
+  ]
+}

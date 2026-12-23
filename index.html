@@ -291,6 +291,7 @@
       <a class="nav-link" href="tools/value-curve.html">价值曲线</a>
       <a class="nav-link" href="tools/gem-flip.html">技能倒卖</a>
       <a class="nav-link" href="tools/ninja-import.html">忍者网配置解析</a>
+      <a class="nav-link" href="games/index.html">小游戏</a>
     </nav>
   </div>
   <div class="top-controls">
@@ -302,7 +303,7 @@
     <a class="btn" href="tools/data-update.html">数据更新</a>
   </div>
 </header>
-<script src="assets/site-header.js" data-root="." data-active="home" data-title="POE2 Tools"></script>
+<script src="assets/site-header.js?v=20261218-filter-c2cb4ecbe740" data-root="." data-active="home" data-title="POE2 Tools"></script>
 
 <main class="shell">
   <section class="hero">
@@ -312,7 +313,7 @@
         <tbody>
           <tr><th>赛季</th><td id="versionSeason">读取中...</td></tr>
           <tr><th>编年史天赋</th><td><code id="versionTree">读取中...</code></td></tr>
-          <tr><th>天赋 SVG</th><td><code id="versionSvg">读取中...</code></td></tr>
+          <tr><th>天赋盘</th><td><code id="versionSvg">读取中...</code></td></tr>
           <tr><th>版本数据</th><td><code id="versionRoot">读取中...</code></td></tr>
           <tr><th>已接入 BD</th><td id="versionBuildCount">读取中...</td></tr>
           <tr><th>路线质量</th><td id="versionRouteQuality">读取中...</td></tr>
@@ -321,6 +322,8 @@
       </table>
       <p class="muted">后续版本更新时，新增版本记录，不覆盖旧版本；历史 BD 仍能按当时版本打开。</p>
       <div class="cta-row">
+        <a class="btn" href="tools/passive-tree.html">1.0 天赋树</a>
+        <a class="btn" href="tools/skill-catalog.html">1.0 技能宝石</a>
         <a class="btn" href="tools/version-history.html">查看版本历史</a>
         <a class="btn" href="tools/route-review.html">路线复核工作台</a>
         <a class="btn" href="tools/gear-crafting.html">装备制作模拟器</a>
@@ -764,8 +767,9 @@
 
   async function renderHomeNinjaSummary(version, seq) {
     try {
-      const [manifest, schemaText, analysisExample, rawPobXmlExample] = await Promise.all([
-        window.POE2Versions.readJson(`${version.dataRoot}/manifest.json`),
+      const manifest = await window.POE2Versions.readJson(`${version.dataRoot}/manifest.json`);
+      if (!manifest.ninja) return;
+      const [schemaText, analysisExample, rawPobXmlExample] = await Promise.all([
         fetch(`${version.dataRoot}/ninja/schema-v1.md`, { cache: 'no-store' }).then((response) => {
           if (!response.ok) throw new Error(`ninja schema ${response.status}`);
           return response.text();
@@ -1378,7 +1382,9 @@
     document.body.dataset.homeReady = 'false';
     document.getElementById('versionSeason').textContent = version.season;
     document.getElementById('versionTree').textContent = version.poe2dbPassiveTreeVersion;
-    document.getElementById('versionSvg').textContent = `pobb.in/assets/${version.pobbTreeSvgVersion}.svg`;
+    document.getElementById('versionSvg').textContent = version.pobbTreeSvgVersion
+      ? `pobb.in/assets/${version.pobbTreeSvgVersion}.svg`
+      : '1.0 中文交互天赋盘';
     document.getElementById('versionRoot').textContent = version.dataRoot;
     document.getElementById('versionBuildCount').textContent = `${version.buildCount || version.builds?.length || 0} 个`;
     Promise.allSettled([

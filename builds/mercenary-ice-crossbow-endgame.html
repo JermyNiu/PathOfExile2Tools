@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="CimpianCullan 战术家冰喷的 62 级异界路线、天赋、技能和装备词缀。">
+<title>战术家冰喷异界进阶 · CimpianCullan</title>
+<style>
+  :root { --bg:#0b1218; --card:#15222c; --deep:#101b23; --line:#304550; --text:#eaf2f6; --muted:#bbccd4; --ice:#a6eeeb; --amber:#ffd392; }
+  * { box-sizing:border-box; }
+  body { margin:0; color:var(--text); background:linear-gradient(156deg,#152931 0, var(--bg) 500px); font:1rem/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif; }
+  a { color:var(--ice); text-underline-offset:.2em; }
+  p, h1, h2, h3, ul, ol { margin:0; }
+  h1 { font-size:clamp(1.85rem,5vw,3rem); line-height:1.16; }
+  h2 { font-size:1.4rem; line-height:1.3; }
+  h3 { font-size:1.04rem; }
+  button, select { font:inherit; }
+  button, select, .tab { background:var(--deep); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:7px 12px; min-height:44px; }
+  button { cursor:pointer; }
+  button:hover, .tab:hover { border-color:var(--ice); }
+  :focus-visible { outline:2px solid var(--ice); outline-offset:3px; }
+  .wrap { width:min(1180px,calc(100% - 48px)); margin:auto; }
+  .top { border-bottom:1px solid var(--line); }
+  .top .wrap { display:flex; align-items:center; justify-content:space-between; min-height:54px; gap:16px; }
+  .tabs, .jump, .tree-controls { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  .tabs { margin:18px 0 12px; }
+  .tab { text-decoration:none; display:inline-flex; align-items:center; }
+  .tab[aria-current], button[aria-pressed="true"] { color:var(--ice); background:#20383d; border-color:#57858b; font-weight:660; }
+  .hero, .panel { border:1px solid var(--line); border-radius:16px; background:var(--card); padding:clamp(13px,3vw,26px); }
+  .hero { background:linear-gradient(120deg,#192d36,#172630 66%,#18414a); }
+  .hero > p { margin-top:9px; max-width:70ch; }
+  .notes { color:var(--muted); font-size:.92rem; }
+  .jump { margin:12px 0 0; }
+  .jump a { padding:6px 9px; min-height:38px; }
+  .metrics, .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:9px; }
+  .metrics { margin-top:16px; }
+  .metric, .card { background:var(--deep); border:1px solid var(--line); border-radius:10px; padding:11px 13px; }
+  .metric strong { display:block; color:var(--ice); font-size:1.35rem; line-height:1.25; }
+  .panel { margin-top:14px; scroll-margin-top:10px; }
+  .panel > * + *, .card > * + *, .gear-details > * + * { margin-top:8px; }
+  .panel li + li, .card li + li { margin-top:4px; }
+  .panel ol, .panel ul { padding-left:1.45em; }
+  .callout { color:var(--amber); background:#29251f; border:1px solid #584937; border-radius:9px; padding:9px 12px; }
+  .tree-layout { display:grid; grid-template-columns:minmax(0,2.3fr) minmax(200px,1fr); gap:12px; align-items:start; }
+  .tree-view { min-width:0; }
+  .tree-view iframe { display:block; width:100%; height:clamp(360px,62vh,580px); border:1px solid var(--line); border-radius:10px; background:#0d0c0b; }
+  .tree-view p { margin-top:5px; }
+  .tree-order { max-height:clamp(360px,62vh,580px); overflow:auto; background:var(--deep); border:1px solid var(--line); border-radius:10px; padding:10px; }
+  .tree-order ol { padding-left:1.9em; }
+  .tree-order button { width:100%; text-align:left; font-size:.88rem; min-height:36px; padding:3px 6px; }
+  .tree-order button[aria-current] { border-color:var(--ice); color:var(--ice); }
+  .tree-attr { color:var(--amber); }
+  .tree-controls { margin-block:10px; }
+  .tree-controls label { color:var(--muted); }
+  .table-wrap { overflow:auto; border:1px solid var(--line); border-radius:10px; }
+  table { width:100%; border-collapse:collapse; text-align:left; }
+  th, td { padding:9px 10px; vertical-align:top; border-bottom:1px solid var(--line); }
+  th { background:#1b2e38; }
+  tr:last-child td { border-bottom:0; }
+  td small { display:block; color:var(--muted); }
+  .skill-name { color:var(--ice); white-space:nowrap; }
+  .gear-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .item-title span { color:var(--muted); font-size:.86rem; font-weight:450; }
+  .gear-details summary { cursor:pointer; color:var(--ice); min-height:32px; }
+  .gear-details summary:hover { text-decoration:underline; }
+  .source-links { display:flex; flex-wrap:wrap; gap:6px 15px; }
+  footer { padding:20px 0; margin-top:16px; border-top:1px solid var(--line); text-align:center; font-size:.84rem; }
+  [hidden] { display:none!important; }
+  @media (max-width:720px) {
+    .wrap { width:calc(100% - 22px); }
+    .tree-layout { grid-template-columns:1fr; }
+    .tree-view iframe { height:clamp(260px,48svh,420px); }
+    .tree-order { max-height:330px; }
+    .tree-order button { min-height:44px; }
+    .gear-grid, .jewel-grid { grid-template-columns:1fr; }
+    th, td { padding:7px; font-size:.86rem; }
+    .skill-name { white-space:normal; }
+  }
+  @media (max-width:440px) {
+    .metrics { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .metrics .metric:last-child { grid-column:1/-1; }
+    .jump { gap:3px 6px; }
+    .skill-table thead { display:none; }
+    .skill-table tbody, .skill-table tr, .skill-table td { display:block; width:100%; }
+    .skill-table tr { border-bottom:1px solid var(--line); }
+    .skill-table td { border:0; }
+    .skill-table td[data-label]::before { content:attr(data-label); display:block; color:var(--muted); font-size:.8rem; }
+    .skill-table td:first-child { font-size:1rem; padding-top:12px; }
+  }
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><strong>流放之路 2 · 战术家冰喷</strong><a href="http://niou126.cn/">返回首页</a></div></header>
+<main class="wrap">
+  <nav class="tabs" aria-label="攻略页签">
+    <a class="tab" href="mercenary-ice-crossbow.html">开荒</a>
+    <a class="tab" href="#top" aria-current="page">异界进阶</a>
+  </nav>
+
+  <section class="hero" id="top" aria-labelledby="page-title">
+    <h1 id="page-title">62 级冰喷怎么进异界</h1>
+    <p>CimpianCullan · 战术家。对照开服 59 级、80 级和 92 级存档。</p>
+    <div class="metrics" aria-label="92 级公开角色的面板示例">
+      <div class="metric"><strong>约 2.3 万</strong>碎裂弹药 · 榜单面板 DPS</div>
+      <div class="metric"><strong>约 1.2 万</strong>永冻弩箭 · 榜单面板 DPS</div>
+      <div class="metric"><strong>24 级</strong>碎裂弹药有效等级 · 基础 19＋武器 3＋项链 2</div>
+    </div>
+    <p class="notes">榜单的普通弩射击另显示约 8 万。碎裂消耗冻结的连炸、首领抗性和循环空档都会影响实战。本页采用公开角色快照，首领击杀时间仍待实战核实。</p>
+  </section>
+
+  <nav class="jump" aria-label="异界攻略目录">
+    <a href="#level62">62 级先做什么</a><a href="#talents">天赋和升华</a><a href="#gems">技能与辅助</a><a href="#gear">装备与符文孔</a><a href="#jewels">珠宝</a>
+  </nav>
+
+  <section class="panel" id="level62" aria-labelledby="level62-title">
+    <h2 id="level62-title">62 级照 59 级档起步</h2>
+    <p><strong>已是战术家，有 78 普通点、4 升华点，就可以照 59 级档。</strong> 62 级有 61 个升级点，至少再领 17 个普通剧情点。以游戏里已用和未用点数的合计为准。</p>
+    <p class="notes">我们的「初进异界」规划是 83 点。两个方案共有 29 点；若原图已点满，完整切到 59 级档要退 54 点、补 49 点。点数或金币紧时，先用下面的技能和武器调整打王。</p>
+    <ol>
+      <li><strong>先配打王连线。</strong> 永冻弩箭接霜咬 II、元素军械 II；碎裂弹药接范围集中、元素军械 II。多出来的孔再按技能表加。</li>
+      <li><strong>冻结前挂印记。</strong> 自己现用的寒霜爆可以留，只要说明里的降抗等级上限盖得住当前图。冰冻印记 → 永冻弩箭 → 首领冻住立刻切碎裂。传奇首领的一轮冻结默认可被消耗 3 次。冰消失就切回永冻，测一整轮掉多少血。</li>
+      <li><strong>先换一把好战弩。</strong> 59 级存档用穿刺战弩，80 级用机巧战弩，92 级才用他的 72 级雕饰战弩。预算先给高物理点伤和物理伤害提高，剩下看冰霜点伤、投射物等级。</li>
+      <li><strong>再重配天赋。</strong> 下面把 59 级节点排成了能顺着连的顺序。优先到刚胆化身、自然之力与弊病印记，然后看装填和单体分支。缺点数时从列表后段暂缓。</li>
+    </ol>
+    <p class="callout">如果你已经有一把不错的弩，印记和降抗都到位，一整轮碎裂仍很弱，再考虑同时测试电喷打王。先用一张无干扰词缀的普通图做同层对比。</p>
+  </section>
+
+  <section class="panel" id="talents" aria-labelledby="talents-title">
+    <h2 id="talents-title">天赋和升华</h2>
+    <p>选存档查看对应点位。59 级的 78 点可给 62 级用。分类、连线与属性选择按 1.0 天赋数据核对，加点顺序按相连路线整理。</p>
+    <div class="tree-controls" aria-label="选择角色快照">
+      <button type="button" data-tree-level="59" aria-pressed="true">59 级 · 62 级照抄</button>
+      <button type="button" data-tree-level="80" aria-pressed="false">80 级 · 推图</button>
+      <button type="button" data-tree-level="92" aria-pressed="false">92 级 · 成型</button>
+      <label id="weapon-choice" hidden>武器组 <select id="weapon-set"><option value="weapon1">Ⅰ组</option><option value="weapon2">Ⅱ组</option></select></label>
+    </div>
+    <p id="tree-budget" class="notes"></p>
+    <div class="tree-layout">
+      <div class="tree-view"><iframe id="tree" title="只读 1.0 中文天赋盘" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe><p id="tree-status" class="notes" role="status">天赋盘载入后可缩放和查看属性。</p></div>
+      <div class="tree-order">
+        <div class="tree-controls"><button id="show-all" type="button" aria-pressed="false">显示所有路点</button><button id="center-tree" type="button">全图</button></div>
+        <ol id="tree-list"></ol>
+      </div>
+    </div>
+    <div class="grid jewel-grid">
+      <article class="card"><h3>59 级 · 4 升华点</h3><p>火力抑制 → 正中下怀，各带一个前置小点。职业仍是战术家。</p></article>
+      <article class="card"><h3>80 级 · 存档仍为 4 点</h3><p>普通天赋继续加到 103 点，补深度冻结、驾驭元素和原始裂解等分支。</p></article>
+      <article class="card"><h3>92 级 · 8 升华点</h3><p>额外两组前置和大点走可靠的计划、价高者得。99 普通点共用，两组各分配 16 个武器组点。</p></article>
+    </div>
+    <p class="notes">点右边的节点名可以定位，悬停能看属性。属性路点显示的是该角色快照选择，自己装备或宝石差哪项就先补哪项。</p>
+  </section>
+
+  <section class="panel" id="gems" aria-labelledby="gems-title">
+    <h2 id="gems-title">技能、辅助宝石和孔位</h2>
+    <p class="notes">列顺序就是插辅助的顺序。孔位有限优先保证两颗主技能。元素军械在部分旧攻略里写作元素武装。寒冰之捷与碎片回收各保留 30 精魂。</p>
+    <div class="table-wrap"><table class="skill-table">
+      <thead><tr><th scope="col">技能</th><th scope="col">59 级档 · 62 级照抄</th><th scope="col">92 级档</th><th scope="col">使用提示</th></tr></thead>
+      <tbody><tr><td class="skill-name"><strong>永冻弩箭</strong></td>
+    <td data-label="59 级档"><small>13 级、20 品质</small>霜咬 II · 元素军械 II · 冰霜协调 · 弹射 II</td>
+    <td data-label="92 级档"><small>19 级、20 品质</small>霜咬 II · 元素军械 II · 冰霜协调 · 弹射 II · 投射物加速</td>
+    <td data-label="使用提示">打王冻得慢可先试「冻结」辅助。弹射主要服务清图。</td></tr>
+<tr><td class="skill-name"><strong>碎裂弹药</strong></td>
+    <td data-label="59 级档"><small>14 级</small>范围集中 · 元素军械 II · 近战 II · 元素集中</td>
+    <td data-label="92 级档"><small>19 级、20 品质</small>范围集中 · 元素军械 II · 莫丽根的洞察 · 元素集中 · 怒火锤炼 II</td>
+    <td data-label="使用提示">有两孔先上前两颗，之后再补近战 II、元素集中。莫丽根的洞察需 65 级，且编年史的相容说明与这条存档连法有出入，先用 59 级的近战 II。</td></tr>
+<tr><td class="skill-name"><strong>冰冻印记</strong></td>
+    <td data-label="59 级档"><small>12 级</small>持续时间延长 II · 永恒印记</td>
+    <td data-label="92 级档"><small>19 级、20 品质</small>持续时间延长 II · 永恒印记 · 充能印记 · 闪电曝露</td>
+    <td data-label="使用提示">先挂印记再打永冻，后面两颗看孔位和配置。</td></tr>
+<tr><td class="skill-name"><strong>寒冰之捷</strong></td>
+    <td data-label="59 级档"><small>13 级</small>范围扩大 I · 元素军械 I · 元素集中</td>
+    <td data-label="92 级档"><small>18 级、20 品质</small>范围扩大 II · 元素军械 II · 元素集中 · 冰霜协调 · 处决 II</td>
+    <td data-label="使用提示">30 精魂，主要帮清图。也常被叫冰捷。</td></tr>
+<tr><td class="skill-name"><strong>碎片回收</strong></td>
+    <td data-label="59 级档"><small>10 级</small>持续时间延长 II</td>
+    <td data-label="92 级档"><small>17 级</small>持续时间延长 II</td>
+    <td data-label="使用提示">30 精魂，消耗异常后帮助维持开火。</td></tr>
+<tr><td class="skill-name"><strong>雷霆风暴</strong></td>
+    <td data-label="59 级档"><small>13 级</small>持续时间延长 I</td>
+    <td data-label="92 级档"><small>18 级、20 品质</small>持续时间延长 II · 开疆 · 炽烈绝杀</td>
+    <td data-label="使用提示">先放在打王的辅助位。62 级缺属性就先把两颗主技能和印记配齐。</td></tr>
+<tr><td class="skill-name"><strong>黏油榴弹</strong></td>
+    <td data-label="59 级档"><small>14 级</small>冰霜协调</td>
+    <td data-label="92 级档"><small>快照未列</small>—</td>
+    <td data-label="使用提示">59 级的可选技能。有余孔和属性再加。</td></tr>
+<tr><td class="skill-name"><strong>支援火力</strong></td>
+    <td data-label="59 级档"><small>14 级</small>野性残暴 I</td>
+    <td data-label="92 级档"><small>快照未列</small>—</td>
+    <td data-label="使用提示">59 级导出有此条，能否用以实际技能栏为准。</td></tr>
+<tr><td class="skill-name"><strong>战弩射击</strong></td>
+    <td data-label="59 级档"><small>14 级</small>无辅助</td>
+    <td data-label="92 级档"><small>20 级</small>一组：强力曝露 · 霜咬 I · 投机射击。另一组：投机射击 · 元素穿透 · 冰霜协调</td>
+    <td data-label="使用提示">92 级显示两条普通弩射击。第二条的元素穿透见角色页面，PoB 导出该条只显示两颗已启用辅助。无需为 62 级照配。</td></tr>
+<tr><td class="skill-name"><strong>战旗</strong></td>
+    <td data-label="59 级档"><small>快照未列</small>—</td>
+    <td data-label="92 级档"><small>17 级</small>持续时间延长 II</td>
+    <td data-label="使用提示">积攒战旗资源后再用。</td></tr>
+<tr><td class="skill-name"><strong>永恒狂怒</strong></td>
+    <td data-label="59 级档"><small>快照未列</small>—</td>
+    <td data-label="92 级档"><small>14 级</small>药草学 I · 吞灵 I</td>
+    <td data-label="使用提示">80 级开始出现，怒火路线和精魂够了再配。</td></tr>
+<tr><td class="skill-name"><strong>盛怒</strong></td>
+    <td data-label="59 级档"><small>快照未列</small>—</td>
+    <td data-label="92 级档"><small>17 级、20 品质</small>活力 II · 精准 II</td>
+    <td data-label="使用提示">92 级后期项。先解决武器和基本连线。</td></tr></tbody>
+    </table></div>
+    <p class="notes">80 级存档里，两颗主宝石都到 17 级、20 品质，沿用 59 级的四辅助配置。印记加上充能印记，另开始用永恒狂怒。升级时以你的等级、力敏智和精魂为准。</p>
+  </section>
+
+  <section class="panel" id="gear" aria-labelledby="gear-title">
+    <h2 id="gear-title">装备部位、简体词缀和符文</h2>
+    <p>每张卡先列 62 级买装时关心的词缀，展开可看 92 级角色的实际数值。符文、破裂、亵渎和工艺均按存档标记。</p>
+    <p class="notes"><strong>换弩参考。</strong> 59 级用 50 级穿刺战弩，有物理伤害提高 125%、工艺附加 8 至 9 物理伤害、攻击元素伤害提高 44%，插两枚钢铁符文。80 级用 56 级机巧战弩，有物理伤害提高 110%、附加 20 至 30 物理伤害、附加 26 至 42 冰霜伤害和投射物技能等级 +4。手上的弩已经更强就继续用。</p>
+    <div class="grid gear-grid"><article class="card">
+      <h3 class="item-title">主手战弩 · 雕饰战弩 <span>需 72 级</span></h3>
+      <p>62 级先找穿刺战弩或机巧战弩。优先高物理点伤与物理伤害提高，冰霜点伤和投射物等级看预算。</p><p class="notes">2 孔 · 萨奇沃的苍空符文、阿斯特丽德的创造。过渡用钢铁符文。</p>
+      <details class="gear-details"><summary>92 级存档词缀</summary><ul><li>底子：额外装填一发</li><li>破裂：属性需求降低 30%</li><li>物理伤害提高 150%</li><li>+28 力量</li><li>亵渎：该武器击中穿透 23% 冰霜抗性</li><li>工艺：附加 28 至 47 物理伤害</li><li>工艺：所有攻击技能等级 +3</li><li>插槽：获得等同伤害 5% 的额外各元素伤害；可额外拥有 1 条工艺词缀</li><li>绑定：获得能量球时，有 8% 几率额外获得一个随机能量球</li></ul></details>
+    </article>
+<article class="card">
+      <h3 class="item-title">头盔 · 沙漠帽 <span>需 70 级</span></h3>
+      <p>先找生命、缺的抗性和闪避。怒火上限灵核等怒火玩法成型后再配。</p><p class="notes">1 孔 · 提扎墨脱的狂暴灵核。</p>
+      <details class="gear-details"><summary>92 级存档词缀</summary><ul><li>+203 闪避值</li><li>闪避值提高 26%</li><li>+187 最大生命</li><li>+30% 火焰抗性</li><li>+35% 冰霜抗性</li><li>工艺：+34% 闪电抗性</li><li>插槽：+4 最大怒火</li></ul></details>
+    </article>
+<article class="card">
+      <h3 class="item-title">胸甲 · 滑击背心 <span>需 70 级</span></h3>
+      <p>首要看高闪避、生命、缺抗。寒冰之捷和碎片回收开不全时才优先补精魂。</p><p class="notes">2 孔 · 高级钢铁符文 ×2。</p>
+      <details class="gear-details"><summary>92 级存档词缀</summary><ul><li>破裂：+27 敏捷</li><li>闪避值提高 135%</li><li>+45 最大生命</li><li>+40% 冰霜抗性</li><li>亵渎：+39 精魂</li><li>工艺：+32% 火焰抗性</li><li>插槽：护甲、闪避和能量护盾提高 36%</li><li>绑定：+40 最大生命、+40 最大魔力</li></ul></details>
+    </article>
+<article class="card">
+      <h3 class="item-title">手套 · 远古袖带 <span>需 70 级</span></h3>
+      <p>先找攻击附加物理或冰霜伤害，再补缺抗。可穿的廉价底子就行。</p><p class="notes">1 孔 · 巨狼之利爪符文。</p>
+      <details class="gear-details"><summary>92 级存档词缀</summary><ul><li>破裂：+116 最大魔力</li><li>攻击附加 16 至 31 物理伤害</li><li>攻击附加 16 至 27 冰霜伤害</li><li>+37% 火焰抗性</li><li>+24% 冰霜抗性</li><li>亵渎：+11 力量与智慧</li><li>插槽：攻击附加 5 至 12 物理伤害</li><li>绑定：裂隙技能上限 +2，本套不用为这条加价</li></ul></details>
+    </article>
+<article class="card">
+      <h3 class="item-title">鞋子 · 骑兵长靴 <span>需 70 级</span></h3>
+      <p>先保 25%～30% 移动速度，再买生命和缺抗。偏斜与晕眩阈值往后放。</p><p class="notes">1 孔 · 高级风暴符文；按自己的缺抗选符文。</p>
+      <details class="gear-details"><summary>92 级存档词缀</summary><ul><li>破裂：获得等同于闪避值 16% 的偏斜值</li><li>移动速度提高 30%</li><li>闪避值提高 33%</li><li>+125 最大生命</li><li>+40% 闪电抗性</li><li>+20% 混沌抗性</li><li>+72 晕眩阈值</li><li>插槽：+18% 闪电抗性</li><li>绑定：+20 最大生命、+20 最大魔力</li></ul></details>
+    </article>
+<article class="card">
+      <h3 class="item-title">项链 · 帝金项链 <span>需 37 级</span></h3>
+      <p>伤害预算优先看所有投射物技能等级 +1～2，搭生命、属性和缺抗。帝金底的物品稀有度属于后续收益。</p><p class="notes">存档未列装备插槽或涂油。</p>
+      <details class="gear-details"><summary>92 级存档词缀</summary><ul><li>底子：物品稀有度提高 13%</li><li>破裂：+28 最大能量护盾</li><li>+99 最大生命</li><li>所有投射物技能等级 +2</li><li>+21 敏捷</li><li>+21% 闪电抗性</li><li>亵渎：物品稀有度提高 16%</li></ul></details>
+    </article>
+<article class="card">
+      <h3 class="item-title">戒指 I · 翡翠戒指 <span>需 60 级</span></h3>
+      <p>找攻击附加冰霜或物理伤害，搭生命和缺抗。这件的命中底适合面板命中不足时。</p><p class="notes">存档未列装备插槽。</p>
+      <details class="gear-details"><summary>92 级存档词缀</summary><ul><li>底子：+147 命中值</li><li>破裂：+35% 冰霜抗性</li><li>攻击附加 10 至 15 物理伤害</li><li>攻击附加 21 至 33 冰霜伤害</li><li>+93 最大生命</li><li>+29 智慧</li><li>亵渎：+15% 闪电与混沌抗性</li></ul></details>
+    </article>
+<article class="card">
+      <h3 class="item-title">戒指 II · 三相戒指 <span>需 54 级</span></h3>
+      <p>总抗压力大就用全抗底，再补攻击点伤。破裂闪电伤害在冰喷里优先级低。</p><p class="notes">存档未列装备插槽。</p>
+      <details class="gear-details"><summary>92 级存档词缀</summary><ul><li>底子：+10% 全部元素抗性</li><li>破裂：闪电伤害提高 40%</li><li>破裂：+29 敏捷</li><li>攻击附加 7 至 18 物理伤害</li><li>攻击附加 17 至 27 冰霜伤害</li><li>物品稀有度提高 18%</li><li>工艺：+23% 混沌抗性</li></ul></details>
+    </article>
+<article class="card">
+      <h3 class="item-title">腰带 · 宽大腰带 <span>需 59 级</span></h3>
+      <p>先搜生命、缺抗和需要的咒符槽。药剂充能与魔力回复等缺蓝时再加。</p><p class="notes">宽大腰带带咒符槽；存档使用磐石和融冰两枚咒符。</p>
+      <details class="gear-details"><summary>92 级存档词缀</summary><ul><li>底子：1 个咒符槽；药剂充能获取提高 21%</li><li>破裂：药剂每秒获得 0.62 充能</li><li>+129 最大生命</li><li>药剂魔力回复速度提高 35%</li><li>+32 力量</li><li>+35% 火焰抗性</li><li>亵渎：+14% 冰霜与混沌抗性</li></ul></details>
+    </article>
+<article class="card">
+      <h3 class="item-title">生命药剂 · 终极生命药剂 <span>需 60 级</span></h3>
+      <p>先找回复量。图里一口救不回来，优先换这瓶。</p><p class="notes">药剂栏 I。</p>
+      <details class="gear-details"><summary>92 级存档词缀</summary><ul><li>回复量提高 42%</li><li>最大充能提高 44%</li></ul></details>
+    </article>
+<article class="card">
+      <h3 class="item-title">魔力药剂 · 拉维安加之灵 · 恢弘魔力药剂 <span>需 49 级</span></h3>
+      <p>62 级缺蓝先用普通高回复魔力药剂。确认持续回蓝能撑住循环后，再考虑这瓶传奇。</p><p class="notes">药剂栏 II。</p>
+      <details class="gear-details"><summary>92 级存档词缀</summary><ul><li>持续获得药剂效果，无法主动使用</li><li>回复量降低 71%</li><li>品质 20%</li></ul></details>
+    </article>
+<article class="card">
+      <h3 class="item-title">咒符 I · 磐石咒符 <span>需 27 级</span></h3>
+      <p>打图常被击晕时优先带。</p><p class="notes">咒符槽 I。</p>
+      <details class="gear-details"><summary>92 级存档词缀</summary><ul><li>被晕眩时触发</li><li>持续时间提高 16%</li><li>每次使用的充能消耗降低 22%</li></ul></details>
+    </article>
+<article class="card">
+      <h3 class="item-title">咒符 II · 融冰咒符 <span>需 12 级</span></h3>
+      <p>冰系怪物或冻结频繁的地图带。</p><p class="notes">咒符槽 II。</p>
+      <details class="gear-details"><summary>92 级存档词缀</summary><ul><li>被冻结时触发</li><li>每次使用的充能消耗降低 17%</li></ul></details>
+    </article></div>
+  </section>
+
+  <section class="panel" id="jewels" aria-labelledby="jewels-title">
+    <h2 id="jewels-title">珠宝</h2>
+    <p>59 级天赋在「复用式弹药」旁已开孔，92 级在「驾驭元素」旁再开一孔。62 级买普通翡翠珠宝，先搜战弩伤害、投射物伤害和攻击速度。先解决主弩，再补珠宝。</p>
+    <div class="grid gear-grid jewel-grid">
+      <article class="card"><h3>「驾驭元素」旁的翡翠</h3><p>战弩伤害提高 11%、投射物伤害提高 11%、攻击速度提高 4%；另有破裂的中毒持续时间提高 7%。</p></article>
+      <article class="card"><h3>「复用式弹药」旁的翡翠</h3><p>战弩伤害提高 12%、投射物速度提高 8%、药剂生命回复提高 11%、工艺攻击速度提高 2%。</p></article>
+    </div>
+  </section>
+
+  <section class="panel" aria-labelledby="sources-title">
+    <h2 id="sources-title">存档与资料</h2>
+    <p class="notes">查阅日期 2026-12-14。点位和数值来自角色导出；装备词缀按国服简体用语翻译。</p>
+    <div class="source-links">
+      <a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/CryogenXpert-4466/CimpianCullan?timemachine=hour-18">59 级原档</a>
+      <a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/CryogenXpert-4466/CimpianCullan?timemachine=day-1">80 级原档</a>
+      <a href="https://poe.ninja/poe2/builds/conquerorsofwraeclast/character/CryogenXpert-4466/CimpianCullan">92 级角色页</a>
+      <a href="https://poe.ninja/posts/offensive-stats-and-main-skill-traits">榜单伤害口径</a>
+      <a href="https://poe2db.tw/cn/Version_1.0.0">1.0 补丁</a>
+      <a href="https://poe2db.tw/cn/Effect_Consumption">冻结消耗规则</a>
+      <a href="https://poe2db.tw/us/M%C3%B3rrigans_Insight">莫丽根的洞察</a>
+    </div>
+  </section>
+</main>
+<footer><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2026047780号</a></footer>
+
+<script type="application/json" id="talent-data">{"59":{"ordinary":78,"ascendancy":4,"groups":{"common":[{"id":59915,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":2455,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":48588,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":13081,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":44605,"name":"无情冷面","attribute":"","key":true,"weaponPoint":false},{"id":8092,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":59028,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":41210,"name":"弹射","attribute":"","key":true,"weaponPoint":false},{"id":43578,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":49657,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":63526,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":60191,"name":"弩箭速度","attribute":"","key":false,"weaponPoint":false},{"id":14602,"name":"专精射击","attribute":"","key":true,"weaponPoint":false},{"id":58109,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":14340,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":26786,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":42250,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":16484,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":18923,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":17118,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":62510,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":56818,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":43423,"name":"刚胆化身","attribute":"","key":true,"weaponPoint":false},{"id":51336,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":64140,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":3985,"name":"自然之力","attribute":"","key":true,"weaponPoint":false},{"id":24922,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":34201,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":20952,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":38463,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":30657,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":24786,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":24287,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":34015,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":54984,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":11825,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":42794,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":31433,"name":"催化反应","attribute":"","key":true,"weaponPoint":false},{"id":59064,"name":"印记效果","attribute":"","key":false,"weaponPoint":false},{"id":28258,"name":"印记效果","attribute":"","key":false,"weaponPoint":false},{"id":13624,"name":"印记持续时间","attribute":"","key":false,"weaponPoint":false},{"id":63830,"name":"弊病印记","attribute":"","key":true,"weaponPoint":false},{"id":17702,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":51048,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":58814,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":55802,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":3717,"name":"战弩伤害","attribute":"","key":false,"weaponPoint":false},{"id":19998,"name":"战弩伤害","attribute":"","key":false,"weaponPoint":false},{"id":44430,"name":"战弩伤害","attribute":"","key":false,"weaponPoint":false},{"id":7062,"name":"复用式弹药","attribute":"","key":true,"weaponPoint":false},{"id":16680,"name":"战弩装填速度","attribute":"","key":false,"weaponPoint":false},{"id":48137,"name":"战弩装填速度","attribute":"","key":false,"weaponPoint":false},{"id":33887,"name":"全弹发射","attribute":"","key":true,"weaponPoint":false},{"id":54127,"name":"珠宝插槽","attribute":"","key":true,"weaponPoint":false},{"id":30082,"name":"战弩装填速度","attribute":"","key":false,"weaponPoint":false},{"id":53683,"name":"高效装填","attribute":"","key":true,"weaponPoint":false},{"id":28370,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":14997,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":47856,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":32561,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":51825,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":47363,"name":"巨神兵器","attribute":"","key":true,"weaponPoint":false},{"id":13708,"name":"曲刃战械","attribute":"","key":true,"weaponPoint":false},{"id":30820,"name":"攻击伤害和技能持续时间","attribute":"","key":false,"weaponPoint":false},{"id":25170,"name":"攻击伤害和技能持续时间","attribute":"","key":false,"weaponPoint":false},{"id":19442,"name":"鏖战不息","attribute":"","key":true,"weaponPoint":false},{"id":27853,"name":"对不可移动目标伤害和积蓄","attribute":"","key":false,"weaponPoint":false},{"id":52576,"name":"对不可移动目标伤害","attribute":"","key":false,"weaponPoint":false},{"id":64550,"name":"对不可移动目标伤害","attribute":"","key":false,"weaponPoint":false},{"id":22532,"name":"恐惧麻痹","attribute":"","key":true,"weaponPoint":false},{"id":8697,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":38895,"name":"水晶灵药","attribute":"","key":true,"weaponPoint":false},{"id":9164,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":25513,"name":"镇压","attribute":"","key":true,"weaponPoint":false},{"id":5305,"name":"技能速度","attribute":"","key":false,"weaponPoint":false},{"id":3431,"name":"技能速度","attribute":"","key":false,"weaponPoint":false},{"id":43082,"name":"加速","attribute":"","key":true,"weaponPoint":false},{"id":30905,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false}]}},"80":{"ordinary":103,"ascendancy":4,"groups":{"common":[{"id":59915,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":2455,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":48588,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":13081,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":44605,"name":"无情冷面","attribute":"","key":true,"weaponPoint":false},{"id":8092,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":59028,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":41210,"name":"弹射","attribute":"","key":true,"weaponPoint":false},{"id":43578,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":49657,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":63526,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":60191,"name":"弩箭速度","attribute":"","key":false,"weaponPoint":false},{"id":14602,"name":"专精射击","attribute":"","key":true,"weaponPoint":false},{"id":58109,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":14340,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":26786,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":42250,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":16484,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":18923,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":17118,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":62510,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":56818,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":43423,"name":"刚胆化身","attribute":"","key":true,"weaponPoint":false},{"id":51336,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":64140,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":3985,"name":"自然之力","attribute":"","key":true,"weaponPoint":false},{"id":24922,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":34201,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":20952,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":38463,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":30657,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":24786,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":24287,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":34015,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":54984,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":11825,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":42794,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":31433,"name":"催化反应","attribute":"","key":true,"weaponPoint":false},{"id":59064,"name":"印记效果","attribute":"","key":false,"weaponPoint":false},{"id":28258,"name":"印记效果","attribute":"","key":false,"weaponPoint":false},{"id":13624,"name":"印记持续时间","attribute":"","key":false,"weaponPoint":false},{"id":63830,"name":"弊病印记","attribute":"","key":true,"weaponPoint":false},{"id":17702,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":51048,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":58814,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":55802,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":3717,"name":"战弩伤害","attribute":"","key":false,"weaponPoint":false},{"id":19998,"name":"战弩伤害","attribute":"","key":false,"weaponPoint":false},{"id":44430,"name":"战弩伤害","attribute":"","key":false,"weaponPoint":false},{"id":7062,"name":"复用式弹药","attribute":"","key":true,"weaponPoint":false},{"id":16680,"name":"战弩装填速度","attribute":"","key":false,"weaponPoint":false},{"id":48137,"name":"战弩装填速度","attribute":"","key":false,"weaponPoint":false},{"id":33887,"name":"全弹发射","attribute":"","key":true,"weaponPoint":false},{"id":54127,"name":"珠宝插槽","attribute":"","key":true,"weaponPoint":false},{"id":30082,"name":"战弩装填速度","attribute":"","key":false,"weaponPoint":false},{"id":53683,"name":"高效装填","attribute":"","key":true,"weaponPoint":false},{"id":28370,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":14997,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":47856,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":32561,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":51825,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":47363,"name":"巨神兵器","attribute":"","key":true,"weaponPoint":false},{"id":13708,"name":"曲刃战械","attribute":"","key":true,"weaponPoint":false},{"id":30820,"name":"攻击伤害和技能持续时间","attribute":"","key":false,"weaponPoint":false},{"id":25170,"name":"攻击伤害和技能持续时间","attribute":"","key":false,"weaponPoint":false},{"id":19442,"name":"鏖战不息","attribute":"","key":true,"weaponPoint":false},{"id":27853,"name":"对不可移动目标伤害和积蓄","attribute":"","key":false,"weaponPoint":false},{"id":52576,"name":"对不可移动目标伤害","attribute":"","key":false,"weaponPoint":false},{"id":64550,"name":"对不可移动目标伤害","attribute":"","key":false,"weaponPoint":false},{"id":22532,"name":"恐惧麻痹","attribute":"","key":true,"weaponPoint":false},{"id":8697,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":38895,"name":"水晶灵药","attribute":"","key":true,"weaponPoint":false},{"id":9164,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":25513,"name":"镇压","attribute":"","key":true,"weaponPoint":false},{"id":5305,"name":"技能速度","attribute":"","key":false,"weaponPoint":false},{"id":3431,"name":"技能速度","attribute":"","key":false,"weaponPoint":false},{"id":43082,"name":"加速","attribute":"","key":true,"weaponPoint":false},{"id":48116,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":2582,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":27705,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":3543,"name":"攻击冰霜伤害","attribute":"","key":false,"weaponPoint":false},{"id":31825,"name":"攻击冰霜伤害","attribute":"","key":false,"weaponPoint":false},{"id":16142,"name":"深度冻结","attribute":"","key":true,"weaponPoint":false},{"id":27500,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":35901,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":41096,"name":"元素伤害和感电几率","attribute":"","key":false,"weaponPoint":false},{"id":25700,"name":"元素伤害和感电几率","attribute":"","key":false,"weaponPoint":false},{"id":32155,"name":"元素伤害和感电几率","attribute":"","key":false,"weaponPoint":false},{"id":12611,"name":"驾驭元素","attribute":"","key":true,"weaponPoint":false},{"id":62464,"name":"闪避","attribute":"","key":false,"weaponPoint":false},{"id":17854,"name":"动如脱兔","attribute":"","key":true,"weaponPoint":false},{"id":63888,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":26068,"name":"攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":37389,"name":"攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":28061,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":35878,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":50884,"name":"原始裂解","attribute":"","key":true,"weaponPoint":false},{"id":17077,"name":"移动时攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":36576,"name":"攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":25055,"name":"攻击伤害和移动速度","attribute":"","key":false,"weaponPoint":false},{"id":30905,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":41580,"name":"瘫痪打击","attribute":"","key":true,"weaponPoint":false},{"id":51463,"name":"移动时攻击伤害","attribute":"","key":false,"weaponPoint":false}]}},"92":{"ordinary":99,"ascendancy":8,"groups":{"weapon1":[{"id":59915,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":2455,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":48588,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":13081,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":44605,"name":"无情冷面","attribute":"","key":true,"weaponPoint":false},{"id":8092,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":59028,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":41210,"name":"弹射","attribute":"","key":true,"weaponPoint":false},{"id":43578,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":49657,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":58109,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":14340,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":26786,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":42250,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":16484,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":18923,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":24922,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":34201,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":30905,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":64140,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":51336,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":56818,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":43423,"name":"刚胆化身","attribute":"","key":true,"weaponPoint":false},{"id":3985,"name":"自然之力","attribute":"","key":true,"weaponPoint":false},{"id":20952,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":38463,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":30657,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":24786,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":24287,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":34015,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":54984,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":11825,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":42794,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":31433,"name":"催化反应","attribute":"","key":true,"weaponPoint":false},{"id":17702,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":51048,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":58814,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":55802,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":3717,"name":"战弩伤害","attribute":"","key":false,"weaponPoint":false},{"id":19998,"name":"战弩伤害","attribute":"","key":false,"weaponPoint":false},{"id":44430,"name":"战弩伤害","attribute":"","key":false,"weaponPoint":false},{"id":7062,"name":"复用式弹药","attribute":"","key":true,"weaponPoint":false},{"id":16680,"name":"战弩装填速度","attribute":"","key":false,"weaponPoint":true},{"id":48137,"name":"战弩装填速度","attribute":"","key":false,"weaponPoint":true},{"id":33887,"name":"全弹发射","attribute":"","key":true,"weaponPoint":true},{"id":54127,"name":"珠宝插槽","attribute":"","key":true,"weaponPoint":false},{"id":30082,"name":"战弩装填速度","attribute":"","key":false,"weaponPoint":true},{"id":53683,"name":"高效装填","attribute":"","key":true,"weaponPoint":true},{"id":63526,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":28370,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":14997,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":47856,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":32561,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":51825,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":47363,"name":"巨神兵器","attribute":"","key":true,"weaponPoint":false},{"id":13708,"name":"曲刃战械","attribute":"","key":true,"weaponPoint":false},{"id":30820,"name":"攻击伤害和技能持续时间","attribute":"","key":false,"weaponPoint":false},{"id":25170,"name":"攻击伤害和技能持续时间","attribute":"","key":false,"weaponPoint":false},{"id":19442,"name":"鏖战不息","attribute":"","key":true,"weaponPoint":false},{"id":27853,"name":"对不可移动目标伤害和积蓄","attribute":"","key":false,"weaponPoint":false},{"id":3365,"name":"不可移动积蓄","attribute":"","key":false,"weaponPoint":true},{"id":59289,"name":"不可移动积蓄","attribute":"","key":false,"weaponPoint":true},{"id":22532,"name":"恐惧麻痹","attribute":"","key":true,"weaponPoint":true},{"id":8697,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":38895,"name":"水晶灵药","attribute":"","key":true,"weaponPoint":false},{"id":9164,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":25513,"name":"镇压","attribute":"","key":true,"weaponPoint":false},{"id":5305,"name":"技能速度","attribute":"","key":false,"weaponPoint":true},{"id":3431,"name":"技能速度","attribute":"","key":false,"weaponPoint":true},{"id":43082,"name":"加速","attribute":"","key":true,"weaponPoint":true},{"id":48116,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":2582,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":27705,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":20787,"name":"冻结积蓄","attribute":"","key":false,"weaponPoint":false},{"id":5390,"name":"冻结积蓄","attribute":"","key":false,"weaponPoint":false},{"id":16142,"name":"深度冻结","attribute":"","key":true,"weaponPoint":false},{"id":27500,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":35901,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":41096,"name":"元素伤害和感电几率","attribute":"","key":false,"weaponPoint":false},{"id":25700,"name":"元素伤害和感电几率","attribute":"","key":false,"weaponPoint":false},{"id":32155,"name":"元素伤害和感电几率","attribute":"","key":false,"weaponPoint":false},{"id":12611,"name":"驾驭元素","attribute":"","key":true,"weaponPoint":false},{"id":63888,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":26068,"name":"攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":37389,"name":"攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":28061,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":35878,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":50884,"name":"原始裂解","attribute":"","key":true,"weaponPoint":false},{"id":31683,"name":"珠宝插槽","attribute":"","key":true,"weaponPoint":false},{"id":10472,"name":"魔力药剂回复","attribute":"","key":false,"weaponPoint":false},{"id":27422,"name":"魔力药剂回复","attribute":"","key":false,"weaponPoint":false},{"id":2021,"name":"灵如泉涌","attribute":"","key":true,"weaponPoint":false},{"id":2847,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":17077,"name":"移动时攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":51463,"name":"移动时攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":4364,"name":"移动时移动速度惩罚和攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":34813,"name":"所有属性","attribute":"","key":false,"weaponPoint":false},{"id":7218,"name":"力量","attribute":"","key":false,"weaponPoint":false},{"id":60203,"name":"力量","attribute":"","key":false,"weaponPoint":false},{"id":5332,"name":"水晶免疫","attribute":"","key":true,"weaponPoint":false},{"id":65176,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":true},{"id":14045,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":true},{"id":33848,"name":"投射物速度","attribute":"","key":false,"weaponPoint":true},{"id":47677,"name":"投射物速度","attribute":"","key":false,"weaponPoint":true},{"id":9472,"name":"投石车","attribute":"","key":true,"weaponPoint":true},{"id":16602,"name":"闪避","attribute":"","key":false,"weaponPoint":false},{"id":23736,"name":"枪林弹雨","attribute":"","key":true,"weaponPoint":false},{"id":36576,"name":"攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":25055,"name":"攻击伤害和移动速度","attribute":"","key":false,"weaponPoint":false},{"id":56847,"name":"捷伤害","attribute":"","key":false,"weaponPoint":false},{"id":28835,"name":"捷伤害","attribute":"","key":false,"weaponPoint":false},{"id":28044,"name":"灾难使者","attribute":"","key":true,"weaponPoint":false},{"id":41580,"name":"瘫痪打击","attribute":"","key":true,"weaponPoint":false},{"id":64213,"name":"元素伤害与冻结积蓄","attribute":"","key":false,"weaponPoint":false},{"id":61246,"name":"元素伤害与冻结积蓄","attribute":"","key":false,"weaponPoint":false}],"weapon2":[{"id":59915,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":2455,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":48588,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":13081,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":44605,"name":"无情冷面","attribute":"","key":true,"weaponPoint":false},{"id":8092,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":59028,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":41210,"name":"弹射","attribute":"","key":true,"weaponPoint":false},{"id":43578,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":false},{"id":49657,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":58109,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":14340,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":26786,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":42250,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":16484,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":18923,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":24922,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":34201,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":30905,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":8697,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":62510,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":true},{"id":56818,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":43423,"name":"刚胆化身","attribute":"","key":true,"weaponPoint":false},{"id":64140,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":3985,"name":"自然之力","attribute":"","key":true,"weaponPoint":false},{"id":20952,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":38463,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":30657,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":24786,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":24287,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":34015,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":54984,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":11825,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":42794,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":31433,"name":"催化反应","attribute":"","key":true,"weaponPoint":false},{"id":59064,"name":"印记效果","attribute":"","key":false,"weaponPoint":true},{"id":28258,"name":"印记效果","attribute":"","key":false,"weaponPoint":true},{"id":13624,"name":"印记持续时间","attribute":"","key":false,"weaponPoint":true},{"id":63830,"name":"弊病印记","attribute":"","key":true,"weaponPoint":true},{"id":17702,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":51048,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":58814,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":55802,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":3717,"name":"战弩伤害","attribute":"","key":false,"weaponPoint":false},{"id":19998,"name":"战弩伤害","attribute":"","key":false,"weaponPoint":false},{"id":44430,"name":"战弩伤害","attribute":"","key":false,"weaponPoint":false},{"id":7062,"name":"复用式弹药","attribute":"","key":true,"weaponPoint":false},{"id":63526,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":28370,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":14997,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":47856,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":32561,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":51825,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":47363,"name":"巨神兵器","attribute":"","key":true,"weaponPoint":false},{"id":13708,"name":"曲刃战械","attribute":"","key":true,"weaponPoint":false},{"id":30820,"name":"攻击伤害和技能持续时间","attribute":"","key":false,"weaponPoint":false},{"id":25170,"name":"攻击伤害和技能持续时间","attribute":"","key":false,"weaponPoint":false},{"id":19442,"name":"鏖战不息","attribute":"","key":true,"weaponPoint":false},{"id":38895,"name":"水晶灵药","attribute":"","key":true,"weaponPoint":false},{"id":9164,"name":"双手武器伤害","attribute":"","key":false,"weaponPoint":false},{"id":25513,"name":"镇压","attribute":"","key":true,"weaponPoint":false},{"id":54127,"name":"珠宝插槽","attribute":"","key":true,"weaponPoint":false},{"id":48116,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":2582,"name":"属性","attribute":"智慧","key":false,"weaponPoint":false},{"id":27705,"name":"属性","attribute":"力量","key":false,"weaponPoint":false},{"id":20787,"name":"冻结积蓄","attribute":"","key":false,"weaponPoint":false},{"id":5390,"name":"冻结积蓄","attribute":"","key":false,"weaponPoint":false},{"id":16142,"name":"深度冻结","attribute":"","key":true,"weaponPoint":false},{"id":27500,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":35901,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":41096,"name":"元素伤害和感电几率","attribute":"","key":false,"weaponPoint":false},{"id":25700,"name":"元素伤害和感电几率","attribute":"","key":false,"weaponPoint":false},{"id":32155,"name":"元素伤害和感电几率","attribute":"","key":false,"weaponPoint":false},{"id":12611,"name":"驾驭元素","attribute":"","key":true,"weaponPoint":false},{"id":63888,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":26068,"name":"攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":37389,"name":"攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":28061,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":35878,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":50884,"name":"原始裂解","attribute":"","key":true,"weaponPoint":false},{"id":31683,"name":"珠宝插槽","attribute":"","key":true,"weaponPoint":false},{"id":244,"name":"攻击伤害","attribute":"","key":false,"weaponPoint":true},{"id":10472,"name":"魔力药剂回复","attribute":"","key":false,"weaponPoint":false},{"id":27422,"name":"魔力药剂回复","attribute":"","key":false,"weaponPoint":false},{"id":2021,"name":"灵如泉涌","attribute":"","key":true,"weaponPoint":false},{"id":2847,"name":"属性","attribute":"敏捷","key":false,"weaponPoint":false},{"id":17077,"name":"移动时攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":51463,"name":"移动时攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":4364,"name":"移动时移动速度惩罚和攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":34813,"name":"所有属性","attribute":"","key":false,"weaponPoint":false},{"id":7218,"name":"力量","attribute":"","key":false,"weaponPoint":false},{"id":60203,"name":"力量","attribute":"","key":false,"weaponPoint":false},{"id":5332,"name":"水晶免疫","attribute":"","key":true,"weaponPoint":false},{"id":47374,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":true},{"id":18049,"name":"投射物伤害","attribute":"","key":false,"weaponPoint":true},{"id":5802,"name":"坚守阵地","attribute":"","key":true,"weaponPoint":true},{"id":63731,"name":"攻击伤害","attribute":"","key":false,"weaponPoint":true},{"id":37767,"name":"攻击速度","attribute":"","key":false,"weaponPoint":true},{"id":9020,"name":"巨人克星","attribute":"","key":true,"weaponPoint":true},{"id":16602,"name":"闪避","attribute":"","key":false,"weaponPoint":false},{"id":21495,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":true},{"id":23736,"name":"枪林弹雨","attribute":"","key":true,"weaponPoint":false},{"id":36576,"name":"攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":25055,"name":"攻击伤害和移动速度","attribute":"","key":false,"weaponPoint":false},{"id":27853,"name":"对不可移动目标伤害和积蓄","attribute":"","key":false,"weaponPoint":false},{"id":56847,"name":"捷伤害","attribute":"","key":false,"weaponPoint":false},{"id":28835,"name":"捷伤害","attribute":"","key":false,"weaponPoint":false},{"id":28044,"name":"灾难使者","attribute":"","key":true,"weaponPoint":false},{"id":41580,"name":"瘫痪打击","attribute":"","key":true,"weaponPoint":false},{"id":51336,"name":"元素攻击伤害","attribute":"","key":false,"weaponPoint":false},{"id":52354,"name":"攻击伤害","attribute":"","key":false,"weaponPoint":true},{"id":52576,"name":"对不可移动目标伤害","attribute":"","key":false,"weaponPoint":true},{"id":64213,"name":"元素伤害与冻结积蓄","attribute":"","key":false,"weaponPoint":false},{"id":61246,"name":"元素伤害与冻结积蓄","attribute":"","key":false,"weaponPoint":false},{"id":64550,"name":"对不可移动目标伤害","attribute":"","key":false,"weaponPoint":true}]}}}</script>
+<script>
+  const stages = JSON.parse(document.getElementById('talent-data').textContent);
+  const frame = document.getElementById('tree');
+  const status = document.getElementById('tree-status');
+  const list = document.getElementById('tree-list');
+  const weaponChoice = document.getElementById('weapon-choice');
+  const weaponSet = document.getElementById('weapon-set');
+  const showAll = document.getElementById('show-all');
+  const treeUrl = 'mercenary-ice-crossbow-tree-b33e0dba6d32.html';
+  let level = 59;
+  let ready = false;
+  let loading = false;
+  let focusNode = null;
+  let visibleNodes = [];
+
+  function openCache() {
+    return new Promise((resolve, reject) => {
+      const request = indexedDB.open('poe2-ice-guide', 1);
+      request.onupgradeneeded = () => request.result.createObjectStore('talent-tree');
+      request.onsuccess = () => resolve(request.result);
+      request.onerror = () => reject(request.error);
+    });
+  }
+  function cacheOperation(cache, mode, action) {
+    return new Promise((resolve, reject) => {
+      const tx = cache.transaction('talent-tree', mode);
+      const request = action(tx.objectStore('talent-tree'));
+      tx.oncomplete = () => resolve(request.result);
+      tx.onabort = () => reject(tx.error);
+    });
+  }
+
+  async function mountTree() {
+    if (loading) return;
+    loading = true;
+    status.textContent = '正在载入原版 1.0 天赋盘。';
+    if (location.protocol === 'file:') {
+      frame.src = 'http://niou126.cn/builds/' + treeUrl;
+      return;
+    }
+    const cache = await openCache().catch(() => null);
+    try {
+      const saved = cache && await cacheOperation(cache, 'readonly', store => store.get('current')).catch(() => null);
+      if (saved?.url === treeUrl) {
+        frame.srcdoc = saved.html;
+        return;
+      }
+      const response = await fetch(treeUrl);
+      if (!response.ok) throw new Error('Tree request failed');
+      const html = await response.text();
+      if (!html.includes('ice-guide-native-ready')) throw new Error('Invalid tree document');
+      frame.srcdoc = html;
+      if (cache) await cacheOperation(cache, 'readwrite', store => store.put({url:treeUrl,html}, 'current')).catch(() => {});
+    } catch {
+      loading = false;
+      status.textContent = '天赋盘载入失败。点「全图」可重试。';
+    } finally {
+      cache?.close();
+    }
+  }
+
+  function postTree(data) {
+    if (ready) frame.contentWindow.postMessage(data, '*');
+  }
+
+  function sendStage() {
+    const ids = visibleNodes.map(node => node.id);
+    postTree({type:'ice-guide-native-stage',nodes:ids,firstStep:1,focus:[50986,...ids],focusNode});
+  }
+
+  function selectNode(id) {
+    focusNode = id;
+    for (const button of list.querySelectorAll('button')) {
+      if (Number(button.dataset.nodeId) === id) button.setAttribute('aria-current','location');
+      else button.removeAttribute('aria-current');
+    }
+    mountTree();
+    postTree({type:'ice-guide-native-locate',nodeId:id});
+    if (id !== null && matchMedia('(max-width:720px)').matches) frame.scrollIntoView({block:'center'});
+  }
+
+  function renderList() {
+    list.replaceChildren();
+    const all = showAll.getAttribute('aria-pressed') === 'true';
+    for (const [index,node] of visibleNodes.entries()) {
+      if (!all && !node.key) continue;
+      const item = document.createElement('li');
+      item.value = index + 1;
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.dataset.nodeId = node.id;
+      button.textContent = node.name;
+      if (node.attribute || node.weaponPoint) {
+        const badge = document.createElement('span');
+        badge.className = 'tree-attr';
+        badge.textContent = node.attribute ? ' · +5 ' + node.attribute : ' · 武器组';
+        button.append(badge);
+      }
+      if (focusNode === node.id) button.setAttribute('aria-current','location');
+      button.addEventListener('click', () => selectNode(node.id));
+      item.append(button);
+      list.append(item);
+    }
+  }
+
+  function updateStage() {
+    const stage = stages[level];
+    const isEndgame = level === 92;
+    weaponChoice.hidden = !isEndgame;
+    focusNode = null;
+    if (ready) status.textContent = '正在切换天赋点位。';
+    visibleNodes = stage.groups[isEndgame ? weaponSet.value : 'common'];
+    document.getElementById('tree-budget').textContent = isEndgame
+      ? '99 个普通点共用，以下显示共用点和当前武器组的 16 点。升华另 8 点。'
+      : stage.ordinary + ' 个普通点，' + stage.ascendancy + ' 个升华点。右边可切换查看所有路点。';
+    renderList();
+    sendStage();
+  }
+
+  window.addEventListener('message',({source,data}) => {
+    if (source !== frame.contentWindow || !data || typeof data !== 'object') return;
+    if (data.type === 'ice-guide-native-ready') {
+      ready = true;
+      sendStage();
+    } else if (data.type === 'ice-guide-native-applied' && data.count === visibleNodes.length && data.focusNode === focusNode) {
+      const node = visibleNodes.find(item => item.id === focusNode);
+      status.textContent = node ? '已定位「' + node.name + '」。' : '已显示 ' + visibleNodes.length + ' 个点位。';
+    }
+  });
+  for (const button of document.querySelectorAll('[data-tree-level]')) {
+    button.addEventListener('click', () => {
+      level = Number(button.dataset.treeLevel);
+      for (const option of document.querySelectorAll('[data-tree-level]')) option.setAttribute('aria-pressed', String(option === button));
+      updateStage();
+      mountTree();
+    });
+  }
+  weaponSet.addEventListener('change', updateStage);
+  showAll.addEventListener('click', () => {
+    const all = showAll.getAttribute('aria-pressed') !== 'true';
+    showAll.setAttribute('aria-pressed',String(all));
+    showAll.textContent = all ? '只显示关键节点' : '显示所有路点';
+    renderList();
+  });
+  document.getElementById('center-tree').addEventListener('click', () => selectNode(null));
+  updateStage();
+  requestAnimationFrame(() => requestAnimationFrame(mountTree));
+</script>
+</body>
+</html>

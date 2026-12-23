@@ -1,0 +1,1264 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="流放之路 2 国服 1.0 佣兵冰弩逐章开荒速查。">
+<title>佣兵冰弩开荒速查 · 流放之路 2</title>
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0b1218;
+    --surface: #131e26;
+    --surface-deep: #10191f;
+    --line: #293b45;
+    --ink: #edf6f8;
+    --sub: #b6c8cf;
+    --muted: #9bb0b9;
+    --ice: #9defed;
+    --accent: #65dbc9;
+    --amber: #f2ca8c;
+    --radius: 16px;
+    --section-offset: 16px;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(ellipse at 78% -20%, #19353d 0%, transparent 55%), var(--bg);
+    background-repeat: no-repeat;
+    color: var(--ink);
+    font: 1rem/1.6 system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  button, a { -webkit-tap-highlight-color: transparent; }
+  button { font: inherit; cursor: pointer; }
+  a { color: var(--ice); text-underline-offset: .22em; }
+  a:hover { color: white; }
+  :focus-visible { outline: 2px solid var(--ice); outline-offset: 4px; }
+  h1, h2, h3, p { margin: 0; }
+  .wrap { width: min(1264px, calc(100% - 64px)); margin-inline: auto; }
+
+  .masthead { border-bottom: 1px solid #2b3f48; }
+  .masthead .wrap {
+    min-height: 58px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+  .masthead-label { display: flex; align-items: center; gap: 18px; }
+  .home-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 12px;
+    border: 1px solid #466773;
+    border-radius: 8px;
+    color: var(--ice);
+    font-size: .86rem;
+    font-weight: 650;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .home-link:hover { background: #1a3139; }
+  .brand { display: flex; align-items: center; gap: 13px; font-size: .91rem; font-weight: 680; }
+  .mark {
+    width: 16px;
+    height: 16px;
+    border: 1px solid var(--ice);
+    border-radius: 3px;
+    transform: rotate(45deg);
+    display: grid;
+    place-items: center;
+  }
+  .mark::after { content: ""; width: 6px; height: 6px; background: var(--ice); border-radius: 1px; }
+  .season { color: var(--muted); font-size: .86rem; }
+
+  .guide-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .guide-tabs a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 14px;
+    color: var(--ice);
+    border: 1px solid #466773;
+    border-radius: 8px;
+    font-size: .9rem;
+    font-weight: 650;
+    text-decoration: none;
+  }
+  .guide-tabs a:hover { background: #1a3139; }
+  .guide-tabs a[aria-current="page"] { background: var(--ice); color: #0c1e23; }
+
+  .hero {
+    min-height: 214px;
+    padding: 34px 37px;
+    margin: 28px 0;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 1fr minmax(320px, .86fr);
+    align-items: center;
+    gap: 24px;
+    border: 1px solid #35515d;
+    border-radius: 22px;
+    background:
+      radial-gradient(ellipse at 93% 42%, #27505a 0%, transparent 54%),
+      linear-gradient(117deg, #182a33, #14232d 51%, #1a333d);
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 0 45%;
+    background: repeating-linear-gradient(130deg, transparent 0 37px, #91e6eb13 38px 39px, transparent 40px 76px);
+    mask-image: radial-gradient(ellipse at 66% 51%, #000 7%, transparent 75%);
+  }
+  .hero h1 { font-size: clamp(2rem, 3.9vw, 3.25rem); line-height: 1.12; letter-spacing: -.045em; }
+  .hero p { margin-top: 14px; color: var(--sub); }
+  .hero .flow {
+    display: grid;
+    grid-template-columns: 1fr 22px 1fr;
+    align-items: center;
+    gap: 10px;
+  }
+  .flow-item {
+    padding: 14px 16px 13px;
+    border-radius: 13px;
+    border: 1px solid #4b737b;
+    background: #142630db;
+  }
+  .flow-item strong { display: block; line-height: 1.35; font-size: 1rem; }
+  .flow-item span { display: block; font-size: .85rem; color: var(--ice); margin-bottom: 3px; }
+  .flow-divider { justify-self: center; color: var(--ice); font-size: 1rem; }
+
+  .guide-layout { display: grid; grid-template-columns: 200px minmax(0, 1fr); align-items: start; gap: 25px; }
+  .rail {
+    padding: 14px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface-deep);
+    position: sticky;
+    top: 16px;
+  }
+  .rail h2 { font-size: .84rem; color: var(--muted); padding: 2px 8px 9px; font-weight: 650; }
+  .chapter-select { display: none; }
+  .chapter-nav { display: grid; gap: 5px; }
+  .chapter-nav button {
+    min-width: 0;
+    padding: 9px 11px;
+    min-height: 59px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    text-align: left;
+    background: transparent;
+    color: var(--ink);
+  }
+  .chapter-nav button:hover { background: #1b2c34; }
+  .chapter-nav button[aria-current="step"] {
+    background: #1a353b;
+    border-color: #4b908e;
+    box-shadow: inset 3px 0 var(--accent);
+  }
+  .chapter-nav strong { font-size: .96rem; display: block; line-height: 1.28; }
+  .chapter-nav small { font-size: .79rem; color: var(--sub); display: block; margin-top: 3px; }
+
+  .chapter-panel { min-width: 0; scroll-margin-top: var(--section-offset); }
+  .chapter-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: 20px;
+    row-gap: 12px;
+    margin-bottom: 14px;
+  }
+  .chapter-title { font-size: clamp(1.85rem, 3vw, 2.35rem); line-height: 1.16; letter-spacing: -.025em; }
+  .chapter-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+  .talent-jump {
+    min-height: 37px;
+    padding: 4px 11px;
+    border: 1px solid #466773;
+    border-radius: 9px;
+    background: #1a3139;
+    color: var(--ice);
+    font-size: .88rem;
+  }
+  .talent-jump:hover { border-color: var(--accent); }
+  .fight-switch {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface-deep);
+  }
+  .fight-switch button {
+    border: 1px solid transparent;
+    border-radius: 8px;
+    min-height: 35px;
+    padding: 2px 13px;
+    background: transparent;
+    color: var(--sub);
+    font-size: .88rem;
+  }
+  .fight-switch button:hover { color: var(--ink); }
+  .fight-switch button[aria-pressed="true"] {
+    border-color: #518a87;
+    color: var(--ice);
+    background: #1d373c;
+    font-weight: 650;
+  }
+
+  .priority {
+    margin-bottom: 22px;
+    display: grid;
+    gap: 3px;
+    border: 1px solid #376069;
+    border-radius: 12px;
+    border-left: 4px solid var(--accent);
+    background: #152a30;
+    padding: 14px 17px;
+  }
+  .priority strong { color: var(--ice); font-size: 1.06rem; font-weight: 720; }
+  .priority p { color: var(--sub); font-size: .95rem; }
+  .skills-heading { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; margin-bottom: 9px; }
+  .skills-heading h3 { font-size: 1.14rem; }
+  .skills-heading span { font-size: .84rem; color: var(--muted); }
+  .skill-list { display: grid; gap: 9px; }
+  .skill {
+    display: grid;
+    grid-template-columns: minmax(148px, .95fr) minmax(0, 2.6fr);
+    align-items: center;
+    gap: 14px;
+    min-height: 75px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 13px;
+    padding: 13px 16px;
+  }
+  .skill h3 { font-size: 1rem; line-height: 1.28; }
+  .role { display: block; margin-top: 3px; color: var(--muted); font-size: .79rem; font-weight: 560; }
+  .skill--freeze h3 { color: #c5f8ff; }
+  .skill--burst h3 { color: #ffdfab; }
+  .skill--utility h3 { color: #d4ddff; }
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .tag {
+    font-size: .86rem;
+    line-height: 1.25;
+    color: var(--sub);
+    padding: 5px 9px;
+    border-radius: 7px;
+    border: 1px solid #384a55;
+    background: #1c2a35;
+  }
+  .tag.fresh { color: #d8fff3; border-color: #4c867c; background: #203b39; }
+  .support-note { margin-top: 6px; color: var(--muted); font-size: .84rem; }
+  .support-note:empty { display: none; }
+  .optional {
+    margin-top: 9px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: var(--surface-deep);
+    padding: 9px 15px;
+  }
+  .optional summary { cursor: pointer; color: var(--sub); font-size: .91rem; }
+  .optional p { margin-top: 7px; color: var(--sub); font-size: .91rem; }
+  .optional p:empty { display: none; }
+
+  .reviews { margin-top: 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .review { padding: 14px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: 13px; }
+  .review h3 { font-size: .98rem; color: var(--ice); margin-bottom: 5px; }
+  .review--gear h3 { color: var(--amber); }
+  .review p { font-size: .92rem; color: var(--sub); }
+  .talent-guide {
+    margin-top: 16px;
+    scroll-margin-top: var(--section-offset);
+    padding: 17px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+  .talent-guide-header { display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 12px; margin-bottom: 11px; }
+  .talent-guide-header h3 { font-size: 1.12rem; }
+  .talent-guide-header span { color: var(--ice); font-size: .84rem; }
+  .native-tree-bar { margin-bottom: 9px; }
+  .native-tree-bar h4 { margin: 0 0 2px; font-size: 1rem; color: var(--ice); }
+  .native-tree-bar p { color: var(--sub); font-size: .89rem; }
+  .native-tree-bar p + p { margin-top: 5px; }
+  .native-tree-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 2.4fr) minmax(185px, 1fr);
+    grid-template-areas: "view order";
+    gap: 12px;
+    align-items: start;
+  }
+  .native-tree-view { grid-area: view; min-width: 0; scroll-margin-top: var(--section-offset); }
+  .tree-touch-controls { display: none; }
+  .native-tree-frame {
+    display: block;
+    width: 100%;
+    height: clamp(400px, 66vh, 620px);
+    border: 1px solid #3b515e;
+    border-radius: 11px;
+    background: #0d0c0b;
+  }
+  .native-tree-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; margin-bottom: 8px; }
+  .native-tree-key { display: flex; flex-wrap: wrap; gap: 2px 12px; color: var(--amber); font-size: .84rem; }
+  .native-tree-key strong { color: var(--ice); }
+  .native-tree-help { margin: 7px 0 0; color: var(--muted); font-size: .84rem; }
+  .native-tree-status { color: var(--ice); }
+  .native-tree-order { grid-area: order; padding: 12px 13px; border: 1px solid var(--line); border-radius: 11px; background: var(--surface-deep); }
+  .native-tree-order-header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 2px 8px; margin-bottom: 8px; }
+  .native-tree-order h4 { margin: 0; font-size: .95rem; color: var(--ice); }
+  .native-tree-order-header span { color: var(--muted); font-size: .8rem; }
+  .tree-attribute-tip { margin-bottom: 8px; color: var(--sub); font-size: .84rem; line-height: 1.45; }
+  .native-tree-order ol { display: grid; gap: 5px; margin: 0; padding-left: 1.6em; }
+  .native-tree-order li { min-width: 0; font-size: .9rem; color: var(--sub); }
+  .native-tree-order li:first-child { color: var(--ice); font-weight: 670; }
+  .native-tree-order li::marker { color: var(--ice); }
+  .tree-step {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2px 6px;
+    width: 100%;
+    padding: 4px 6px;
+    border: 1px solid transparent;
+    border-radius: 7px;
+    background: transparent;
+    color: inherit;
+    text-align: left;
+    line-height: 1.35;
+  }
+  .tree-step-attribute {
+    padding: 2px 5px;
+    border-radius: 5px;
+    background: #263136;
+    color: var(--ink);
+    font-size: .78rem;
+    font-weight: 650;
+    white-space: nowrap;
+  }
+  .tree-step-attribute[data-attribute="力量"] { background: #392c26; color: #f1c3a5; }
+  .tree-step-attribute[data-attribute="敏捷"] { background: #263829; color: #bddeaf; }
+  .tree-step-attribute[data-attribute="智慧"] { background: #283144; color: #c5d4ff; }
+  .tree-step:hover, .tree-step[aria-current="location"] {
+    border-color: #4b908e;
+    background: #1a353b;
+    color: var(--ice);
+  }
+  .pager { min-height: 60px; display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 8px; }
+  .pager button {
+    border-radius: 9px;
+    padding: 6px 14px;
+    min-height: 40px;
+    background: #1a3139;
+    border: 1px solid #466773;
+    color: var(--ink);
+    font-size: .9rem;
+  }
+  .pager button:hover:not(:disabled) { border-color: var(--accent); }
+  .pager button:disabled { visibility: hidden; }
+  .rail-links { display: grid; gap: 7px; margin-top: 9px; }
+  .rail-action {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    min-height: 39px;
+    padding: 3px 9px;
+    border: 1px solid #466773;
+    border-radius: 9px;
+    background: #1a3139;
+    color: var(--ice);
+    font-size: .88rem;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .rail-action:hover, .shop-copy:hover { border-color: var(--accent); }
+  .rail-action--gear { border-color: #66573d; color: var(--amber); }
+  .review-link { font-size: .89rem; }
+  .review-link:not([hidden]) { display: inline-block; margin-top: 6px; }
+  .map-gear, .shop-regex {
+    margin-top: 7px;
+    padding: 17px;
+    scroll-margin-top: var(--section-offset);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+  .map-gear h2 { font-size: 1.25rem; }
+  .gear-intro { margin-top: 5px; color: var(--sub); font-size: .92rem; }
+  .gear-nav { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 11px; }
+  .gear-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    padding: 4px 10px;
+    border: 1px solid #466773;
+    border-radius: 8px;
+    background: #1a3139;
+    font-size: .86rem;
+    text-decoration: none;
+  }
+  .gear-nav a:hover { border-color: var(--accent); }
+  .gear-group { margin-top: 18px; scroll-margin-top: var(--section-offset); }
+  .gear-group h3 { margin-bottom: 8px; font-size: 1.03rem; }
+  .gear-stages, .gear-slots, .gear-recipes { display: grid; gap: 9px; }
+  .gear-stages { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .gear-slots, .gear-recipes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gear-card {
+    min-width: 0;
+    padding: 11px 12px;
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    background: var(--surface-deep);
+    color: var(--sub);
+    font-size: .9rem;
+  }
+  .gear-card h4 { margin: 0 0 5px; color: var(--ice); font-size: .96rem; }
+  .gear-stages .gear-card h4 { color: var(--amber); }
+  .gear-card strong { color: var(--ink); }
+  .gear-card p + p { margin-top: 5px; }
+  .gear-card ol { margin: 0; padding-left: 1.35em; }
+  .gear-card li + li { margin-top: 4px; }
+  .gear-note { margin-top: 8px; color: var(--sub); font-size: .85rem; }
+  .shop-regex h3 { font-size: 1.12rem; }
+  .shop-help { margin-top: 5px; color: var(--sub); font-size: .91rem; }
+  .shop-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; margin-top: 12px; }
+  .shop-card { min-width: 0; padding: 11px 12px; border: 1px solid var(--line); border-radius: 11px; background: var(--surface-deep); }
+  .shop-card-header { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-bottom: 6px; }
+  .shop-card h4 { font-size: .95rem; margin: 0; color: var(--ice); }
+  .shop-copy {
+    padding: 3px 9px;
+    min-height: 32px;
+    flex-shrink: 0;
+    background: #1a3139;
+    border: 1px solid #466773;
+    border-radius: 7px;
+    color: var(--ink);
+    font-size: .83rem;
+  }
+  .shop-pattern {
+    display: block;
+    width: 100%;
+    min-height: 41px;
+    margin: 0;
+    padding: 7px 8px;
+    resize: none;
+    overflow-wrap: anywhere;
+    border: 1px solid #384a55;
+    border-radius: 7px;
+    background: #1a2832;
+    color: var(--ink);
+    font: .87rem/1.35 ui-monospace, "SFMono-Regular", Consolas, monospace;
+  }
+  .shop-card p { color: var(--sub); margin-top: 6px; font-size: .85rem; }
+  .shop-status { color: var(--ice); margin-top: 8px; font-size: .85rem; }
+  .shop-status:empty { margin-top: 0; }
+  .shop-note { margin-top: 8px; color: var(--muted); font-size: .84rem; }
+  .sources {
+    margin: 19px 0 28px;
+    padding: 13px 0 0;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: .84rem;
+  }
+  .source-links { display: flex; flex-wrap: wrap; gap: 5px 15px; margin-top: 5px; }
+  .source-links a { color: var(--sub); }
+  .source-links a:hover { color: var(--ice); }
+  .site-footer {
+    padding: 16px 12px 20px;
+    border-top: 1px solid var(--line);
+    text-align: center;
+    font-size: .84rem;
+  }
+  .site-footer a { color: var(--muted); }
+  .site-footer a:hover { color: var(--ice); }
+
+  @media (max-width: 880px) {
+    .wrap { width: calc(100% - 36px); }
+    .guide-layout { grid-template-columns: 155px minmax(0, 1fr); gap: 16px; }
+    .hero { padding: 27px; }
+    .hero .flow { gap: 7px; }
+    .skill { grid-template-columns: minmax(126px, .95fr) minmax(0, 2.45fr); }
+  }
+  @media (max-width: 660px) {
+    :root { --section-offset: 72px; }
+    .wrap { width: calc(100% - 24px); }
+    .masthead .wrap { min-height: 56px; gap: 8px; padding-block: 6px; }
+    .masthead-label { flex-direction: column; align-items: flex-start; gap: 2px; }
+    .brand { gap: 9px; font-size: .85rem; }
+    .season { font-size: .78rem; }
+    .hero { grid-template-columns: 1fr; margin-block: 12px; padding: 14px; gap: 12px; min-height: 0; border-radius: 15px; }
+    .hero h1 { font-size: 1.8rem; }
+    .hero p { font-size: .9rem; margin-top: 5px; }
+    .flow-item { padding: 8px 11px; }
+    .flow-item strong { font-size: .93rem; }
+    .flow-item span { font-size: .78rem; }
+    .guide-layout { display: block; }
+    .rail {
+      top: 0;
+      z-index: 5;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 8px;
+      padding: 6px;
+      margin-bottom: 14px;
+      border-radius: 11px;
+    }
+    .rail h2, .chapter-nav { display: none; }
+    .chapter-select {
+      display: block;
+      min-width: 0;
+      width: 100%;
+      min-height: 44px;
+      padding-inline: 10px;
+      border: 1px solid #466773;
+      border-radius: 8px;
+      background: #1a3139;
+      color: var(--ink);
+      font: inherit;
+      font-weight: 650;
+    }
+    .rail-links { grid-template-columns: repeat(2, auto); gap: 5px; margin-top: 0; }
+    .rail-action { min-height: 44px; padding-inline: 7px; }
+    .chapter-title { font-size: 1.7rem; }
+    .chapter-header { gap: 10px; }
+    .fight-switch { padding: 2px; gap: 2px; }
+    .talent-jump, .fight-switch button { min-height: 44px; padding-inline: 8px; }
+    .priority { padding: 11px 13px; margin-bottom: 17px; }
+    .skill { grid-template-columns: 1fr; gap: 6px; padding: 11px 13px; }
+    .role { margin-top: 0; }
+    .reviews { grid-template-columns: 1fr; }
+    .talent-guide { padding: 12px; }
+    .native-tree-layout { grid-template-columns: minmax(0, 1fr); grid-template-areas: "order" "view"; }
+    .native-tree-order ol { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2em; }
+    .tree-step { min-height: 44px; padding-inline: 3px; column-gap: 3px; }
+    .tree-step-attribute { padding-inline: 3px; }
+    .tree-touch-controls {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 7px;
+      color: var(--muted);
+      font-size: .85rem;
+    }
+    .tree-touch-controls button { flex: none; }
+    .tree-touch-controls button[aria-pressed="true"] { border-color: var(--accent); background: #25534e; }
+    .native-tree-frame { height: clamp(250px, 46vh, 440px); height: clamp(250px, 46svh, 440px); }
+    .native-tree-view:not(.is-active) .native-tree-frame { pointer-events: none; }
+    .native-tree-input-help { display: none; }
+    .map-gear, .shop-regex { padding: 12px; }
+    .gear-stages, .gear-slots, .gear-recipes { grid-template-columns: minmax(0, 1fr); }
+    .gear-nav a { min-height: 44px; }
+    .shop-grid { grid-template-columns: 1fr; }
+    .shop-copy, .pager button { min-height: 44px; }
+    .shop-pattern { font-size: 1rem; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior: auto !important; }
+  }
+</style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <div class="masthead-label">
+        <div class="brand"><span class="mark" aria-hidden="true"></span>流放之路 2</div>
+        <div class="season">国服 1.0 · 12 月 12 日开赛</div>
+      </div>
+      <a class="home-link" href="http://niou126.cn/">返回首页</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav class="guide-tabs" aria-label="攻略页签">
+      <a href="#page-title" aria-current="page">开荒</a>
+      <a href="mercenary-ice-crossbow-endgame.html">异界进阶</a>
+    </nav>
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">佣兵冰弩开荒</h1>
+        <p>逐章查看技能、辅助宝石、天赋和换弩时机。</p>
+      </div>
+      <div class="flow" aria-label="先用永冻弩箭冻结，再用碎裂弹药炸冰">
+        <div class="flow-item"><span>先冻结</span><strong>永冻弩箭</strong></div>
+        <span class="flow-divider" aria-hidden="true">→</span>
+        <div class="flow-item"><span>再炸冰</span><strong>碎裂弹药</strong></div>
+      </div>
+    </section>
+
+    <div class="guide-layout">
+      <aside class="rail" aria-labelledby="chapter-menu">
+        <h2 id="chapter-menu">开荒章节</h2>
+        <nav id="chapter-nav" class="chapter-nav" aria-label="开荒章节"></nav>
+        <select id="chapter-select" class="chapter-select" aria-label="选择开荒章节"></select>
+        <div class="rail-links">
+          <a class="rail-action rail-action--gear" href="#map-gear">异界装备</a>
+          <button id="shop-jump" class="rail-action" type="button" aria-controls="shop-regex">商店正则</button>
+        </div>
+      </aside>
+
+      <section class="chapter-panel" id="chapter-panel" aria-labelledby="chapter-title">
+        <div class="chapter-header">
+          <h2 class="chapter-title" id="chapter-title" tabindex="-1"></h2>
+          <div class="chapter-actions">
+            <button id="talent-jump" class="talent-jump" type="button" aria-controls="talent-guide">天赋图</button>
+            <div class="fight-switch" role="group" aria-label="碎裂弹药配石场景">
+              <button type="button" data-mode="boss" aria-pressed="true">打首领</button>
+              <button type="button" data-mode="clear" aria-pressed="false">清小怪</button>
+            </div>
+          </div>
+        </div>
+        <div class="priority">
+          <strong id="chapter-priority"></strong>
+          <p id="chapter-action"></p>
+        </div>
+        <div class="skills-heading">
+          <h3>当前技能与辅助</h3>
+          <span>辅助从左往右优先装，亮色是本章新增或升级</span>
+        </div>
+        <div class="skill-list" id="skill-list" aria-live="polite"></div>
+        <details class="optional" id="optional">
+          <summary>可选技能与打法</summary>
+          <p id="optional-text"></p>
+        </details>
+        <div class="reviews">
+          <section class="review">
+            <h3>天赋怎么点</h3>
+            <p id="chapter-passives"></p>
+          </section>
+          <section class="review review--gear">
+            <h3>换弩与装备</h3>
+            <p id="chapter-gear"></p>
+            <a id="chapter-map-gear" class="review-link" href="#map-gear" hidden>查看异界装备推荐</a>
+          </section>
+        </div>
+        <section id="talent-guide" class="talent-guide" aria-labelledby="talent-guide-title">
+          <div class="talent-guide-header">
+            <h3 id="talent-guide-title" tabindex="-1">佣兵天赋盘</h3>
+            <span>附件原版 1.0.0 天赋盘 · 只读</span>
+          </div>
+          <div class="native-tree-bar">
+            <h4 id="talent-stage-title"></h4>
+            <p id="talent-route-note"></p>
+            <p id="talent-point-budget" hidden></p>
+          </div>
+          <div class="native-tree-layout">
+            <div class="native-tree-order">
+              <div class="native-tree-order-header">
+                <h4>本章选点顺序</h4>
+                <span>点名称定位</span>
+              </div>
+              <p id="tree-attribute-tip" class="tree-attribute-tip" hidden>按下一把弩和要升的宝石补属性，缺哪项就改选哪项。装备已补够需求时，选力量加生命。命中偏低就选敏捷。</p>
+              <ol id="tree-step-list"></ol>
+            </div>
+            <div id="native-tree-view" class="native-tree-view">
+              <div class="tree-touch-controls">
+                <button id="tree-touch-toggle" class="talent-jump" type="button" aria-pressed="false" aria-controls="native-tree-frame">操作天赋盘</button>
+                <p>开启后可点节点看属性，也可拖动和双指缩放。再按一次退出。</p>
+              </div>
+              <div class="native-tree-toolbar">
+                <p class="native-tree-key"><strong>青色编号是本章要点的天赋</strong><span>金色是已走过的路线</span></p>
+                <button id="tree-overview" class="talent-jump" type="button" aria-controls="native-tree-frame">本章全图</button>
+              </div>
+              <iframe id="native-tree-frame" data-src="mercenary-ice-crossbow-tree-b33e0dba6d32.html" class="native-tree-frame" title="流放之路 2 1.0.0 佣兵天赋盘，按章只读" sandbox="allow-scripts" referrerpolicy="no-referrer"></iframe>
+              <p class="native-tree-help"><span class="native-tree-input-help">悬停看属性，可拖动和缩放。</span><span id="native-tree-status" class="native-tree-status" role="status"></span></p>
+            </div>
+          </div>
+        </section>
+        <div class="pager" aria-label="前后章节">
+          <button id="prev" type="button">上一章</button>
+          <button id="next" type="button">下一章</button>
+        </div>
+        <section id="map-gear" class="map-gear" aria-labelledby="map-gear-title" tabindex="-1">
+          <h2 id="map-gear-title">异界装备推荐</h2>
+          <p class="gear-intro">单主弩从 T1 打到 T15。先解决跑速和抗性，再把主要预算留给主弩。</p>
+          <nav class="gear-nav" aria-label="异界装备推荐目录">
+            <a href="#gear-stages">换装顺序</a>
+            <a href="#gear-affixes">买装词条</a>
+            <a href="#gear-crafting">底子与精华</a>
+          </nav>
+
+          <section id="gear-stages" class="gear-group" aria-labelledby="gear-stages-title" tabindex="-1">
+            <h3 id="gear-stages-title">按阶段换装</h3>
+            <div class="gear-stages">
+              <article class="gear-card">
+                <h4>T1–T5 · 先跑起来</h4>
+                <p><strong>跑速鞋 → 戒指、腰带补抗 → 换过渡弩。</strong>鞋先搜 25% 移速。进图看面板，把火、冰、闪电抗性补到 75%。旧弩还能稳定冻住就继续用，冻得慢再换高物理或冰伤弩。</p>
+              </article>
+              <article class="gear-card">
+                <h4>T6–T10 · 主弩成型</h4>
+                <p><strong>先换主弩，再换胸甲。</strong>角色到 72 级就可以看雕饰战弩，先检查 82 力和 82 敏。拿到带额外装填的高底伤弩后，用高护甲闪避胸甲补生命和缺抗。卡生存时先换胸甲。</p>
+              </article>
+              <article class="gear-card">
+                <h4>T11–T15 · 补最后的缺口</h4>
+                <p><strong>先补混沌抗和生命，再升级手套、戒指。</strong>混沌抗先脱负，三元素抗继续维持 75%。首领冻不住就查弩的冰伤与冻结积蓄，冻得住却炸不动就补主弩伤害、投射物等级和首饰点伤。</p>
+              </article>
+            </div>
+          </section>
+
+          <section id="gear-affixes" class="gear-group" aria-labelledby="gear-affixes-title" tabindex="-1">
+            <h3 id="gear-affixes-title">交易按部位搜</h3>
+            <div class="gear-slots">
+              <article class="gear-card">
+                <h4>主弩</h4>
+                <p><strong>附加物理伤害＋物理伤害提高 %。</strong>也比较高冰霜点伤的弩。交易可先按物理 DPS 排序，再筛所有投射物技能等级 +3～4，预算紧放宽到 +2。</p>
+                <p>同档看攻击速度、额外装填和装填速度。两把弩接近时，用永冻弩箭试哪把更容易冻住硬怪。</p>
+              </article>
+              <article class="gear-card">
+                <h4>鞋子</h4>
+                <p><strong>25%～30% 移速</strong>优先，再加最大生命和缺的抗性。冲 T15 时优先留能同时保住跑速和抗性的鞋。</p>
+              </article>
+              <article class="gear-card">
+                <h4>胸甲</h4>
+                <p><strong>高护甲和闪避＋最大生命＋缺的抗性。</strong>想多开常驻技能时，精魂补到够开为止。</p>
+              </article>
+              <article class="gear-card">
+                <h4>头盔</h4>
+                <p><strong>最大生命＋两条有用的抗性。</strong>同档优先护甲、闪避更高的底子。差属性才能穿装备时，这个部位也能补。</p>
+              </article>
+              <article class="gear-card">
+                <h4>手套</h4>
+                <p><strong>攻击附加冰霜或物理伤害＋攻击速度。</strong>先保住缺的抗性，预算够再一起买生命。</p>
+              </article>
+              <article class="gear-card">
+                <h4>戒指 ×2</h4>
+                <p><strong>攻击附加冰霜或物理伤害＋最大生命＋缺的抗性。</strong>赶着补抗就用抗性底，有智慧缺口就一起筛。首领战经常空蓝时可搜魔力再生率。</p>
+              </article>
+              <article class="gear-card">
+                <h4>项链</h4>
+                <p>先搜<strong>最大生命＋缺的属性或抗性</strong>。抗性够了再加所有投射物技能等级 +2～3。精魂按常驻技能缺口筛。</p>
+              </article>
+              <article class="gear-card">
+                <h4>腰带</h4>
+                <p><strong>最大生命＋两条有用的抗性。</strong>优先用它补混沌抗。其它词条够用时再看护符槽和药剂充能。</p>
+              </article>
+              <article class="gear-card">
+                <h4>珠宝</h4>
+                <p>开了珠宝孔再买。<strong>冻得慢找冻结积蓄。</strong>冻结稳定就挑战弩伤害、投射物伤害或战弩攻速，先买两条有用的。</p>
+              </article>
+            </div>
+            <p class="gear-note">这些是玩家交易筛选词，城镇 NPC 搜索式在下方「商店正则」。</p>
+          </section>
+
+          <section id="gear-crafting" class="gear-group" aria-labelledby="gear-crafting-title" tabindex="-1">
+            <h3 id="gear-crafting-title">自己做装</h3>
+            <div class="gear-recipes">
+              <article class="gear-card">
+                <h4>主弩 · 强效磨蚀精华</h4>
+                <ol>
+                  <li>中图优先找<strong>蓝色雕饰战弩</strong>。过渡期用当前能穿、物理底伤高的蓝弩。</li>
+                  <li>选已有<strong>物理伤害提高 %</strong>的底子。能同时带投射物等级或攻速更好。</li>
+                  <li>用<strong>强效磨蚀精华</strong>升黄，补一条物理点伤。成品满意再补品质和物理符文。</li>
+                </ol>
+                <p>想做冰伤版，可用带技能等级或攻速的蓝弩，配<strong>强效冰霜精华</strong>加冰霜点伤，换好后试冻结手感。</p>
+              </article>
+              <article class="gear-card">
+                <h4>鞋、胸甲、头盔、手套 · 身躯精华</h4>
+                <p><strong>鞋</strong>找已有移速的蓝鞋，最好还带所缺抗性。<strong>胸甲和头盔</strong>找护甲闪避底，蓝装先留一条高抗。<strong>手套</strong>找带攻击点伤的蓝底。</p>
+                <p>已有好词条、缺生命，就用<strong>身躯精华或强效身躯精华</strong>升黄补生命。</p>
+              </article>
+              <article class="gear-card">
+                <h4>戒指、腰带 · 按抗性选精华</h4>
+                <p><strong>戒指</strong>用对应缺抗的底子，蓝装优先留攻击点伤。<strong>腰带</strong>用带护符槽、有高生命词条的蓝底。</p>
+                <p>缺火抗用<strong>绝缘</strong>，缺冰抗用<strong>熔解</strong>，缺电抗用<strong>接地</strong>，缺混沌抗用<strong>摧灭</strong>。按预算选普通或强效精华。</p>
+              </article>
+              <article class="gear-card">
+                <h4>项链 · 身躯精华</h4>
+                <p>缺智慧时选<strong>海玉项链</strong>。其它情况按缺的属性或精魂选底子。蓝项链优先留投射物等级、精魂或缺抗中的一项，用<strong>身躯精华或强效身躯精华</strong>补生命。</p>
+              </article>
+            </div>
+            <p class="gear-note"><strong>买底前看实物。</strong>1.0 补丁末尾把「额外装填一发」给了浸漆战弩和雕饰战弩。苍凉战弩的新版底子词条是冷却回复，仍可按实物伤害比较。</p>
+            <p class="gear-note">普通和强效精华这几套做法都从蓝装起手。完美精华用在黄装上会移除一条随机词缀，保留现有好词时先核对工艺说明。</p>
+            <div class="source-links" aria-label="异界装备资料来源">
+              <a href="https://poe2db.tw/us/Version_1.0.0" target="_blank" rel="noopener">1.0 补丁与追加改动</a>
+              <a href="https://poe2db.tw/cn/Crossbows" target="_blank" rel="noopener">战弩底子与需求</a>
+              <a href="https://poe2db.tw/cn/Essence" target="_blank" rel="noopener">精华词条与适用部位</a>
+              <a href="https://poe2db.tw/cn/Resistances" target="_blank" rel="noopener">抗性词条</a>
+              <a href="https://poe2db.tw/us/Projectile" target="_blank" rel="noopener">投射物等级词条</a>
+            </div>
+          </section>
+        </section>
+        <section id="shop-regex" class="shop-regex" aria-labelledby="shop-title">
+          <h3 id="shop-title" tabindex="-1">国服 NPC 商店正则</h3>
+          <p class="shop-help">打开城镇商人的购买页，把整行连同英文引号贴进搜索框。命中的商品会高亮。</p>
+          <div class="shop-grid">
+            <div class="shop-card">
+              <div class="shop-card-header">
+                <h4>开荒通用扫店</h4>
+                <button class="shop-copy" type="button" aria-label="复制开荒通用扫店正则">复制</button>
+              </div>
+              <textarea class="shop-pattern" rows="2" readonly spellcheck="false" aria-label="开荒通用扫店正则">"战弩|移动速度|抗性|最大生命"</textarea>
+              <p>进城先扫一遍，白底战弩也会亮。</p>
+            </div>
+            <div class="shop-card">
+              <div class="shop-card-header">
+                <h4>带点伤的战弩</h4>
+                <button class="shop-copy" type="button" aria-label="复制战弩点伤正则">复制</button>
+              </div>
+              <textarea class="shop-pattern" rows="2" readonly spellcheck="false" aria-label="战弩点伤正则">"战弩" "附加.*(物理|冰霜|冰冷)伤害"</textarea>
+              <p>16 级和 33～38 级换弩时用，找附加物理或冰伤的战弩。</p>
+            </div>
+            <div class="shop-card">
+              <div class="shop-card-header">
+                <h4>戒指和手套点伤</h4>
+                <button class="shop-copy" type="button" aria-label="复制戒指和手套点伤正则">复制</button>
+              </div>
+              <textarea class="shop-pattern" rows="2" readonly spellcheck="false" aria-label="戒指和手套点伤正则">"攻击附加.*(物理|冰霜|冰冷)伤害"</textarea>
+              <p>高亮后看部位，优先捡适合当前配装的戒指和手套。</p>
+            </div>
+            <div class="shop-card">
+              <div class="shop-card-header">
+                <h4>跑速鞋和防具</h4>
+                <button class="shop-copy" type="button" aria-label="复制跑速鞋和防具正则">复制</button>
+              </div>
+              <textarea class="shop-pattern" rows="2" readonly spellcheck="false" aria-label="跑速鞋和防具正则">"移动速度|抗性|最大生命"</textarea>
+              <p>找带移速的鞋子，或有生命、所缺抗性的防具。</p>
+            </div>
+          </div>
+          <p id="shop-status" class="shop-status" role="status"></p>
+          <p class="shop-note">按国服简中词条整理，1.0 客户端内待实测。点伤式没有命中时，先用通用扫店式找战弩，再看面板伤害。</p>
+        </section>
+        <noscript>请启用浏览器的 JavaScript 来切换章节。</noscript>
+        <footer class="sources">
+          天赋盘来自你提供的 1.0.0 中文离线模拟器。章节点法按官方预览连线核对，是开荒建议，实际表现待正式服实测。
+          <div class="source-links">
+            <a href="https://docs.qq.com/doc/DWEd5Z0pNbEx4YnBz" target="_blank" rel="noopener">中文开荒指南</a>
+            <a href="https://mobalytics.gg/poe-2/profile/silent-flower-tbzp8y/builds/96bf1f61-11f2-42c8-a96c-6c31c89e3ed6" target="_blank" rel="noopener">12 月 8 日构筑原页</a>
+            <a href="https://pathofexile2.com/community/post/683" target="_blank" rel="noopener">1.0 官方补丁</a>
+            <a href="https://www.poe2wiki.net/wiki/Passive_skill_tree" target="_blank" rel="noopener">天赋点获得规则</a>
+            <a href="https://waypost.gg/poe-2/campaign" target="_blank" rel="noopener">剧情奖励版本说明</a>
+            <a href="https://github.com/grindinggear/poe2-skilltree-export/commit/73854d1d3484e99dac5a4f82f3b6e0ab9ee45c18" target="_blank" rel="noopener">官方 1.0.0 天赋盘预览</a>
+            <a href="https://poe2cn.caimogu.cc/p/Shard_Scavenger.html" target="_blank" rel="noopener">碎片回收资料</a>
+            <a href="https://mobalytics.gg/poe-2/guides/regex" target="_blank" rel="noopener">商店搜索语法</a>
+            <a href="https://www.gamersky.com/handbook/202606/2152407.shtml" target="_blank" rel="noopener">国服商店搜索示例</a>
+          </div>
+        </footer>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2026047780号</a>
+  </footer>
+<script type="application/json" id="tree-data">[{"nodes":[59915,2455,48588,13081,44605],"focus":[50986,59915,2455,48588,13081,44605],"start":1,"steps":[[59915,"投射物伤害"],[2455,"投射物伤害"],[48588,"投射物伤害"],[13081,"投射物伤害"],[44605,"无情冷面"]]},{"nodes":[59915,2455,48588,13081,44605,8092,59028,41210,43578,49657,63526,60191,14602],"focus":[44605,8092,59028,41210,43578,49657,63526,60191,14602],"start":6,"steps":[[8092,"投射物伤害"],[59028,"投射物伤害"],[41210,"弹射"],[43578,"投射物伤害"],[49657,"属性","力量"],[63526,"属性","敏捷"],[60191,"弩箭速度"],[14602,"专精射击"]]},{"nodes":[59915,2455,48588,13081,44605,8092,59028,41210,43578,49657,63526,60191,14602,58109,14340,26786,42250,16484,18923,17118,62510,56818,43423],"focus":[49657,58109,14340,26786,42250,16484,18923,17118,62510,56818,43423],"start":14,"steps":[[58109,"属性","敏捷"],[14340,"属性","智慧"],[26786,"属性","力量"],[42250,"属性","敏捷"],[16484,"属性","力量"],[18923,"属性","智慧"],[17118,"属性","智慧"],[62510,"元素攻击伤害"],[56818,"元素攻击伤害"],[43423,"刚胆化身"]]},{"nodes":[59915,2455,48588,13081,44605,8092,59028,41210,43578,49657,63526,60191,14602,58109,14340,26786,42250,16484,18923,17118,62510,56818,43423,18882,30047,21280,28050,60505,65009,29517,32701,21746,43691,24647,53149,32683],"focus":[26786,18882,30047,21280,28050,60505,65009,29517,32701,21746,43691,24647,53149,32683],"start":24,"steps":[[18882,"属性","力量"],[30047,"属性","敏捷"],[21280,"属性","力量"],[28050,"属性","敏捷"],[60505,"属性","智慧"],[65009,"属性","力量"],[29517,"属性","敏捷"],[32701,"属性","智慧"],[21746,"属性","力量"],[43691,"属性","敏捷"],[24647,"属性","智慧"],[53149,"冻结积蓄"],[32683,"群山的精华"]]},{"nodes":[59915,2455,48588,13081,44605,8092,59028,41210,43578,49657,63526,60191,14602,58109,14340,26786,42250,16484,18923,17118,62510,56818,43423,18882,30047,21280,28050,60505,65009,29517,32701,21746,43691,24647,53149,32683,6772,16460,28992,51336,64140,3985,43877,51522,56493,56045,61196,58329,31950,21080,1869,27095,48658],"focus":[60505,56818,32701,24647,6772,16460,28992,51336,64140,3985,43877,51522,56493,56045,61196,58329,31950,21080,1869,27095,48658],"start":37,"steps":[[6772,"属性","智慧"],[16460,"属性","力量"],[28992,"娴熟本能"],[51336,"元素攻击伤害"],[64140,"元素攻击伤害"],[3985,"自然之力"],[43877,"攻击速度"],[51522,"攻击速度"],[56493,"灵敏连击"],[56045,"属性","智慧"],[61196,"属性","智慧"],[58329,"属性","智慧"],[31950,"属性","智慧"],[21080,"冻结积蓄"],[1869,"冻结积蓄"],[27095,"冻结积蓄"],[48658,"碎冰"]]},{"nodes":[59915,2455,48588,13081,44605,8092,59028,41210,43578,49657,63526,60191,14602,58109,14340,26786,42250,16484,18923,17118,62510,56818,43423,18882,30047,21280,28050,60505,65009,29517,32701,21746,43691,24647,53149,32683,6772,16460,28992,51336,64140,3985,43877,51522,56493,56045,61196,58329,31950,21080,1869,27095,48658,97,52442,34061,56910,38779,44836,61312,48401,35987,30820,25170,19442,32545,34233,59281,14394,35743],"focus":[59915,44605,21280,26786,61196,58109,97,52442,34061,56910,38779,44836,61312,48401,35987,30820,25170,19442,32545,34233,59281,14394,35743],"start":54,"steps":[[97,"攻击速度"],[52442,"攻击速度"],[34061,"护甲和闪避"],[56910,"历战老兵"],[38779,"护甲和闪避"],[44836,"不惧疼痛"],[61312,"属性","力量"],[48401,"属性","智慧"],[35987,"模糊身影"],[30820,"攻击伤害和技能持续时间"],[25170,"攻击伤害和技能持续时间"],[19442,"鏖战不息"],[32545,"技能速度"],[34233,"行云流水"],[59281,"护甲和闪避"],[14394,"护甲和闪避"],[35743,"萨奇沃之皮"]]},{"nodes":[59915,2455,48588,13081,44605,8092,59028,41210,43578,49657,63526,60191,14602,58109,14340,26786,42250,16484,18923,17118,62510,56818,43423,18882,30047,21280,28050,60505,65009,29517,32701,21746,43691,24647,53149,32683,6772,16460,28992,51336,64140,3985,43877,51522,56493,56045,61196,58329,31950,21080,1869,27095,48658,97,52442,34061,56910,38779,44836,61312,48401,35987,30820,25170,19442,32545,34233,59281,14394,35743,44014,11855,30829,56999,46782,53698,20916,38814,39298,21274,3995,12311,64119],"focus":[42250,21746,17118,44014,11855,30829,56999,46782,53698,20916,38814,39298,21274,3995,12311,64119],"start":71,"steps":[[44014,"命中"],[11855,"命中"],[30829,"命中"],[56999,"锁定"],[46782,"攻击伤害"],[53698,"攻击伤害"],[20916,"致盲打击"],[38814,"属性","智慧"],[39298,"属性","智慧"],[21274,"属性","力量"],[3995,"战弩装填速度"],[12311,"战弩装填速度"],[64119,"快速装填"]]}]</script>
+<script>
+  const chapters = [
+    {
+      id: 'act-1', title: '第一章', menu: '凑齐两种弹药',
+      priority: '先拿永冻弩箭和碎裂弹药',
+      action: '拿到两种弹药后，先冻住再炸。打首领先放寒霜爆。',
+      stage: 'early', fresh: ['霜咬 I', '元素武装 I', '范围集中', '范围扩大 I', '快速施法 I'],
+      passives: "先走 4 个投射物伤害小点，第 5 点拿「无情冷面」。这五点已按 1.0 的连线核对。",
+      gear: '拼凑战弩就能启动。优先看弩上的附加物理、冰霜伤害。新弩能更快冻住敌人或炸出更高伤害就换。',
+      optional: '有精魂余量可开灰烬之捷，清怪可接范围扩大 I。先配好两种弹药，再补赶路技能。'
+    },
+    {
+      id: 'act-2', title: '第二章', menu: '16 级看武器',
+      priority: '补冰冻印记，约 16 级检查弩',
+      action: '拿到冰冻印记后，打难冻的首领先挂印记。条件合适可以做第一次升华试炼。',
+      stage: 'middle', fresh: ['元素武装 II', '快速攻击 I', '强力曝露'], newMark: true,
+      passives: "先拿「弹射」，再走到「专精射击」。路上的属性点按武器和宝石需求补力敏，寒霜爆缺智慧时先补智慧。",
+      gear: '约 16 级查商店和掉落。已有好弩可以继续用，伤害掉下来了就优先把预算留给武器。',
+      optional: '新版切到另一种弹药时，原弹药会在后台装填。首领冻结还在时，继续打碎裂弹药。'
+    },
+    {
+      id: 'act-3', title: '第三章', menu: '开启碎片回收',
+      priority: '8 阶精魂宝石优先开碎片回收',
+      action: '留 30 精魂给碎片回收。消耗冻结触发后会马上装填，短时间射击不耗弹。',
+      stage: 'recycle', fresh: ['元素集中', '持续时间延长 II', '持续时间延长'],
+      passives: "从「专精射击」途中经过的属性点分支，走向「刚胆化身」，它有 25% 冻结积蓄。点数少时先补伤害和换弩。",
+      gear: '旧弩乏力就约 33 级先换。还能顺推就约 38 级再找提升。戒指和手套也可以补附加伤害。',
+      optional: '元素集中只装碎裂弹药。它会让被辅助的技能无法施加冻结。'
+    },
+    {
+      id: 'act-4', title: '第四章', menu: '升级主链辅助',
+      priority: '升级霜咬、快速攻击和快速施法',
+      action: '有新辅助孔先加主链。霜咬 II 和快速攻击 II 到手就替换低阶宝石。',
+      stage: 'full', fresh: ['霜咬 II', '快速攻击 II', '冰霜协调', '从容不迫', '快速施法 II'],
+      passives: "从第三章经过的属性路口转向「群山的精华」，再补冻结积蓄和附加冰伤。路较长，按实有点数分段走。",
+      gear: '进章检查弩的伤害，防具开始补生命和抗性。鞋子优先看移速。',
+      optional: '有紧急装填可以留给首领的炸冰窗口。冻结仍在时继续炸，冻结消失再切回永冻弩箭。'
+    },
+    {
+      id: 'act-5', title: '第五章', menu: '排查冻结与爆发',
+      priority: '沿用主链，按卡关原因补伤害',
+      action: '冻得慢就先补弩的冰伤或冻结积蓄。冻得住但炸不动，就检查碎裂弹药等级、辅助孔和武器伤害。',
+      stage: 'full', fresh: [],
+      passives: '先拿「娴熟本能」，接着点「自然之力」补元素穿透、「灵敏连击」补攻速和闪避，最后走到「碎冰」补冻结积蓄。',
+      gear: '武器仍按实战换。伤害够用就优先补防具上的生命和抗性。',
+      optional: '首领的同一次冻结默认可消耗三次。旧版碎裂弹药对首领的额外 50% 爆炸击中伤害已移除。'
+    },
+    {
+      id: 'act-6', title: '第六章', menu: '备好异界防具',
+      priority: '保留冰弩，进异界前补齐抗性',
+      action: '继续用寒霜爆、冰冻印记、永冻弩箭和碎裂弹药打硬怪。有空孔再补辅助。',
+      stage: 'full', fresh: [],
+      passives: '先补「历战老兵」和「不惧疼痛」，再走「模糊身影」补移速。「鏖战不息」和「行云流水」补输出与手感，最后用「萨奇沃之皮」补护甲、闪避和闪电抗性。',
+      gear: '检查主弩、生命、元素抗性和移速鞋。开荒阶段一把好弩够用。',
+      optional: '原文的近战 II 和冰冻印记接充能印记属于后续可试的选项。第五、六章是按原文过渡建议整理，实际手感以正式服为准。'
+    },
+    {
+      id: 'maps', title: '初进异界', menu: '按场景切辅助',
+      priority: '清怪扩范围，打王换回集中',
+      action: '右上切换场景即可查看碎裂弹药怎么连。低图先看弩能否稳定冻结和炸冰。',
+      stage: 'full', fresh: [],
+      passives: '先点「锁定」补命中和对首领的伤害，再点「致盲打击」补攻击伤害。最后 6 点走「快速装填」。点数少或装填够快时，这 6 点往后放。',
+      pointBudget: '可用点数 = 角色等级 − 1 + 已领剧情点。60 级光升级就有 59 点。若拿齐抢先体验版的 24 点奖励，60 级有 83 点、65 级有 88 点。1.0 换成六章剧情，正式服奖励总数待核实。',
+      gear: '低图先补跑速和三抗。中图升级主弩，冲 T15 时再补戒指、手套和混沌抗。',
+      optional: '碎片回收触发有间隔。消耗冻结后留意增益，在短暂的免费射击时间里接炸冰。'
+    }
+  ];
+
+  const $ = id => document.getElementById(id);
+  const nav = $('chapter-nav');
+  const chapterSelect = $('chapter-select');
+  const modes = [...document.querySelectorAll('[data-mode]')];
+  let mode = 'boss';
+  let selectedChapter = 0;
+  const nativeTalentTree = connectNativeTalentTree();
+
+  const navButtons = chapters.map((chapter, index) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    const title = document.createElement('strong');
+    title.textContent = chapter.title;
+    const label = document.createElement('small');
+    label.textContent = chapter.menu;
+    button.append(title, label);
+    button.addEventListener('click', () => goTo(index));
+    nav.append(button);
+    chapterSelect.add(new Option(chapter.title, String(index)));
+    return button;
+  });
+
+  function makeSkill(name, role, color, supports, note, chapter) {
+    const section = document.createElement('article');
+    section.className = 'skill skill--' + color;
+    const heading = document.createElement('div');
+    const label = document.createElement('h3');
+    label.textContent = name;
+    const purpose = document.createElement('span');
+    purpose.className = 'role';
+    purpose.textContent = role;
+    heading.append(label, purpose);
+    const spec = document.createElement('div');
+    if (supports.length) {
+      const gems = document.createElement('ul');
+      gems.className = 'tags';
+      for (const gem of supports) {
+        const tag = document.createElement('li');
+        tag.className = 'tag';
+        tag.textContent = gem;
+        if (chapter.fresh.includes(gem)) {
+          tag.classList.add('fresh');
+          tag.setAttribute('aria-label', gem + '，本章新增或升级');
+        }
+        gems.append(tag);
+      }
+      spec.append(gems);
+    }
+    if (note) {
+      const detail = document.createElement('p');
+      detail.className = 'support-note';
+      detail.textContent = note;
+      spec.append(detail);
+    }
+    section.append(heading, spec);
+    return section;
+  }
+
+  function showSkills(chapter) {
+    const early = chapter.stage === 'early';
+    const full = chapter.stage === 'full';
+    const hasRecycle = chapter.stage === 'recycle' || full;
+    const armament = early ? '元素武装 I' : '元素武装 II';
+    const rangeGem = mode === 'boss' ? '范围集中' : '范围扩大 I';
+    const freezeGems = [full ? '霜咬 II' : '霜咬 I', armament];
+    const burstGems = [armament, rangeGem];
+    const frostGems = [full ? '快速施法 II' : '快速施法 I'];
+
+    if (!early) {
+      freezeGems.push(full ? '快速攻击 II' : '快速攻击 I');
+      frostGems.push('强力曝露');
+    }
+    if (hasRecycle) {
+      burstGems.push('元素集中');
+      frostGems.push('持续时间延长 II');
+    }
+    if (full) {
+      freezeGems.push('冰霜协调');
+      burstGems.push('从容不迫');
+    }
+
+    const skills = [
+      makeSkill('永冻弩箭', '先手 · 冻住目标', 'freeze', freezeGems, full ? '冰霜协调有孔再补。' : '', chapter),
+      makeSkill('碎裂弹药', '输出 · 消耗冻结', 'burst', burstGems,
+        mode === 'boss' ? '打首领用范围集中。' : '清小怪用范围扩大 I。', chapter),
+      makeSkill('寒霜爆', '打硬怪 · 先降冰抗', 'utility', frostGems, '', chapter)
+    ];
+    if (hasRecycle) {
+      const length = full ? '持续时间延长 II' : '持续时间延长';
+      skills.push(makeSkill('碎片回收', '精魂保留 · 短时不耗弹', 'utility', [length], '8 阶精魂宝石 · 保留 30 精魂', chapter));
+    }
+    if (!early) {
+      skills.push(makeSkill('冰冻印记', '打难冻的首领', 'utility', [],
+        chapter.newMark ? '本章拿到就用，冻结前先挂印记。' : '冻结前先挂，可暂时不接辅助。', chapter));
+    }
+    $('skill-list').replaceChildren(...skills);
+  }
+
+  function connectNativeTalentTree() {
+    const stages = JSON.parse($('tree-data').textContent);
+    const frame = $('native-tree-frame');
+    const view = $('native-tree-view');
+    const status = $('native-tree-status');
+    const order = $('tree-step-list');
+    const attributeTip = $('tree-attribute-tip');
+    const budget = $('talent-point-budget');
+    let mounted = false;
+    let ready = false;
+    let stage;
+    let focusedStep = null;
+
+    function send(data) {
+      if (ready) frame.contentWindow.postMessage(data, '*');
+    }
+
+    function sendStage() {
+      send({
+        type: 'ice-guide-native-stage',
+        nodes: stage.nodes,
+        firstStep: stage.start,
+        focus: stage.focus,
+        focusNode: focusedStep?.id ?? null
+      });
+    }
+
+    function openTreeCache() {
+      return new Promise((resolve, reject) => {
+        const request = indexedDB.open('poe2-ice-guide', 1);
+        request.onupgradeneeded = () => request.result.createObjectStore('talent-tree');
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () => reject(request.error);
+      });
+    }
+
+    function useTreeCache(cache, mode, operation) {
+      return new Promise((resolve, reject) => {
+        const transaction = cache.transaction('talent-tree', mode);
+        const request = operation(transaction.objectStore('talent-tree'));
+        transaction.oncomplete = () => resolve(request.result);
+        transaction.onabort = () => reject(transaction.error);
+      });
+    }
+
+    async function loadOnlineTree(url) {
+      const cache = await openTreeCache().catch(() => null);
+      try {
+        const saved = cache && await useTreeCache(cache, 'readonly', store => store.get('current')).catch(() => null);
+        if (saved?.url === url) {
+          frame.srcdoc = saved.html;
+          return;
+        }
+
+        const response = await fetch(url);
+        if (!response.ok) throw new Error('Talent tree request failed');
+        const html = await response.text();
+        if (!html.includes('ice-guide-native-ready')) throw new Error('Talent tree document missing');
+        frame.srcdoc = html;
+        if (cache) await useTreeCache(cache, 'readwrite', store => store.put({ url, html }, 'current')).catch(() => {});
+      } finally {
+        cache?.close();
+      }
+    }
+
+    function mount() {
+      if (mounted) return;
+      mounted = true;
+      status.textContent = ' 正在载入原版天赋盘。';
+      if (frame.dataset.src) {
+        loadOnlineTree(frame.dataset.src).catch(() => {
+          mounted = false;
+          status.textContent = ' 天赋盘载入失败，点「天赋图」重试。';
+        });
+        return;
+      }
+      const bytes = Uint8Array.from(atob($('native-tree-document').textContent), character => character.charCodeAt(0));
+      frame.srcdoc = new TextDecoder().decode(bytes);
+    }
+
+    function locate(step) {
+      focusedStep?.button.removeAttribute('aria-current');
+      focusedStep = step;
+      focusedStep?.button.setAttribute('aria-current', 'location');
+      mount();
+      send({ type: 'ice-guide-native-locate', nodeId: focusedStep?.id ?? null });
+
+      const rect = frame.getBoundingClientRect();
+      const middle = rect.top + rect.height / 2;
+      if (window.matchMedia('(max-width: 660px)').matches || middle < 24 || middle > window.innerHeight - 24) {
+        view.scrollIntoView({ block: 'start' });
+      }
+    }
+
+    $('tree-overview').addEventListener('click', () => locate(null));
+
+    window.addEventListener('message', ({ source, data }) => {
+      if (source !== frame.contentWindow || !data || typeof data !== 'object') return;
+      if (data.type === 'ice-guide-native-ready') {
+        ready = true;
+        sendStage();
+      } else if (data.type === 'ice-guide-native-applied' && data.count === stage.nodes.length &&
+        data.focusNode === (focusedStep?.id ?? null)) {
+        status.textContent = focusedStep
+          ? ' 已定位第 ' + focusedStep.number + ' 点「' + focusedStep.name + '」。'
+          : ' 本章 ' + stage.steps.length + ' 点。';
+      }
+    });
+    if (frame.dataset.src) {
+      // Let the chapter paint before starting the larger online tree request.
+      requestAnimationFrame(() => requestAnimationFrame(mount));
+    } else {
+      const observer = new IntersectionObserver(entries => {
+        if (entries.some(entry => entry.isIntersecting)) {
+          mount();
+          observer.disconnect();
+        }
+      }, { rootMargin: '150px' });
+      observer.observe(frame);
+    }
+
+    function setChapter(index, chapter) {
+      const summary = '按天赋图的顺序点，计划累计 ' + stages[index].nodes.length + ' 点。';
+      if (stage === stages[index]) return summary;
+      stage = stages[index];
+      focusedStep = null;
+      const count = stage.nodes.length;
+      $('talent-stage-title').textContent = chapter.title + ' · 计划累计 ' + count + ' 点';
+      $('talent-route-note').textContent = chapter.passives;
+      budget.textContent = chapter.pointBudget ?? '';
+      budget.hidden = !chapter.pointBudget;
+      order.start = stage.start;
+      attributeTip.hidden = !stage.steps.some(([, , attribute]) => attribute);
+      order.replaceChildren(...stage.steps.map(([id, name, attribute], index) => {
+        const item = document.createElement('li');
+        const button = document.createElement('button');
+        const number = stage.start + index;
+        button.type = 'button';
+        button.className = 'tree-step';
+        button.textContent = name;
+        let label = '定位第 ' + number + ' 点 ' + name;
+        if (attribute) {
+          const badge = document.createElement('span');
+          badge.className = 'tree-step-attribute';
+          badge.dataset.attribute = attribute;
+          badge.textContent = '+5 ' + attribute;
+          button.append(badge);
+          label += '，推荐 ' + badge.textContent;
+        }
+        button.setAttribute('aria-label', label);
+        button.addEventListener('click', () => locate({ id, name, number, button }));
+        item.append(button);
+        return item;
+      }));
+      sendStage();
+      return summary;
+    }
+
+    return { mount, setChapter };
+  }
+
+  function showChapter() {
+    const hashIndex = chapters.findIndex(chapter => '#' + chapter.id === window.location.hash);
+    if (hashIndex >= 0) selectedChapter = hashIndex;
+    else if (!window.location.hash) selectedChapter = 0;
+    const chapter = chapters[selectedChapter];
+    chapterSelect.value = String(selectedChapter);
+    $('chapter-title').textContent = chapter.title;
+    $('chapter-priority').textContent = chapter.priority;
+    $('chapter-action').textContent = chapter.action;
+    $('chapter-gear').textContent = chapter.gear;
+    $('chapter-map-gear').hidden = chapter.id !== 'maps';
+    $('chapter-passives').textContent = nativeTalentTree.setChapter(selectedChapter, chapter);
+    $('optional-text').textContent = chapter.optional;
+    $('optional').open = false;
+    navButtons.forEach((button, index) => {
+      if (index === selectedChapter) button.setAttribute('aria-current', 'step');
+      else button.removeAttribute('aria-current');
+    });
+    $('prev').disabled = selectedChapter === 0;
+    $('next').disabled = selectedChapter === chapters.length - 1;
+    showSkills(chapter);
+  }
+
+  function goTo(index) {
+    if (!chapters[index]) return;
+    const anchor = '#' + chapters[index].id;
+    if (window.location.hash !== anchor) {
+      window.history.pushState(null, '', anchor);
+      showChapter();
+    }
+    $('chapter-title').focus({ preventScroll: true });
+    $('chapter-panel').scrollIntoView({ block: 'start' });
+  }
+
+  modes.forEach(button => button.addEventListener('click', () => {
+    mode = button.dataset.mode;
+    modes.forEach(control => control.setAttribute('aria-pressed', String(control === button)));
+    showSkills(chapters[selectedChapter]);
+  }));
+  chapterSelect.addEventListener('change', () => goTo(Number(chapterSelect.value)));
+  $('prev').addEventListener('click', () => goTo(selectedChapter - 1));
+  $('next').addEventListener('click', () => goTo(selectedChapter + 1));
+  $('talent-jump').addEventListener('click', () => {
+    nativeTalentTree.mount();
+    $('talent-guide-title').focus({ preventScroll: true });
+    $('talent-guide').scrollIntoView({ block: 'start' });
+  });
+  $('tree-touch-toggle').addEventListener('click', event => {
+    nativeTalentTree.mount();
+    const active = $('native-tree-view').classList.toggle('is-active');
+    event.currentTarget.setAttribute('aria-pressed', String(active));
+  });
+  $('shop-jump').addEventListener('click', () => {
+    $('shop-title').focus({ preventScroll: true });
+    $('shop-regex').scrollIntoView({ block: 'start' });
+  });
+  document.querySelectorAll('.shop-copy').forEach(button => button.addEventListener('click', async () => {
+    const pattern = button.closest('.shop-card').querySelector('.shop-pattern');
+    const name = button.closest('.shop-card').querySelector('h4').textContent;
+    let copied = false;
+    try {
+      await navigator.clipboard.writeText(pattern.value);
+      copied = true;
+    } catch {
+      pattern.focus({ preventScroll: true });
+      pattern.select();
+      try {
+        copied = document.execCommand('copy');
+      } catch {
+        copied = false;
+      }
+    }
+    if (copied) button.focus({ preventScroll: true });
+    $('shop-status').textContent = copied ? '已复制「' + name + '」' : '已选中正则，可用系统菜单复制。';
+  }));
+  window.addEventListener('hashchange', showChapter);
+  showChapter();
+</script>
+</body>
+</html>

@@ -1,39 +1,36 @@
 {
   "current": {
-    "id": "s05-tree-4.5",
-    "season": "S05",
-    "poe2dbPassiveTreeVersion": "4.5",
-    "pobbTreeSvgVersion": "4.5",
-    "dataRoot": "data/seasons/s05",
-    "updatedAt": "2026-07-23",
+    "id": "v1.0",
+    "season": "1.0",
+    "poe2dbPassiveTreeVersion": "1.0",
+    "dataRoot": "data/seasons/v1.0",
+    "updatedAt": "2026-12-11",
+    "buildCount": 1,
+    "status": "active",
     "notes": [
-      "The current Tactician page uses PoE2DB 4.5 localized node data.",
-      "The current tree base SVG is from pobb.in assets/4.5.svg, matching the PoE2DB 4.5 tree and Martial Artist ascendancy nodes.",
-      "Future updates should store each season and tree version separately for historical lookup."
+      "1.0 中文交互天赋树已接入。",
+      "技能目录首批收录永冻弩箭和碎裂弹药。"
     ]
   },
   "sources": {
     "poe2dbPassiveTree": {
-      "en": "https://poe2db.tw/data/passive-skill-tree/4.5/data_us.json?5",
-      "zhCN": "https://poe2db.tw/data/passive-skill-tree/4.5/data_cn.json?5",
-      "zhTW": "https://poe2db.tw/data/passive-skill-tree/4.5/data_tw.json?5"
+      "en": "https://poe2db.tw/data/passive-skill-tree/1.0/data_us.json?23"
     },
-    "pobbTreeSvg": "https://pobb.in/assets/4.5.svg",
-    "exampleBuild": "https://pobb.in/WeXbUcAmS0bL"
+    "officialPassiveTree": "https://github.com/grindinggear/poe2-skilltree-export/releases/tag/1.0.0"
   },
   "history": [
     {
-      "id": "s05-tree-4.5",
-      "season": "S05",
-      "poe2dbPassiveTreeVersion": "4.5",
-      "pobbTreeSvgVersion": "4.5",
-      "dataRoot": "data/seasons/s05",
-      "builds": [
-        "data/seasons/s05/builds/tactician-supporting-fire.json",
-        "data/seasons/s05/builds/tactician-banner-support.json"
-      ],
-      "buildCount": 2,
-      "status": "active"
+      "id": "v1.0",
+      "season": "1.0",
+      "poe2dbPassiveTreeVersion": "1.0",
+      "dataRoot": "data/seasons/v1.0",
+      "updatedAt": "2026-12-11",
+      "buildCount": 1,
+      "status": "active",
+      "notes": [
+        "1.0 中文交互天赋树已接入。",
+        "技能目录首批收录永冻弩箭和碎裂弹药。"
+      ]
     }
   ]
 }

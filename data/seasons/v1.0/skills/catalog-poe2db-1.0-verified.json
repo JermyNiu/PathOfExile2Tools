@@ -1,0 +1,112 @@
+{
+  "id": "v1.0-verified-skill-gems",
+  "season": "1.0",
+  "versionId": "v1.0",
+  "updatedAt": "2026-12-11",
+  "source": {
+    "type": "poe2db-snapshot-v1",
+    "version": "1.0.0",
+    "coverage": "verified-subset",
+    "fetchedAt": "2026-12-11",
+    "patchSourceRef": "https://poe2db.tw/us/Version_1.0.0",
+    "note": "抽样收录冰弩攻略已核对的技能。宝石阶级与耗蓝来自 1.0.0 详情页，耗蓝和碎裂弹药的爆炸改动与 1.0.0 补丁核对。"
+  },
+  "entries": [
+    {
+      "id": "permafrost-bolts",
+      "kind": "active",
+      "name": {
+        "en": "Permafrost Bolts",
+        "zhCN": "永冻弩箭",
+        "zhTW": "永凍弩箭"
+      },
+      "verificationStatus": "verified",
+      "tags": [
+        "Attack",
+        "Ammunition",
+        "Projectile",
+        "AoE",
+        "Cold",
+        "Merging"
+      ],
+      "acquisition": {
+        "sourceRef": "https://poe2db.tw/us/Permafrost_Bolts"
+      },
+      "poe2db": {
+        "href": "/us/Permafrost_Bolts",
+        "gemTier": 1,
+        "detail": {
+          "pageFetchedAt": "2026-12-11",
+          "sourceRef": "https://poe2db.tw/us/Permafrost_Bolts",
+          "patchSourceRef": "https://poe2db.tw/us/Version_1.0.0",
+          "requirementsText": "战弩",
+          "levelRange": [
+            1,
+            20
+          ],
+          "requiresLevelRange": [
+            1,
+            90
+          ],
+          "manaCost": {
+            "level1": 6,
+            "level20": 44
+          },
+          "versionNotes": {
+            "zhCN": "发射冰弩弹并积累冰冻值。",
+            "zhTW": "發射冰弩彈並累積冰凍值。",
+            "en": "Icy bolts build up Freeze."
+          }
+        }
+      }
+    },
+    {
+      "id": "fragmentation-rounds",
+      "kind": "active",
+      "name": {
+        "en": "Fragmentation Rounds",
+        "zhCN": "碎裂弹药",
+        "zhTW": "碎裂彈藥"
+      },
+      "verificationStatus": "verified",
+      "tags": [
+        "Attack",
+        "Ammunition",
+        "Projectile",
+        "AoE",
+        "Payoff",
+        "Merging"
+      ],
+      "acquisition": {
+        "sourceRef": "https://poe2db.tw/us/Fragmentation_Rounds"
+      },
+      "poe2db": {
+        "href": "/us/Fragmentation_Rounds",
+        "gemTier": 1,
+        "detail": {
+          "pageFetchedAt": "2026-12-11",
+          "sourceRef": "https://poe2db.tw/us/Fragmentation_Rounds",
+          "patchSourceRef": "https://poe2db.tw/us/Version_1.0.0",
+          "requirementsText": "战弩",
+          "levelRange": [
+            1,
+            20
+          ],
+          "requiresLevelRange": [
+            1,
+            90
+          ],
+          "manaCost": {
+            "level1": 6,
+            "level20": 47
+          },
+          "versionNotes": {
+            "zhCN": "消耗冰冻引发爆炸。1.0 移除了由传奇敌人触发的爆炸所获的 50% 总增伤害。",
+            "zhTW": "消耗冰凍引發爆炸。1.0 移除了由傳奇敵人觸發的爆炸所獲的 50% 更多傷害。",
+            "en": "Consumes Freeze to trigger an explosion. Version 1.0 removed the 50% more hit damage bonus for explosions originating from Unique enemies."
+          }
+        }
+      }
+    }
+  ]
+}

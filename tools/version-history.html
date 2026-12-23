@@ -362,9 +362,10 @@ function renderStats(history, manifests) {
 function renderVersionRows(manifests) {
   const rows = document.getElementById('versionRows');
   rows.innerHTML = manifests.map(({ version, manifest, error }) => {
-    const guideLinks = (manifest?.builds || []).map((build) => {
+    const guides = [...(manifest?.builds || []), ...(manifest?.standaloneGuides || [])];
+    const guideLinks = guides.map((build) => {
       const href = build.guide?.replace(/^\.\.\/\.\.\/\.\.\//, '../') || '#';
-      return `<a class="btn" href="${esc(href)}">${esc(build.id)}</a>`;
+      return `<a class="btn" href="${esc(href)}">${esc(build.title || build.id)}</a>`;
     }).join(' ');
     return `
       <tr>
@@ -992,7 +993,13 @@ async function collectVersionCompleteness(item) {
   const skillCatalog = await collectSkillCatalog(version, manifest);
   const marketCandidates = await collectMarketCandidates(version);
   const ninjaArchives = await collectNinjaArchives(version, manifest);
-  const checks = [
+  const checks = manifest.tree?.viewer ? await Promise.all([
+    checkPointer(version, 'manifest', 'manifest.json'),
+    checkPointer(version, 'tree viewer', manifest.tree.viewer),
+    checkPointer(version, 'tree raw en', manifest.tree.raw.en),
+    checkPointer(version, 'tree raw zhCN', manifest.tree.raw.zhCN),
+    skillCatalog.check
+  ]) : [
     await checkPointer(version, 'manifest', 'manifest.json'),
     await checkPointer(version, 'tree raw en', manifest.tree?.raw?.en),
     await checkPointer(version, 'tree raw zhCN', manifest.tree?.raw?.zhCN),
@@ -1348,6 +1355,13 @@ function renderRouteReviews(current, manifest, builds) {
 
 function renderSources(versions) {
   const source = versions.sources || {};
+  if (source.officialPassiveTree) {
+    fillList('sourceRows', [
+      `编年史 1.0 英文天赋：<code>${esc(source.poe2dbPassiveTree?.en)}</code>`,
+      `官方天赋导出：<code>${esc(source.officialPassiveTree)}</code>`
+    ]);
+    return;
+  }
   fillList('sourceRows', [
     `PoE2DB 天赋 EN：<code>${esc(source.poe2dbPassiveTree?.en || '-')}</code>`,
     `PoE2DB 天赋 简体：<code>${esc(source.poe2dbPassiveTree?.zhCN || '-')}</code>`,
@@ -1500,7 +1514,11 @@ async function main() {
     const builds = await loadBuildDetails(current.version, current.manifest);
     renderRouteReviews(current.version, current.manifest, builds);
   }
-  renderVersionCommands(current.version);
+  if (current.manifest?.tree?.viewer) {
+    document.getElementById('copyVersionCommandsBtn').closest('section').style.display = 'none';
+  } else {
+    renderVersionCommands(current.version);
+  }
   renderSources(versions);
   document.body.dataset.versionHistoryReady = 'true';
 }

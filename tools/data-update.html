@@ -205,7 +205,7 @@
       <ul>
         <li><code>current.id</code> 必须存在于 <code>history</code>。</li>
         <li>每个历史版本必须指向可读的 <code>dataRoot/manifest.json</code>。</li>
-        <li>manifest 的树版本、SVG 版本和 BD 数量必须和 history 一致。</li>
+        <li>manifest 记录当前可用的天赋树和技能文件。</li>
         <li>新增版本先用 <code>--id</code> 单独校验，再切换为 current。</li>
       </ul>
     </article>
@@ -1708,7 +1708,7 @@ async function main() {
     `版本 ID：<code>${current.id}</code>`,
     `版本来源：<code>${selectionSource}</code>`,
     `编年史天赋：<code>${current.poe2dbPassiveTreeVersion}</code>`,
-    `天赋 SVG：<code>${current.pobbTreeSvgVersion}</code>`,
+    `天赋盘：<code>${current.pobbTreeSvgVersion || '中文交互天赋盘'}</code>`,
     `数据目录：<code>${current.dataRoot}</code>`
   ]);
   document.body.dataset.dataUpdateVersion = current.id;
@@ -1724,6 +1724,33 @@ async function main() {
     `版本 schema：<code>../data/schema-v1.md</code>`,
     `当前 manifest：<code>../${current.dataRoot}/manifest.json</code>`
   ]);
+
+  if (manifest.tree.viewer) {
+    const tree = manifest.tree;
+    fillList('sourceList', [
+      `编年史英文天赋：<code>${esc(tree.sources.en)}</code>`,
+      `简体天赋：${esc(tree.sources.zhCN)}`,
+      `官方 1.0.0 天赋导出：<code>${esc(tree.sources.official)}</code>`
+    ]);
+    fillList('rawFiles', [
+      `英文节点：<code>${esc(tree.raw.en)}</code>`,
+      `简体节点：<code>${esc(tree.raw.zhCN)}</code>`,
+      `交互天赋盘：<a href="passive-tree.html">打开 1.0 天赋树</a>`
+    ]);
+    const catalog = await window.POE2Versions.readJson(`../${current.dataRoot}/${manifest.skills.catalog}`);
+    fillList('skillFiles', [`<a href="skill-catalog.html">打开 1.0 技能宝石目录</a>`]);
+    fillList('skillCatalogQuality', skillCatalogQualityLine(skillCatalogQuality(catalog)));
+    document.getElementById('skillCatalogArchiveCommands').closest('article').style.display = 'none';
+
+    const sections = [...document.querySelectorAll('main.shell > section')];
+    const activeSections = new Set([sections[0], ...['currentVersion', 'moduleStatus', 'sourceList', 'rawFiles', 'skillFiles'].map(
+      id => document.getElementById(id).closest('section')
+    )]);
+    sections.filter(section => !activeSections.has(section)).forEach(section => {
+      section.style.display = 'none';
+    });
+    return;
+  }
 
   fillList('sourceList', [
     `英文节点：<code>${manifest.tree.sources.en}</code>`,

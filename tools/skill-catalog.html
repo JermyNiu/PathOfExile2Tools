@@ -552,7 +552,17 @@ function renderDetailSource(entry) {
   if (detail.from?.text) pieces.push(detail.from.text);
   if (detail.requirementsText) pieces.push(detail.requirementsText);
   if (detail.reservation) pieces.push(detail.reservation);
-  return escapeHtml(pieces.join('；') || detail.sourceRef || '-');
+  if (detail.manaCost) {
+    const { level1, level20 } = detail.manaCost;
+    const mana = currentLang === 'en' ? 'Mana cost' : currentLang === 'zhTW' ? '耗魔' : '耗蓝';
+    pieces.push(`${mana} Lv 1: ${level1} · Lv 20: ${level20}`);
+  }
+  const notes = localized(detail.versionNotes);
+  if (notes) pieces.push(notes);
+  const summary = escapeHtml(pieces.join('；') || detail.sourceRef || '-');
+  return /^https:\/\/poe2db\.tw\//.test(detail.sourceRef || '')
+    ? `${summary}<br><a href="${escapeHtml(detail.sourceRef)}" target="_blank" rel="noopener">PoE2DB</a>`
+    : summary;
 }
 
 function hasDetail(entry) {
@@ -589,7 +599,9 @@ function updateMeta(entries) {
   document.getElementById('sourceNote').textContent =
     catalog?.source?.type === 'manual-seed-needs-poe2db'
       ? ui[currentLang].sourceNoteManual
-      : ui[currentLang].sourceNoteSnapshot;
+      : catalog?.source?.coverage === 'verified-subset'
+        ? localized({ zhCN: '1.0 首批已核对技能。', zhTW: '1.0 首批已核對技能。', en: 'First verified entries for 1.0.' })
+        : ui[currentLang].sourceNoteSnapshot;
   document.body.dataset.skillCatalogSourceType = catalog?.source?.type || '';
   document.body.dataset.skillCatalogVersion = activeVersion?.id || '';
   document.body.dataset.skillCatalogDataRoot = activeVersion?.dataRoot || '';

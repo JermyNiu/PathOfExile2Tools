@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' blob: data:; media-src blob: data:; connect-src 'self' blob: data:; worker-src blob:">
+<title>潮隐 2.3 · 逐风 | TIDEFALL</title>
+<style>*{box-sizing:border-box;margin:0;padding:0;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+:root{--cream:#fff6dc;--bronze:#efcb8b;--ink:#102c2d;--small:clamp(12px,1.03vw,21px);--song:"Songti SC",STSong,"Noto Serif CJK SC",serif;--ui:"PingFang SC","Microsoft Yahei",system-ui,sans-serif}
+html,body,main,#view,#shade,.screen,#layer,#loading,#fade{position:absolute;inset:0;overflow:hidden}
+html,body{background:#0b191a;color:var(--cream);font:var(--small)/1.6 var(--ui);overscroll-behavior:none;touch-action:none}main{isolation:isolate}
+#icons{position:absolute;overflow:hidden}#view canvas{display:block;width:100%;height:100%}
+#view{cursor:grab}#view:active{cursor:grabbing}
+svg{width:1.45em;height:1.45em;display:block;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.7}
+button{appearance:none;cursor:pointer;border:0;background:none;font:inherit;color:inherit;transition:filter .21s,background-color .21s,transform .21s,opacity .21s;text-shadow:inherit;touch-action:none}
+button:hover{filter:brightness(1.14);transform:translateY(-1.5px)}button:active{transform:translateY(1px) scale(.966)}
+button:focus-visible{outline:2px solid var(--bronze);outline-offset:4px}button:focus:not(:focus-visible){outline:none}
+[hidden]{display:none!important}
+.screen,#shade,#fade,#notice{pointer-events:none}
+.screen button,.screen [data-drive]{pointer-events:auto}
+#loading{z-index:10;display:grid;align-content:center;justify-items:center;gap:2.6vh;background:radial-gradient(ellipse at 60% 76%,#234440,#0c1a1c 70%);transition:opacity .45s;pointer-events:none}
+.sunmark{display:grid;place-content:center;border:1px solid #dfc68b;width:1.51em;height:1.51em;border-radius:50%;color:var(--bronze);font:clamp(38px,4vw,90px) var(--song)}
+#loading span{font:1.12rem var(--song);letter-spacing:1.1em;text-indent:1.1em}#loading small{font:500 .93rem var(--ui);color:#e1d5b6;letter-spacing:.16em;text-shadow:0 2px 5px #05110f99}#loading i{height:1px;background:#dbc49c;width:55px;animation:load 1.4s infinite alternate}
+@keyframes load{from{transform:scaleX(.32);opacity:.28}to{transform:scaleX(1.4);opacity:1}}
+main:not([data-phase=loading]) #loading{opacity:0}
+main[data-phase=error] #loading{opacity:1;border:0;padding:10%;font-size:1.3rem;line-height:2}
+main:not([data-phase=title]) #title,main:not([data-phase=ride]) #hud,main[data-phase=title] #halt,main[data-phase=ride] #guide,main:not([data-phase=ride]):not([data-phase=title]) #tools,main.clean #tools,main.clean #hud,main.clean #notice{display:none}
+#shade{background:linear-gradient(180deg,#06161586,transparent 18%,transparent 80%,#06181277)}
+main[data-phase=title] #shade{background:linear-gradient(90deg,#051918a8,rgba(4,20,19,.43) 23%,rgba(4,18,14,.05) 49%,transparent 69%),linear-gradient(0deg,#05181467,transparent 25%)}
+main.clean #shade{opacity:0}
+#fade{background:#0a1a17;opacity:0}
+#tools{position:absolute;top:max(env(safe-area-inset-top),3.9vh);right:3.45vw;display:flex;gap:.83em;align-items:center;z-index:3}
+.round{width:clamp(36px,3.2vw,62px);aspect-ratio:1;border-radius:50%;display:grid;place-content:center;border:1px solid #fff5cf99;box-shadow:0 2px 12px #09151119;background:#0c211f55;color:#fff5d8}
+.round:hover{background:#0c2322af}.round svg{width:1.59em;height:1.59em}
+#title{text-shadow:0 2px 6px #071411bd}
+.home{position:absolute;left:5.8vw;top:47%;width:min(33vw,62vh);transform:translateY(-50%);display:flex;align-items:center;flex-direction:column;text-align:center;font-family:var(--song)}
+#art{width:106%;height:auto;filter:drop-shadow(0 3px 5px #0c19177d) drop-shadow(0 1px 15px #1b271e33)}
+.choice{display:flex;justify-content:space-between;align-items:center;width:66%;margin:2.92vh 0 3.16vh;position:relative}
+.choice button{color:#ffefd0;display:grid;place-items:center}.choice svg{width:clamp(24px,2.22vw,46px);height:clamp(24px,2.22vw,46px);stroke-width:1.45}
+#prev,#next{width:3.55vw;min-width:35px;aspect-ratio:1;border-radius:50%}
+#prev:hover,#next:hover{background:#fff2ca28}
+#outfit{line-height:1.2;font-size:clamp(17px,min(1.68vw,3.15vh),38px);letter-spacing:.25em;text-indent:.25em;font-weight:600;gap:.51em;min-width:55%}
+#dots{display:flex;gap:.48em}#dots i{width:.28em;height:.28em;transform:rotate(45deg);border:1px solid #f3d497;box-shadow:0 0 6px #12282488}
+main[data-skin="0"] #dots i:first-child,main[data-skin="1"] #dots i:last-child{background:#f8d690}
+.paint{display:flex;position:relative;width:72%;aspect-ratio:5.4;color:#f3e2b6;align-items:center;justify-content:center;filter:drop-shadow(0 5px 9px #0b1c1999)}
+.paint .splash{position:absolute;inset:0;width:100%;height:100%;transition:color .12s}
+.paint span{color:#153333;position:relative;text-align:center;letter-spacing:.31em;text-indent:.31em;font:700 clamp(16px,min(1.67vw,3.36vh),36px)/1 var(--song);text-shadow:none;display:flex;align-items:center;gap:.89em}
+.paint span:before,.paint span:after{content:"";width:.26em;height:.26em;transform:rotate(45deg);background:#9d6334}
+.paint:hover{color:#fff3d3;filter:drop-shadow(0 0 16px #ffca715e);transform:translateY(-2px) scale(1.017)}
+.intro{font:500 clamp(12px,min(1.12vw,2.25vh),23px) var(--song);letter-spacing:.125em;line-height:2.6;color:#fff3d6}
+.quiet,#homeButton{font:500 clamp(15px,min(1.36vw,2.52vh),30px)/1.8 var(--song);letter-spacing:.21em;text-indent:.21em}
+.quiet{margin-top:1.42vh;position:relative}
+.quiet:before,.quiet:after{content:"";display:inline-block;vertical-align:middle;width:2.1em;height:1px;margin:0 1em;background:linear-gradient(90deg,transparent,#f4dba2)}.quiet:after{transform:scaleX(-1)}
+.quiet:hover,#homeButton:hover{color:#ffe29f}
+#foot{position:absolute;bottom:4.52vh;left:4.44vw;display:flex;align-items:center;gap:.36em;font-size:.94em;color:#fff5dcba}
+#foot span{margin-left:.14em;margin-right:.9em}
+kbd{display:inline-block;font:500 .87em/1.63 var(--ui);min-width:1.7em;text-align:center;border:1px solid #fff2cd85;border-radius:4px;padding:0 .35em;background:#0d272733;vertical-align:middle;letter-spacing:.01em}
+#hud{font-variant-numeric:tabular-nums;text-shadow:0 1px 6px #031512e6,0 0 16px #03151288}
+.status{position:absolute;top:4.2vh;left:3.55vw;display:flex;align-items:center;gap:1.32em}
+#tally{display:flex;align-items:center;gap:.42em;color:#fadd9f}
+#tally svg{width:2em;height:2em;filter:drop-shadow(0 2px 2px #0007)}
+#found{font:2em/1 Georgia,serif;color:#fff9e9}
+#tally small{font:1.26em Georgia,serif}
+#elapsed{border-left:1px solid #ffe7b980;padding-left:1.12em;color:#fff3d9;font-size:1.16em;letter-spacing:.04em}
+#freeText{font:1.35em var(--song);letter-spacing:.22em}
+main[data-mode=roam] #tally,main[data-mode=roam] #elapsed,main[data-mode=roam] #progress,main[data-mode=roam] #pointing,main[data-mode=run] #freeText{display:none}
+#progress{position:absolute;top:3.75vh;left:50%;width:clamp(222px,23.8vw,455px);transform:translateX(-50%)}
+.distance{display:flex;align-items:center;justify-content:space-between;line-height:1.4;letter-spacing:.1em}
+#place{font:600 1.19em var(--song);letter-spacing:.27em}
+#remaining{color:#fff4d4;font-size:.9em}
+#route{position:relative;height:2px;background:#fff2ca5e;margin-top:.68em}
+#route>svg{position:absolute;color:#ffb681;right:-1.36em;top:50%;height:1.43em;width:1.43em;transform:translateY(-50%);filter:drop-shadow(0 1px 3px #280e00)}
+#playerDot{position:absolute;top:50%;left:0;width:.62em;height:.62em;background:#fff0bf;box-shadow:0 0 7px #ffce6c;transform:translate(-50%,-50%) rotate(45deg)}
+#covered{height:100%;width:0;background:#f7d183}
+#pointing{position:absolute;left:50%;top:12%;transform:translateX(-50%);display:flex;align-items:center;gap:.35em;color:#ffe4a0;font-size:1.04em}
+#pointing svg{filter:drop-shadow(0 1px 3px #312200);width:1.16em;height:1.16em}
+#speedInfo{position:absolute;bottom:4.4vh;left:3.5vw}
+#km{font:italic 2.8em/1.17 Georgia,serif;color:#fffae8}
+#speedInfo small{font:.91em Georgia,serif;letter-spacing:.1em;margin-left:.74em}
+.charge{display:flex;align-items:center;gap:.59em;margin:.13em 0 .32em;color:#f7d18c}
+.charge svg{width:1.8em;height:1.8em}.charge>i{display:block;width:9.1em;height:.3em;overflow:hidden;border-radius:5px;background:#1024209e}
+#charge{display:block;transform-origin:left;transform:scaleX(1);height:100%;background:linear-gradient(90deg,#e5b168,#ffffd7)}
+main.dash #charge{background:#fdfde1}main.empty #charge{background:#f1704a}
+#boostHint{font-size:.88em;color:#ffe8bd;letter-spacing:.13em}
+#hints,#dock,#touch{display:flex;gap:1.42em;align-items:center;position:absolute}
+#hints{left:50%;transform:translateX(-50%);bottom:4.85vh;white-space:nowrap;transition:opacity .38s}
+#hints kbd,#dock kbd{margin:0 .38em 0 0}#dock{bottom:4.5vh;right:3.5vw;gap:1.02em}
+#dock button{font-size:.95em;min-height:2.42em;border-bottom:1px solid transparent}
+#dock button:hover{border-color:#ffecb2}
+#notice{position:absolute;top:19vh;left:50%;transform:translate(-50%,-7px);opacity:0;transition:opacity .21s,transform .26s;color:#fff2c9;white-space:nowrap;text-shadow:0 1px 5px #14201d,0 1px 14px #131c1a;font:600 clamp(18px,1.65vw,32px) var(--song);letter-spacing:.19em}
+#notice.show{opacity:1;transform:translate(-50%,0)}
+#layer{display:grid;place-items:center;background:#0615148b;z-index:4;backdrop-filter:blur(5px)}
+article{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;width:min(490px,87vw,82vh);max-height:93vh;background:radial-gradient(ellipse at top,#193b39ed,#091e20ed);border:1px solid #f9dd9f72;outline:1px solid #f9dd9f49;outline-offset:-7px;padding:4.22vh 4vh;letter-spacing:.06em;box-shadow:0 12px 60px #03171244}
+article .crest{color:var(--bronze);width:4.33em;height:2.38em}
+#panelTitle{font:500 clamp(26px,4.6vh,60px)/1.5 var(--song);letter-spacing:.21em;text-indent:.21em;margin:.5vh 0 1.7vh}
+#close{position:absolute;right:2.12vh;top:2.12vh;color:#fff3d2b0;padding:.41em}
+#stats{font:1.42em Georgia,var(--song);color:var(--cream)}
+#best,#pausedInfo{font-size:1em;color:#e5cd9d;margin:.91em 0;text-align:center}
+#results{text-align:center}
+#rank{display:flex;justify-content:center;gap:1.61em;margin:1.1vh 0 2.52vh}
+#rank svg{width:2.76em;height:2.76em;color:#617574}#rank svg.on{color:#ffbe62;filter:drop-shadow(0 0 6px #ffaf345e)}
+#instructions{max-width:100%;font-size:clamp(12px,1.02vw,17px);line-height:1.87}
+#instructions p{color:#f8d8a5;letter-spacing:.04em}.keys{display:grid;grid-template-columns:1fr 1fr;gap:1.1em 1em;margin:2.4vh 0 1.4vh}
+.keys div{display:flex;flex-direction:column;gap:.08em}
+.keys b{color:#d1e3d9;font-weight:500;font-size:.91em}
+.actions{display:flex;flex-direction:column;align-items:center;width:100%;gap:1.45vh;margin-top:2.7vh}
+.actions .paint{width:min(293px,71%,43vh)}.actions .paint span{font-size:clamp(16px,2.69vh,31px);letter-spacing:.14em}
+.actions .quiet{margin:0}
+#homeButton{font-size:1.04em;color:#efe4d4c7}
+#layer.end{background:linear-gradient(90deg,#05161591,transparent 79%);backdrop-filter:none;justify-content:start;padding-left:6vw}
+#layer.end article{width:min(33vw,496px);padding:4.5vh 2.15vw}
+#touch,.touchHelp{display:none}
+@media(pointer:coarse),(max-width:850px){
+ #tools{gap:9px}.round{width:34px}
+ #hud #hints,#foot,#dock kbd,#speedInfo small,#boostHint{display:none}
+ #touch{display:flex;bottom:max(4.5vh,env(safe-area-inset-bottom));left:3vw;right:3vw;justify-content:space-between;gap:8px}
+ #touch>div{display:flex;gap:1.1vw}
+ #touch button{display:grid;place-content:center;width:clamp(45px,6.8vw,78px);aspect-ratio:1;background:#0e282a78;border:1px solid #ffedc6b0;border-radius:50%}
+ #touch button svg{width:2.1em;height:2.1em}#touch button.pressed{background:#d1a15fc4}
+ #speedInfo{bottom:calc(5.9vh + clamp(45px,6.8vw,78px))}#km{font-size:2em}.charge>i{width:6em}
+ #dock{bottom:calc(6.1vh + clamp(45px,6.8vw,78px));right:3.5vw}
+ #dock button{padding:.2em .74em;background:#0b292a75;border:1px solid #fff1cb6b;border-radius:4px}
+ #instructions .touchHelp{display:block;margin:.5rem 0 0}#instructions .keys{gap:.35em 1em}#instructions .keys div{flex-wrap:wrap;flex-direction:row;gap:.44em;align-items:center}
+ #layer{overflow:auto;touch-action:pan-y}article{width:min(93vw,540px);max-height:none}.home{width:min(42vw,72vh);left:3vw}
+}
+@media(max-aspect-ratio:11/10){
+ .home{top:0;left:0;width:100%;height:100%;transform:none;justify-content:flex-end;padding-bottom:max(3.3vh,env(safe-area-inset-bottom))}
+ #art{position:absolute;top:3.8vh;left:4vw;width:min(58vw,35vh)}
+ main[data-phase=title] #shade{background:linear-gradient(180deg,#081c1e73,transparent 30%,transparent 54%,#081c1fda 82%,#071f20)}
+ .choice{margin:.5vh 0 1.7vh;width:min(55vw,29vh)}.home .paint{width:min(69vw,31vh)}.intro{font-size:clamp(12px,3.3vw,17px)}.home .quiet{margin-top:.4vh}
+ #progress{top:10.7vh;width:68vw}#pointing{top:16.4vh}#notice{top:22.5vh}
+ #layer.end{place-items:center;padding:0;background:#06151470}#layer.end article{width:min(86vw,410px)}
+}
+@media(max-height:500px) and (orientation:landscape){
+ .home{top:49%;width:37vw}.home #art{width:92%}.choice{margin:1.2vh 0 1.92vh;width:75%}
+ .home .paint{width:77%}.intro{line-height:2.42}.quiet{margin-top:0}
+ .keys{grid-template-columns:repeat(3,1fr);gap:.4em}.keys b{line-height:1.4}
+ #instructions{font-size:11px}article{padding:3.2vh 5vh}article .crest{display:none}#panelTitle{font-size:22px}
+ #progress{top:4vh;width:25vw}#pointing{top:15vh}#notice{top:24vh}
+}
+#loading{background:linear-gradient(#0b201fc9,#0b201fdb),url(./cover.jpg) center / cover}#loading a{pointer-events:auto}#loading span{color:#fff7df}#loading small{font-size:15px}</style>
+<link rel="icon" href="data:,"><link rel="modulepreload" href="./ride-DMXR2N25.js"></head>
+<body>
+<svg aria-hidden="true" width="0" height="0" id="icons" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="bell" viewBox="0 0 30 32"><path d="M13 6a3 3 0 1 1 4 0M4 20c4-2 1-14 11-14s7 12 11 14v1H4zM6 17h18M12 21q3 7 6 0M15 24v6m-2 0 2-3 2 3"/><path d="M11 13q0-3 3-3"/></symbol>
+<symbol id="sound" viewBox="0 0 28 28"><path d="M3 11h5l6-5v16l-6-5H3zM18 10q4 4 0 8M21 6.5q7.5 7.5 0 15"/></symbol>
+<symbol id="silent" viewBox="0 0 28 28"><path d="M3 11h5l6-5v16l-6-5H3zM18 11l7 7m0-7-7 7"/></symbol>
+<symbol id="pause" viewBox="0 0 28 28"><path stroke-width="3" d="M10 6v16M18 6v16"/></symbol>
+<symbol id="help" viewBox="0 0 28 28"><path d="M9 10a5 5 0 1 1 8 4c-2 1-3 1-3 4M14 22v.2"/></symbol>
+<symbol id="closeIcon" viewBox="0 0 28 28"><path d="m6 6 16 16m0-16L6 22"/></symbol>
+<symbol id="left" viewBox="0 0 32 32"><path d="m20 6-11 10 11 10M9 16h13"/></symbol>
+<symbol id="right" viewBox="0 0 32 32"><path d="m12 6 11 10-11 10m-3-10h14"/></symbol>
+<symbol id="wind" viewBox="0 0 36 30"><path d="M3 12h16a4 4 0 1 0-4-5M1 16h27a5 5 0 1 0-4.5-7M8 20h11a3.5 3.5 0 1 1-3 5"/></symbol>
+<symbol id="rise" viewBox="0 0 28 28"><path d="m5 18 9-9 9 9M5 24l9-9 9 9"/></symbol>
+<symbol id="brake" viewBox="0 0 28 28"><path d="m5 10 9 9 9-9M5 5h18"/></symbol>
+<symbol id="leaf" viewBox="0 0 36 36"><path fill="currentColor" stroke="none" d="M19 34 17 24 9 29l1-5-9-4 6-2-3-9 9 6-1-6 4 2L19 1l3 10 5-3-2 8 9-5-3 9 5 2-10 2 2 6-8-6 1 10Z"/></symbol>
+<symbol id="mountain" viewBox="0 0 52 28"><path d="M1 25h49M5 22l12-11 4 4 9-12 17 19M16 21l5-6m3-4 5 2 3-4 5 6"/><circle cx="13" cy="6" r="3"/></symbol>
+<symbol id="brush" viewBox="0 0 480 86"><path fill="currentColor" stroke="none" d="m17 9 133-5 143 2 132-3-6 2 37 4-10 3 23 2-13 3 21 2-16 5 10 5-8 8 5 3-9 4 15 6-20 5 15 4-20 3 8 6-16 4 9 3-51 3 9 2-247 2 14-2-149-2 6-3L6 72l17-3-15-5 8-4-12-3 14-4-5-7 11-6-10-5 5-3L3 30l18-6-12-4 14-4-17-3 87-2zM38 4l94-2-11 2zm243 79 145-3-32 3zM0 64l10-3-4 4zm449-2 31 1-14 2z"/></symbol>
+</defs></svg>
+<main data-phase="loading">
+ <div id="view"></div>
+ <div id="shade"></div>
+ <div id="fade"></div>
+ <section id="loading"><div class="sunmark">潮</div><span>逐风</span><i></i><small id="loadingText">正在载入海岸与山林</small></section>
+ <header id="tools">
+  <button id="audio" class="round" title="声音 M" aria-label="关闭声音"><svg><use href="#sound"/></svg></button>
+  <button id="guide" class="round" title="操作说明" aria-label="操作说明"><svg><use href="#help"/></svg></button>
+  <button id="halt" class="round" title="暂停 Esc" aria-label="暂停"><svg><use href="#pause"/></svg></button>
+ </header>
+ <section id="title" class="screen">
+  <div class="home">
+   <canvas id="art" aria-label="潮隐 逐风"></canvas>
+   <div class="choice">
+    <button id="prev" aria-label="上一套装扮"><svg><use href="#left"/></svg></button>
+    <button id="outfit" aria-label="切换装扮"><span id="skinName">鹈鹕骑车</span><small id="dots"><i></i><i></i></small></button>
+    <button id="next" aria-label="下一套装扮"><svg><use href="#right"/></svg></button>
+   </div>
+   <button class="paint" id="start"><svg class="splash" viewBox="0 0 480 86" preserveAspectRatio="none"><use href="#brush" width="480" height="86"/></svg><span>启 程</span></button>
+   <p class="intro">沿途拾风铃，骑至赤枫渡</p>
+   <button class="quiet" id="roam">自由骑行</button>
+  </div>
+  <div id="foot"><kbd>A</kbd><kbd>D</kbd><span>换装</span><kbd>Enter</kbd><span>启程</span></div>
+ </section>
+ <section class="screen" id="hud">
+  <div class="status"><div id="tally"><svg><use href="#bell"/></svg><span id="found">0</span><small> / 12</small></div><div id="elapsed">00:00.0</div><div id="freeText">自由骑行</div></div>
+  <div id="progress"><div class="distance"><span id="place">枫林</span><b></b><span id="remaining">303 m</span></div><div id="route"><div id="covered"></div><i id="playerDot"></i><svg><use href="#leaf"/></svg></div></div>
+  <div id="speedInfo"><div><b id="km">0</b><small>km/h</small></div>
+    <div class="charge"><svg><use href="#wind"/></svg><i><i id="charge"></i></i></div>
+    <span id="boostHint">空格 · 乘风</span>
+  </div>
+  <div id="pointing"><svg viewBox="0 0 22 22"><path d="M11 2 20 19 11 15 2 19Z" fill="currentColor"/></svg><span></span></div>
+  <div id="hints"><span><kbd>W</kbd> 前进</span><span><kbd>S</kbd> 刹车 / 后退</span><span><kbd>A</kbd><kbd>D</kbd> 转向</span></div>
+  <div id="dock">
+    <button id="swap"><kbd>E</kbd><span>换装</span></button><button id="camera"><kbd>C</kbd><span>视角</span></button><button id="return"><kbd>R</kbd><span>回到路上</span></button>
+  </div>
+  <div id="touch">
+   <div><button data-drive="left" aria-label="左转"><svg><use href="#left"/></svg></button><button data-drive="right" aria-label="右转"><svg><use href="#right"/></svg></button></div>
+   <div><button data-drive="dash" aria-label="乘风"><svg><use href="#wind"/></svg></button><button data-drive="back" aria-label="刹车后退"><svg><use href="#brake"/></svg></button><button data-drive="go" aria-label="前进"><svg><use href="#rise"/></svg></button></div>
+  </div>
+ </section>
+ <div id="notice" role="status"></div>
+ <section id="layer" hidden>
+  <article>
+   <button id="close" aria-label="关闭"><svg><use href="#closeIcon"/></svg></button>
+   <svg class="crest"><use href="#mountain"/></svg>
+   <h1 id="panelTitle">暂 歇</h1>
+   <div id="instructions">
+    <p>穿过赤枫渡旗门，收集的风铃越多越好。抵达、集齐 8 枚、集齐 12 枚各得一片枫叶。风铃还能恢复体力。</p>
+    <div class="keys">
+     <div><b>W / ↑</b>前进</div><div><b>S / ↓</b>刹车、后退</div>
+     <div><b>A D / ← →</b>左右转向</div><div><b>空格 / Shift</b>乘风加速</div>
+     <div><b>E</b>切换装扮</div><div><b>F</b>响铃或招呼</div>
+     <div><b>C / 拖动</b>切换视角、环视</div><div><b>R</b>回到小路</div>
+     <div><b>H / M</b>隐藏界面、静音</div><div><b>Esc / P</b>暂停、继续</div>
+    </div>
+    <p class="touchHelp">按住右下角的上箭头前进。左手转向，拖动画面环视。</p>
+   </div>
+   <div id="results" hidden><div id="rank"></div><div id="stats"></div><p id="best"></p></div>
+   <div id="pausedInfo" hidden></div>
+   <section class="actions">
+    <button class="paint" id="primary"><svg class="splash" viewBox="0 0 480 86" preserveAspectRatio="none"><use href="#brush" width="480" height="86"/></svg><span>继续骑行</span></button>
+    <button class="quiet" id="secondary">重新出发</button><button id="homeButton">回到标题</button>
+   </section>
+  </article>
+ </section>
+</main>
+<aside hidden>《潮隐 2.0》独立实时开场
+全景、地表、草与枫叶图集和角色面部纹理来自《潮隐》原项目的自制美术。绑定马匹、树皮与环境录音授权和改编说明随离线包内嵌。配乐由本片的实时乐器与乐谱演奏。
+
+
+# 《潮隐》音效来源
+
+录音在离线游戏内随包分发。下列创作者与网站没有参与或认可本游戏。
+
+- `tide.mp3` 取自 RandomMind 录制的 Vistula 河岸波浪。为本游戏截取片段、滤除次声、匹配电平并制作交叉淡化循环。[原作 Sea and river wave sounds](https://opengameart.org/content/sea-and-river-wave-sounds) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `grove.mp3` 取自 TinyWorlds 创作的森林环境音。为本游戏截取片段、匹配电平、制作循环。[原作 Forest Ambience](https://opengameart.org/content/forest-ambience) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `foley.mp3` 中的钢刃取自 StarNinjas 的两把刀摩擦与交击录音。为本游戏剪去空白、整平峰值并组合成音效图集。[原作 20 Sword Sound Effects](https://opengameart.org/content/20-sword-sound-effects-attacks-and-clashes) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- `foley.mp3` 中的马蹄取自 congusbongus 改编的 `grass.mp3` 和 `ground.mp3`。本游戏将连串蹄声剪成单次落蹄，滤除次声、匹配电平、压缩，并按骑行步态重新排序。[改编来源 Horse gallop on different surfaces](https://opengameart.org/content/horse-gallop-on-different-surfaces) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 草地马蹄原始录音为 StephenSaldanha 的 [SRS_Foley_Horse_Galloping.wav](https://freesound.org/people/StephenSaldanha/sounds/165532/)，土路原始录音为 D4XX 的 [Single Horse Galopp](https://freesound.org/people/D4XX/sounds/564628/)。两份原始录音使用 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)。
+
+芒草风声、脚下砂石与枯叶、马具、鼓与拨弦、金属共鸣和空间混响由游戏实时合成。
+
+
+# 草甸地表
+
+`windlaid-meadow.webp` 由内置 ImageGen 按原创文字描述生成，作为草原地表的漫反射纹理。游戏在世界坐标中采样贴图，阴影和光照在运行时计算。
+
+生成描述见工程 README 的「原创美术」。
+
+
+# Bark Willow 02
+
+Charlotte Baglioni 在 Poly Haven 发布的 1K 树皮扫描，使用 CC0。游戏使用其颜色和 OpenGL 法线贴图，已转为 WebP。
+
+- [作品与作者](https://polyhaven.com/a/bark_willow_02)
+- [许可](https://polyhaven.com/license)
+
+
+《潮隐 2.1》马匹模型
+马身几何和贴图改编自 Mint 发布的 Black Stallion Horse，CC0 1.0。https://mint.gg/free-3d-models/black-stallion-horse
+将原站姿网格分区变形、细分、蒙皮，换用《潮隐》已有的 Valley Ride 骨架和疾驰动作。该骨架和原动作的许可与作者见同目录 SOURCE.md 和 LICENSE.txt。鬃毛、尾毛、动态马具、材质和服饰为本项目另制。
+
+
+MIT License
+
+Copyright (c) 2026 Prasenjit
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+# 马匹资产
+
+原始网格、蒙皮骨骼、毛色与法线纹理、鬃尾发片、肌肉修正形态和疾驰动作来自 Prasenjit 的 Valley Ride，按 MIT 授权使用。作者在项目的署名文件中说明这些资产由其 Blender 脚本自制。此处将源文件的 Meshopt 几何还原，将 KTX2 纹理转码为 JPEG 与带透明通道的 PNG，并把 MIT 全文内嵌至 GLB。项目自制了马鞍、鞍毯、缰绳、嚼环和马镫。
+
+- [原始资产及固定版本](https://github.com/StarKnightt/valley-ride/tree/89e56ccb8a1751f5cbfd806bb1a8c1853ff645f8/public/assets/horse)
+- [原作者署名及来源说明](https://github.com/StarKnightt/valley-ride/blob/89e56ccb8a1751f5cbfd806bb1a8c1853ff645f8/CREDITS.md)
+- [原作者 Blender 模型、骨骼与动作脚本](https://github.com/StarKnightt/valley-ride/tree/89e56ccb8a1751f5cbfd806bb1a8c1853ff645f8/tools/blender/horse)
+- [MIT 全文](LICENSE.txt)
+
+
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+</aside>
+<script type="module" src="./launch-fb031932b9a5.js"></script></body></html>

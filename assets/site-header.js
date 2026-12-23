@@ -13,7 +13,9 @@
     { id: 'hideout', text: '藏身处战神', href: 'tools/hideout-flip.html', i18n: 'hideoutNav' },
     { id: 'value', text: '价值曲线', href: 'tools/value-curve.html', i18n: 'valueCurveNav' },
     { id: 'gem', text: '技能倒卖', href: 'tools/gem-flip.html', i18n: 'gemFlipNav' },
-    { id: 'ninja', text: '忍者网配置解析', href: 'tools/ninja-import.html', i18n: 'ninjaImportNav' }
+    { id: 'ninja', text: '忍者网配置解析', href: 'tools/ninja-import.html', i18n: 'ninjaImportNav' },
+    { id: 'mf-filter', text: '过滤器', href: 'game/poe2-filter/' },
+    { id: 'games', text: '小游戏', href: 'games/index.html' }
   ];
 
   function href(path) {
@@ -104,7 +106,7 @@
         <h1>${title}</h1>
         <nav class="site-header-nav" aria-label="工具导航">
           ${navItems.map((item) => `
-            <a class="nav-link${item.id === active ? ' active' : ''}" href="${href(item.href)}"${item.i18n === 'regexNav' ? '' : ` data-i18n="${item.i18n}"`}>${item.text}</a>
+            <a class="nav-link${item.id === active ? ' active' : ''}" href="${href(item.href)}"${!item.i18n || item.i18n === 'regexNav' ? '' : ` data-i18n="${item.i18n}"`}>${item.text}</a>
           `).join('')}
         </nav>
       </div>

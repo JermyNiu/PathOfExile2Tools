@@ -286,7 +286,7 @@
     <a class="btn" href="data-update.html" data-i18n="dataUpdate">数据更新</a>
   </div>
 </header>
-<script src="../assets/site-header.js" data-root=".." data-active="regex" data-title="POE2 Tools"></script>
+<script src="../assets/site-header.js?v=20261218-filter-c2cb4ecbe740" data-root=".." data-active="regex" data-title="POE2 Tools"></script>
 
 <main class="shell">
   <section class="panel">
@@ -1012,7 +1012,7 @@ async function init() {
     const manifest = await window.POE2Versions.readJson(`../${selected.dataRoot}/manifest.json`);
     const dataPath = manifest.regexSearch?.presets || 'regex/search-presets.json';
     const affixPath = manifest.regexSearch?.affixes;
-    if (!affixPath) throw new Error('manifest.regexSearch.affixes missing');
+    if (!affixPath) throw new Error(`${selected.season} 词缀库待接入。城镇商店正则可在冰弩攻略中查看。`);
     state.data = await window.POE2Versions.readJson(`../${selected.dataRoot}/${dataPath}`);
     if (affixPath) state.affixCatalog = await window.POE2Versions.readJson(`../${selected.dataRoot}/${affixPath}`);
     state.entries = (state.data.entries || []).map((entry) => ({

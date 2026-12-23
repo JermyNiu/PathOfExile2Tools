@@ -346,7 +346,7 @@
     </div>
   </div>
 </header>
-<script src="../assets/site-header.js" data-root=".." data-active="hideout" data-title="POE2 Tools"></script>
+<script src="../assets/site-header.js?v=20261218-filter-c2cb4ecbe740" data-root=".." data-active="hideout" data-title="POE2 Tools"></script>
 
 <main class="shell">
   <section class="panel">
@@ -2315,7 +2315,7 @@ async function main() {
   currentVersion = version;
   const manifest = await window.POE2Versions.readJson(`../${version.dataRoot}/manifest.json`);
   const file = manifest.market?.hideoutFlips;
-  if (!file) throw new Error(`hideoutFlips missing in ${version.dataRoot}/manifest.json`);
+  if (!file) throw new Error(`${version.season} 藏身处市场数据待接入。`);
   const [snapshotData, candidateIndex] = await Promise.all([
     window.POE2Versions.readJson(`../${version.dataRoot}/${file}`),
     window.POE2Versions.readJson(`../${version.dataRoot}/market/candidates/index.json`).catch(() => ({ schemaVersion: 0, updatedAt: '', candidates: [] }))

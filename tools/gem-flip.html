@@ -302,7 +302,7 @@
     </div>
   </div>
 </header>
-<script src="../assets/site-header.js" data-root=".." data-active="gem" data-title="POE2 Tools"></script>
+<script src="../assets/site-header.js?v=20261218-filter-c2cb4ecbe740" data-root=".." data-active="gem" data-title="POE2 Tools"></script>
 
 <main class="shell">
   <section class="panel">
@@ -1817,7 +1817,17 @@ async function main() {
   applyBudgetQuery();
   const versions = await window.POE2Versions.readJson('../data/versions.json');
   const version = window.POE2Versions.selectedVersion(versions);
-  const skillCatalogPromise = window.POE2Versions.readJson(`../${version.dataRoot}/skills/snapshots/catalog-poe2db-4.5-complete.json`).catch(() => ({ entries: [] }));
+  const manifest = await window.POE2Versions.readJson(`../${version.dataRoot}/manifest.json`);
+  if (!manifest.market?.gemFlips) {
+    for (const id of ['refreshLivePriceBtn', 'refreshMaterialPricesBtn']) {
+      document.getElementById(id).disabled = true;
+    }
+    throw new Error(`${version.season} 技能市场数据待接入。`);
+  }
+  const catalogFile = manifest.skills?.catalog;
+  const skillCatalogPromise = catalogFile
+    ? window.POE2Versions.readJson(`../${version.dataRoot}/${catalogFile}`).catch(() => ({ entries: [] }))
+    : Promise.resolve({ entries: [] });
   const [skillCatalog, candidateIndex] = await Promise.all([
     skillCatalogPromise,
     window.POE2Versions.readJson(`../${version.dataRoot}/market/candidates/index.json`).catch(() => ({ schemaVersion: 0, updatedAt: '', candidates: [] }))
