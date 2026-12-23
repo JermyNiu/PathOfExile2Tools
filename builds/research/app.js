@@ -448,7 +448,7 @@ function setup(data) {
         .join('') +
       '</div><div class="flow">' +
       wFilters
-        .slice(0, 6)
+        .filter((k, i) => i < 6 || x?.tags.split(' ').includes(k))
         .map(
           (k) =>
             '<label style="display:inline-flex;align-items:center;gap:5px;flex-direction:row"><input type="checkbox" name="tags" value="' +
@@ -1802,7 +1802,7 @@ function setup(data) {
       selected: '',
     };
   // Seasonal viability and the quality of a particular import are separate.
-  const inLibrary = (p) => p.group !== '自研原型';
+  const inLibrary = (p) => p.group !== '自研原型' && !(p.grade === 'manual' && p.tags.includes('自研'));
   const states = ['能玩', '待确认', '不能玩'];
   const verdict = (p) =>
     data.verdicts[p.id] || {
@@ -1848,7 +1848,7 @@ function setup(data) {
   const reasonTitle = (p) =>
     p.group === '自研原型'
       ? '自研思路'
-      : getInfo(p).state === '已失效'
+      : verdict(p).status === '不能玩' || getInfo(p).state === '已失效'
         ? '为什么失效'
         : p.group === '历史参考'
           ? '当时强在哪'
@@ -2142,7 +2142,7 @@ function setup(data) {
     wMessage();
   }
   function wDrawCompare() {
-    const rows = w.choice.map(wFind).filter(Boolean),
+    const rows = w.choice.map(wFind).filter((p) => p && inLibrary(p)),
       el = $('compareInfo');
     if (!rows.length) {
       el.innerHTML = '';
@@ -2701,7 +2701,7 @@ function setup(data) {
       usermade = p.grade === 'manual';
     const notesa = wLocal.decisions.filter((q) => q.id === p.id),
       gear = W.gear.filter((a) => a.used.includes(h)),
-      other = W.profiles.filter((z) => z.family === p.family && z.id !== h);
+      other = W.profiles.filter((z) => inLibrary(z) === inLibrary(p) && z.family === p.family && z.id !== h);
     const legacy = p.editions
       .map(
         (x) =>
@@ -3093,6 +3093,7 @@ function setup(data) {
       active,
     );
   function mainResearch() {
+    const own = wAll().filter((p) => p.grade === 'manual' && !inLibrary(p));
     const self = W.profiles.filter((p) => p.group === '自研原型').sort((a, b) => b.order - a.order);
     app.innerHTML =
       head(
@@ -3125,6 +3126,18 @@ function setup(data) {
         )
         .join('') +
       '</div>' +
+      (own.length
+        ? h2('个人自研记录') +
+          '<p class="muted">只在当前浏览器保存，不计入公开 BD 库。</p><div class="oldgrid">' +
+          own
+            .map(
+              (p) =>
+                '<article class="sheet"><h3>' + hLink(p.id) + (isStar(p.id) ? ' ★' : '') +
+                '</h3><p>' + esc(p.logic) + '</p></article>',
+            )
+            .join('') +
+          '</div>'
+        : '') +
       h2('接着研究什么') +
       '<div class="oldgrid">' +
       [
