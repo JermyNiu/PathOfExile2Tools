@@ -406,11 +406,14 @@
   // The publication manifest is separate from the older season data packages.
   fetch('builds/research/live/manifest.json?rev=' + Date.now(), { cache: 'no-store' })
     .then((response) => response.ok ? response.json() : null)
-    .then((data) => {
-      const count = data?.counts?.profiles;
-      if (data?.schema === 1 && Number.isSafeInteger(count) && count > 0) {
-        document.getElementById('bd-count').textContent = count + ' 套研究记录';
-      }
+    .then(async (data) => {
+      if (data?.schema !== 1 || !/^[0-9a-f]{64}\.json$/.test(data.judgments)) return;
+      const response = await fetch('builds/research/live/objects/' + data.judgments);
+      if (!response.ok) return;
+      const entries = Object.values(await response.json());
+      if (entries.length !== data.counts.profiles || entries.some(row => typeof row.research !== 'boolean')) return;
+      const count = entries.filter(row => !row.research).length;
+      document.getElementById('bd-count').textContent = count + ' 套 BD';
     })
     .catch(() => {});
   let renderVersionSeq = 0;

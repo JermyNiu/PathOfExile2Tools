@@ -65,13 +65,19 @@ def verify(root=ROOT):
         profiles[k] = p
     check(seen == set(assets), 'unreferenced objects')
     check(profiles.keys() == verdicts.keys(), 'verdict coverage')
-    names, forms = set(), set()
+    names, forms, listed, available, packed = set(), set(), set(), set(), set()
     with ZipFile(io.BytesIO(assets[m['exports']['loadouts']])) as bundle:
         check(bundle.testzip() is None, 'ZIP CRC')
         for k, p in profiles.items():
             c, v = p['current'], verdicts[k]
+            public = p['group'] != '自研原型'
+            check(v['research'] is (not public), 'wrong library')
+            if public: listed.add(k)
+            if 'review' in v:
+                check(public and re.fullmatch(r'[0-9a-f]{40}', v['rulePob']) and v['review']['parts'] and
+                      v['review']['links'] and v['sourceSeason'] == v['review']['display']['season'], 'mechanics review')
             check(v['status'] in ('能玩','待确认','不能玩') and v['reason'] and v['scene']
-                  and v['sourceSeason'] == c['season'] and v['variant'] == c['selected'], k)
+                  and v['sourceSeason'] == v.get('review',{}).get('display', c)['season'] and v['variant'] == c['selected'], k)
             path = root/'data/builds'/(k+'.json')
             prior = json.loads(path.read_bytes()) if k in base_keys and path.is_file() else []
             rows = slots.get(k, prior)
@@ -91,6 +97,7 @@ def verify(root=ROOT):
                 check(row['id'] == k and u not in forms and u not in choices, 'duplicate form')
                 forms.add(u)
                 choices.add(u)
+                if public: available.add(u)
                 if k in index:
                     advice = index[k]['detail'][u]['advice']
                     check(advice['id'] == k and advice['default'] == (u == c['selected']), 'advice or default')
@@ -102,9 +109,11 @@ def verify(root=ROOT):
                     names.add(name)
                     raw = spec['raw'].encode()
                     check(sha256(raw).hexdigest() == spec['hash'] and len(raw) == spec['bytes'], name)
-                    check(bundle.read('BD研究台/配装/'+k+'/'+name) == raw, 'download differs from single file')
+                    if public:
+                        packed.add(name)
+                        check(bundle.read('BD研究台/配装/'+k+'/'+name) == raw, 'download differs from single file')
             check(len(choices) == c['branches'] and (c['selected'] in choices if choices else not c['selected']), k)
-        check(len(bundle.infolist()) == len(names)+4, 'unexpected ZIP contents')
+        check(len(bundle.infolist()) == len(packed)+4, 'unexpected ZIP contents')
         for title in ('逐套选型','配装与缺项','核心机制'):
             table = assets[m['exports'][title]]
             check(bundle.read('BD研究台/'+title+'.csv') == table, 'CSV mismatch')
@@ -112,13 +121,13 @@ def verify(root=ROOT):
             head, body = all_rows[0], all_rows[1:]
             check(all(len(row) == len(head) for row in body), 'CSV column count')
             if title == '逐套选型':
-                check(len(body) == len(profiles) and {r[0] for r in body} == set(profiles), 'all profiles')
+                check(len(body) == len(listed) and {r[0] for r in body} == listed, 'all profiles')
                 for row in body:
                     check(row[5] == verdicts[row[0]]['status'] and row[6] == verdicts[row[0]]['scene'], 'verdict CSV')
             elif title == '配装与缺项':
-                check(forms == {r[4] for r in body if r[13]}, 'forms CSV')
+                check(all(r[1] in listed for r in body) and available == {r[4] for r in body if r[13]}, 'forms CSV')
             else:
-                check(forms <= {r[3] for r in body}, 'mechanisms CSV')
+                check(available <= {r[3] for r in body} <= available | listed, 'mechanisms CSV')
     check(m['counts'] == {'profiles':len(profiles), 'forms':len(forms), 'files':len(names)}, 'published totals')
     return m['counts']
 

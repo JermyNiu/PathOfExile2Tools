@@ -1,4 +1,4 @@
-import { attachRelease } from './releases.js?v=26.1';
+import { attachRelease } from './releases.js?v=26.2';
 import { ice, firstStage, starterCard, iceDetail } from './leveling.js?v=25.1';
 
 const $ = (id) => document.getElementById(id);
@@ -944,7 +944,7 @@ function setup(data) {
         '三条做成了配装原型。其余保留为可检验的方向和对照。搜索没有输入作者成品、榜单或价格，研究者已知部分思路。独立生成不等于全网首创。',
       ) +
       '<div class="panel"><div class="flexline"><div><h3>优先做哪一步</h3><p class="short">想直接试人物看前三条。想找新机制，先测第 4 条侍从造柱，再测第 5 条代理漩涡。两条都要先证明效果归谁。</p></div>' +
-      link('#home/self', '查看原型和配装', 'btn') +
+      link('#research', '查看原型和配装', 'btn') +
       '</div></div><div class="list sub">' +
       data.laboratory
         .map((v, i) =>
@@ -1706,7 +1706,7 @@ function setup(data) {
     play: [],
   });
   const navState = initialFilters(),
-    jobsList = () => [...new Set(wAll().map((x) => x.job))].sort((a, b) => a.localeCompare(b, 'zh-CN'));
+    jobsList = () => [...new Set(wAll().filter(inLibrary).map((x) => x.job))].sort((a, b) => a.localeCompare(b, 'zh-CN'));
   const cleanState = () => {
     w.q = w.group = w.job = w.page = '';
     Object.assign(navState, initialFilters());
@@ -1802,6 +1802,7 @@ function setup(data) {
       selected: '',
     };
   // Seasonal viability and the quality of a particular import are separate.
+  const inLibrary = (p) => p.group !== '自研原型';
   const states = ['能玩', '待确认', '不能玩'];
   const verdict = (p) =>
     data.verdicts[p.id] || {
@@ -1817,7 +1818,7 @@ function setup(data) {
     return ['不可玩', '不能玩的', '不可以玩'].includes(key) ? '不能玩' : '';
   };
   const seasonBadge = (p) => {
-    const status = verdict(p).status;
+    const status = inLibrary(p) ? verdict(p).status : '研发中';
     return seal(states.includes(status) ? '本季' + status : status);
   };
   const tiers = {
@@ -1831,6 +1832,7 @@ function setup(data) {
     需重搭: 'rebuild',
     已失效: 'dead',
     自研待测: 'lab',
+    研发中: 'lab',
   };
   const seal = (n) => '<span class="decision ' + (tiers[n] || 'pending') + '">' + esc(n) + '</span>';
   const shortName = (p) => (p.name.includes(' · ') ? p.name.split(' · ').at(-1) : p.name);
@@ -2003,14 +2005,15 @@ function setup(data) {
     return r;
   }
   function home() {
-    const counts = states.map((key) => [key, W.profiles.filter((p) => verdict(p).status === key).length]);
+    const listed = W.profiles.filter(inLibrary);
+    const counts = states.map((key) => [key, listed.filter((p) => verdict(p).status === key).length]);
     app.innerHTML =
       '<section class="splash"><div><div class="overline">构筑档案　 /　' +
-      W.stats.profiles +
+      listed.length +
       ' 套研究记录 · 1 套国服开荒攻略</div><h1>本赛季，哪些 BD 能玩？</h1><p>' +
       detailTip() +
       '</p></div><div class="quickstat"><div class="miniheader"><span>本季判断</span><span>' +
-      W.profiles.length +
+      listed.length +
       ' 套</span></div><div class="sums">' +
       counts
         .map(([s, n]) => '<button data-summary="' + s + '"><b>' + n + '</b><span>' + s + ' ›</span></button>')
@@ -2024,7 +2027,7 @@ function setup(data) {
       qselect(
         'watchGroup',
         '全部来源',
-        ['开荒攻略', '本季公开', '本地对照', '历史参考', '自研原型', '个人记录'],
+        ['开荒攻略', '本季公开', '本地对照', '历史参考', '个人记录'],
         w.group,
       ) +
       qselect('watchState', '本季能否玩', states, navState.state) +
@@ -2233,6 +2236,7 @@ function setup(data) {
     const terms0 = stateTerm ? [] : terms(wNorm(w.q)),
       exactJob = jobsList().includes(w.q.trim());
     const results = wAll().filter((p) => {
+      if (!inLibrary(p)) return false;
       const c = getInfo(p);
       if (exactJob && p.job !== w.q.trim()) return false;
       const high = ['200', '200亢', '200亢奋', '200 亢奋', '200亢奋线索'].includes(w.q.trim());
@@ -2669,6 +2673,28 @@ function setup(data) {
         .join('')
     );
   }
+  function ruleReview(v) {
+    const r = v.review;
+    if (!r) return '';
+    const changes = r.parts
+      .map((part) =>
+        field(part.key + ' · ' + part.kind, '<strong>本季</strong> ' + esc(part.now) + '<br>此前 ' + esc(part.before)),
+      )
+      .join('');
+    const sources = r.links.map(([label, href]) => docLink(href, label)).filter(Boolean).join(' · ');
+    const note = r.modelNote || '仅复核规则，原档未按新提交重新计算。';
+    return (
+      field('适用边界', esc(r.limit)) +
+      wMore(
+        '本季改了什么 · ' + r.parts.length + ' 项',
+        changes +
+          field('核对依据', esc(r.evidence)) +
+          field('公开来源', sources) +
+          field('规则复核', docLink('https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/commit/' + v.rulePob,
+            'PoB ' + v.rulePob.slice(0, 12)) + '<br>' + esc(note)),
+      )
+    );
+  }
   function detail(p, uid) {
     const c = getInfo(p),
       h = p.id,
@@ -2706,7 +2732,7 @@ function setup(data) {
       : how;
     app.innerHTML =
       '<div class="barline topback">' +
-      link('#home', '← 返回 BD 库') +
+      (inLibrary(p) ? link('#home', '← 返回 BD 库') : link('#research', '← 返回 BD 研发')) +
       '<div class="flow">' +
       (usermade ? '<button id="updateNote">编辑补记</button>' : '') +
       star(p) +
@@ -2755,7 +2781,8 @@ function setup(data) {
       '<section class="sheet"><h2>' +
       (alternate ? '默认形态的证据' : '能打到哪里') +
       '</h2>' +
-      field('本季判断依据', esc(verdict(p).reason)) +
+      field(inLibrary(p) ? '本季判断依据' : '待验证', esc(verdict(p).reason)) +
+      ruleReview(verdict(p)) +
       field('原档核对', seal(alternate ? which.status : c.state) + ' ' + esc(c.why)) +
       field('清图', esc(p.map)) +
       field('单独打王', esc(p.boss)) +
@@ -3321,6 +3348,10 @@ function setup(data) {
       }
     }
     if (page === 'bd' || page === 'library') page = 'home';
+    if (page === 'home' && sub === 'self') {
+      page = 'research';
+      sub = '';
+    }
     if (page === 'ice-crossbow-bd' || page === 'ice') {
       page = 'home';
       sub = ice.id;
@@ -3373,14 +3404,11 @@ function setup(data) {
       const p = requested;
       if (p) {
         w.page = p.id;
+        if (!inLibrary(p)) active = 'research';
         if (p.id === ice.id) iceDetail(app, star, favorite);
         else detail(p, slug);
         if (slug) scroll = 'bdMechanic';
       } else {
-        if (sub === 'self') {
-          cleanState();
-          w.group = '自研原型';
-        }
         w.page = '';
         home();
       }
@@ -3438,8 +3466,8 @@ function setup(data) {
     window.scrollTo(0, 0);
     if (scroll && $(scroll)) $(scroll).scrollIntoView({ block: 'start' });
     document.title =
-      (w.page && active === 'home'
-        ? wFind(w.page)?.name
+      (requested
+        ? requested.name
         : { home: 'BD 库', season: '赛季研究', research: 'BD 研发' }[active]) + ' · 流放之路 2';
   }
   window.addEventListener('hashchange', route);

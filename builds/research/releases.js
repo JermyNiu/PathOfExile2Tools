@@ -77,17 +77,31 @@ export async function attachRelease(data) {
     W.profiles.some(
       (p) =>
         judgments[p.id]?.variant !== p.current.selected ||
+        judgments[p.id]?.research !== (p.group === '自研原型') ||
+        (judgments[p.id]?.rulePob && !/^[a-f0-9]{40}$/.test(judgments[p.id].rulePob)) ||
         !['能玩', '待确认', '不能玩'].includes(judgments[p.id]?.status),
     )
   )
     throw new Error('构筑与复核的形态不一致');
+  for (const p of W.profiles) {
+    const review = judgments[p.id].review;
+    if (review) {
+      for (const key of ['season', 'game', 'equip', 'grow', 'lack']) {
+        if (typeof review.display[key] === 'string') p.current[key] = review.display[key];
+      }
+    }
+  }
   data.verdicts = judgments;
   W.stats.profiles = W.profiles.length;
   W.stats.families = new Set(W.profiles.map((p) => p.family)).size;
   const pack = document.querySelector('.pack-link');
   pack.href = asset(manifest, manifest.exports.loadouts, '.zip');
-  pack.download = 'POE2-BD-' + manifest.index.slice(0, 10) + '.zip';
-  pack.title = '下载 ' + manifest.counts.files + ' 份配装文件和 3 张资料表';
+  pack.download = 'POE2-BD-' + manifest.exports.loadouts.slice(0, 10) + '.zip';
+  const publicFiles = W.profiles
+    .filter((p) => p.group !== '自研原型')
+    .flatMap((p) => data.shelf[p.id] || [])
+    .reduce((n, form) => n + form.files.length, 0);
+  pack.title = '下载 BD 库的 ' + publicFiles + ' 份配装文件和 3 张资料表。自研原型请在 BD 研发中单独下载。';
   for (const anchor of document.querySelectorAll('[data-table]')) {
     anchor.href = asset(manifest, manifest.exports[anchor.dataset.table], '.csv');
     anchor.download = anchor.dataset.table + '.csv';
