@@ -86,6 +86,10 @@ export async function attachRelease(data) {
   for (const p of W.profiles) {
     const review = judgments[p.id].review;
     if (review) {
+      if (review.sourceNoteUpdated) delete p.current.sourceNote;
+      if (review.mechanism && !Object.hasOwn(changes, p.id)) {
+        data.mechanisms.cases[data.mechanisms.base[p.id]] = review.mechanism;
+      }
       for (const key of ['season', 'game', 'equip', 'grow', 'lack']) {
         if (typeof review.display[key] === 'string') p.current[key] = review.display[key];
       }

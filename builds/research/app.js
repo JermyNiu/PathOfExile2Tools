@@ -1,4 +1,4 @@
-import { attachRelease } from './releases.js?v=26.2';
+import { attachRelease } from './releases.js?v=26.3';
 import { ice, firstStage, starterCard, iceDetail } from './leveling.js?v=25.1';
 
 const $ = (id) => document.getElementById(id);
@@ -2038,6 +2038,7 @@ function setup(data) {
         [
           ['1.0', '1.0 本赛季'],
           ['0.5', '0.5 系列'],
+          ['0.4', '0.4'],
           ['0.3', '0.3'],
           ['0.2', '0.2'],
           ['0.1', '0.1'],
@@ -2529,6 +2530,7 @@ function setup(data) {
       '<div class="branchsummary">' +
       esc(
         [
+          verdict(p).review?.shapeSeason,
           t.origin,
           t.author,
           t.level ? t.level + ' 级' : '',
@@ -2684,11 +2686,9 @@ function setup(data) {
     const sources = r.links.map(([label, href]) => docLink(href, label)).filter(Boolean).join(' · ');
     const note = r.modelNote || '仅复核规则，原档未按新提交重新计算。';
     return (
-      field('适用边界', esc(r.limit)) +
       wMore(
         '本季改了什么 · ' + r.parts.length + ' 项',
         changes +
-          field('核对依据', esc(r.evidence)) +
           field('公开来源', sources) +
           field('规则复核', docLink('https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/commit/' + v.rulePob,
             'PoB ' + v.rulePob.slice(0, 12)) + '<br>' + esc(note)),
@@ -2783,7 +2783,7 @@ function setup(data) {
       '</h2>' +
       field(inLibrary(p) ? '本季判断依据' : '待验证', esc(verdict(p).reason)) +
       ruleReview(verdict(p)) +
-      field('原档核对', seal(alternate ? which.status : c.state) + ' ' + esc(c.why)) +
+      field('原档核对', seal(alternate ? which.status : c.state) + ' ' + esc(verdict(p).review?.evidence || c.why)) +
       field('清图', esc(p.map)) +
       field('单独打王', esc(p.boss)) +
       field(
@@ -2799,7 +2799,7 @@ function setup(data) {
       '</section>' +
       '<section class="sheet"><h2>换季重点</h2>' +
       timeline(p) +
-      field(alternate ? '默认形态的限制' : '失效条件', esc(p.fail)) +
+      field(alternate ? '默认形态的限制' : '失效条件', esc(verdict(p).review?.limit || p.fail)) +
       field('本档复测', esc(reasonFor(p, which ? uid : '')?.test || p.test)) +
       field(alternate ? '默认形态的调整' : '可尝试调整', esc(p.adapt)) +
       (qty ? field('相关传奇', gear.map((z) => link('#items/view/' + z.ref, z.cn || z.name)).join('　')) : '') +
