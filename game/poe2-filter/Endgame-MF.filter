@@ -1,5 +1,5 @@
 # Endgame Drops | PoE2 | Conquerors of Wraeclast
-# 1.0.0c Hotfix 5 | equipment and market rules | personal use
+# 1.0.1 | equipment and market rules | personal use
 
 Show # always
 	AlwaysShow True
@@ -40,19 +40,8 @@ Show # market.red
 	PlayAlertSound 6 300
 
 Show # market.red
-	BaseType == "Perfect Iron Rune"
-	StackSize >= 10
-	SetFontSize 45
-	SetTextColor 255 255 255 255
-	SetBorderColor 255 75 85 255
-	SetBackgroundColor 161 18 35 238
-	PlayEffect Red
-	MinimapIcon 0 Red Diamond
-	PlayAlertSound 3 275
-
-Show # market.red
 	BaseType == "Sanguine Iron"
-	StackSize >= 14
+	StackSize >= 13
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 75 85 255
@@ -63,13 +52,57 @@ Show # market.red
 
 Show # market.red
 	BaseType == "Bloodvial of Komaki"
-	StackSize >= 17
+	StackSize >= 14
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 75 85 255
 	SetBackgroundColor 161 18 35 238
 	PlayEffect Red
 	MinimapIcon 0 Red Diamond
+	PlayAlertSound 3 275
+
+Show # market.red
+	BaseType == "Refined Necrotic Catalyst"
+	StackSize >= 15
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 75 85 255
+	SetBackgroundColor 161 18 35 238
+	PlayEffect Red
+	MinimapIcon 0 Red Cross
+	PlayAlertSound 2 275
+
+Show # market.red
+	BaseType == "Altered Collarbone"
+	StackSize >= 16
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 75 85 255
+	SetBackgroundColor 161 18 35 238
+	PlayEffect Red
+	MinimapIcon 0 Red Cross
+	PlayAlertSound 3 275
+
+Show # market.red
+	BaseType == "Bloodvial of Eldra"
+	StackSize >= 19
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 75 85 255
+	SetBackgroundColor 161 18 35 238
+	PlayEffect Red
+	MinimapIcon 0 Red Diamond
+	PlayAlertSound 3 275
+
+Show # market.red
+	BaseType == "Ancient Jawbone"
+	StackSize >= 2
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 75 85 255
+	SetBackgroundColor 161 18 35 238
+	PlayEffect Red
+	MinimapIcon 0 Red Cross
 	PlayAlertSound 3 275
 
 Show # market.red
@@ -84,7 +117,7 @@ Show # market.red
 	PlayAlertSound 4 275
 
 Show # market.red
-	BaseType == "Omen of Chance" "Omen of Chaotic Monsters" "Omen of the Hunt"
+	BaseType == "Omen of Dextral Annulment" "Omen of Sinistral Annulment" "Omen of Sinistral Erasure"
 	StackSize >= 2
 	SetFontSize 45
 	SetTextColor 255 255 255 255
@@ -95,18 +128,7 @@ Show # market.red
 	PlayAlertSound 4 275
 
 Show # market.red
-	BaseType == "Greater Rune of Alacrity"
-	StackSize >= 2
-	SetFontSize 45
-	SetTextColor 255 255 255 255
-	SetBorderColor 255 75 85 255
-	SetBackgroundColor 161 18 35 238
-	PlayEffect Red
-	MinimapIcon 0 Red Diamond
-	PlayAlertSound 3 275
-
-Show # market.red
-	BaseType == "Jiquani's Soul Core of Radiance" "Jiquani's Soul Core of Severing" "Opiloti's Soul Core of Assault"
+	BaseType == "Jiquani's Soul Core of Quaking" "Opiloti's Soul Core of Assault"
 	StackSize >= 2
 	SetFontSize 45
 	SetTextColor 255 255 255 255
@@ -115,17 +137,6 @@ Show # market.red
 	PlayEffect Red
 	MinimapIcon 0 Red Diamond
 	PlayAlertSound 13 275
-
-Show # market.red
-	BaseType == "Ancient Jawbone"
-	StackSize >= 3
-	SetFontSize 45
-	SetTextColor 255 255 255 255
-	SetBorderColor 255 75 85 255
-	SetBackgroundColor 161 18 35 238
-	PlayEffect Red
-	MinimapIcon 0 Red Cross
-	PlayAlertSound 3 275
 
 Show # market.red
 	BaseType == "Eternal Gold" "Sovereign Iron" "Undying Hide"
@@ -139,7 +150,7 @@ Show # market.red
 	PlayAlertSound 3 275
 
 Show # market.red
-	BaseType == "Omen of Dextral Annulment" "Omen of Dextral Erasure" "Omen of Sinistral Annulment" "Omen of Sinistral Erasure" "Omen of Whittling"
+	BaseType == "Omen of Dextral Erasure" "Omen of Whittling"
 	StackSize >= 3
 	SetFontSize 45
 	SetTextColor 255 255 255 255
@@ -150,7 +161,18 @@ Show # market.red
 	PlayAlertSound 4 275
 
 Show # market.red
-	BaseType == "Jiquani's Soul Core of Quaking"
+	BaseType == "Greater Rune of Alacrity"
+	StackSize >= 3
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 75 85 255
+	SetBackgroundColor 161 18 35 238
+	PlayEffect Red
+	MinimapIcon 0 Red Diamond
+	PlayAlertSound 3 275
+
+Show # market.red
+	BaseType == "Tzamoto's Soul Core of Ferocity"
 	StackSize >= 3
 	SetFontSize 45
 	SetTextColor 255 255 255 255
@@ -172,6 +194,17 @@ Show # market.red
 	PlayAlertSound 3 275
 
 Show # market.red
+	BaseType == "Fracturing Orb"
+	StackSize >= 4
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 75 85 255
+	SetBackgroundColor 161 18 35 238
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+	PlayAlertSound 5 295
+
+Show # market.red
 	BaseType == "Perfect Chaos Orb"
 	StackSize >= 4
 	SetFontSize 45
@@ -183,7 +216,29 @@ Show # market.red
 	PlayAlertSound 15 275
 
 Show # market.red
-	BaseType == "Concentrated Liquid Suffering"
+	BaseType == "Jiquani's Soul Core of Radiance"
+	StackSize >= 4
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 75 85 255
+	SetBackgroundColor 161 18 35 238
+	PlayEffect Red
+	MinimapIcon 0 Red Diamond
+	PlayAlertSound 13 275
+
+Show # market.red
+	BaseType == "Ancient Rib"
+	StackSize >= 5
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 75 85 255
+	SetBackgroundColor 161 18 35 238
+	PlayEffect Red
+	MinimapIcon 0 Red Cross
+	PlayAlertSound 3 275
+
+Show # market.red
+	BaseType == "Concentrated Liquid Suffering" "Potent Liquid Ferocity"
 	StackSize >= 5
 	SetFontSize 45
 	SetTextColor 255 255 255 255
@@ -192,6 +247,17 @@ Show # market.red
 	PlayEffect Red
 	MinimapIcon 0 Red Moon
 	PlayAlertSound 4 275
+
+Show # market.red
+	BaseType == "Idol of Ralakesh"
+	StackSize >= 5
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 75 85 255
+	SetBackgroundColor 161 18 35 238
+	PlayEffect Red
+	MinimapIcon 0 Red Hexagon
+	PlayAlertSound 13 275
 
 Show # market.red
 	BaseType == "Omen of Abyssal Echoes"
@@ -216,83 +282,6 @@ Show # market.red
 	PlayAlertSound 15 275
 
 Show # market.red
-	BaseType == "Astrid's Creativity"
-	StackSize >= 5
-	SetFontSize 45
-	SetTextColor 255 255 255 255
-	SetBorderColor 255 75 85 255
-	SetBackgroundColor 161 18 35 238
-	PlayEffect Red
-	MinimapIcon 0 Red Diamond
-	PlayAlertSound 3 275
-
-Show # market.red
-	BaseType == "Soul Core of Azcapa" "Tzamoto's Soul Core of Ferocity"
-	StackSize >= 5
-	SetFontSize 45
-	SetTextColor 255 255 255 255
-	SetBorderColor 255 75 85 255
-	SetBackgroundColor 161 18 35 238
-	PlayEffect Red
-	MinimapIcon 0 Red Diamond
-	PlayAlertSound 13 275
-
-Show # market.red
-	BaseType == "Ancient Rib"
-	StackSize >= 6
-	SetFontSize 45
-	SetTextColor 255 255 255 255
-	SetBorderColor 255 75 85 255
-	SetBackgroundColor 161 18 35 238
-	PlayEffect Red
-	MinimapIcon 0 Red Cross
-	PlayAlertSound 3 275
-
-Show # market.red
-	BaseType == "Vaal Catalysing Infuser"
-	StackSize >= 6
-	SetFontSize 45
-	SetTextColor 255 255 255 255
-	SetBorderColor 255 75 85 255
-	SetBackgroundColor 161 18 35 238
-	PlayEffect Red
-	MinimapIcon 0 Red Star
-	PlayAlertSound 1 275
-
-Show # market.red
-	BaseType == "Potent Liquid Ferocity"
-	StackSize >= 6
-	SetFontSize 45
-	SetTextColor 255 255 255 255
-	SetBorderColor 255 75 85 255
-	SetBackgroundColor 161 18 35 238
-	PlayEffect Red
-	MinimapIcon 0 Red Moon
-	PlayAlertSound 4 275
-
-Show # market.red
-	BaseType == "Fracturing Orb"
-	StackSize >= 6
-	SetFontSize 45
-	SetTextColor 255 255 255 255
-	SetBorderColor 255 75 85 255
-	SetBackgroundColor 161 18 35 238
-	PlayEffect Red
-	MinimapIcon 0 Red Star
-	PlayAlertSound 5 295
-
-Show # market.red
-	BaseType == "Idol of Sirrius"
-	StackSize >= 6
-	SetFontSize 45
-	SetTextColor 255 255 255 255
-	SetBorderColor 255 75 85 255
-	SetBackgroundColor 161 18 35 238
-	PlayEffect Red
-	MinimapIcon 0 Red Hexagon
-	PlayAlertSound 13 275
-
-Show # market.red
 	BaseType == "Auric Gold"
 	StackSize >= 6
 	SetFontSize 45
@@ -304,7 +293,7 @@ Show # market.red
 	PlayAlertSound 3 275
 
 Show # market.red
-	BaseType == "Perfect Adept Rune"
+	BaseType == "Perfect Adept Rune" "Perfect Mind Rune" "Perfect Resolve Rune"
 	StackSize >= 6
 	SetFontSize 45
 	SetTextColor 255 255 255 255
@@ -312,6 +301,28 @@ Show # market.red
 	SetBackgroundColor 161 18 35 238
 	PlayEffect Red
 	MinimapIcon 0 Red Diamond
+	PlayAlertSound 3 275
+
+Show # market.red
+	BaseType == "Soul Core of Azcapa"
+	StackSize >= 6
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 75 85 255
+	SetBackgroundColor 161 18 35 238
+	PlayEffect Red
+	MinimapIcon 0 Red Diamond
+	PlayAlertSound 13 275
+
+Show # market.red
+	BaseType == "Essence of the Sanguar"
+	StackSize >= 7
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 75 85 255
+	SetBackgroundColor 161 18 35 238
+	PlayEffect Red
+	MinimapIcon 0 Red Hexagon
 	PlayAlertSound 3 275
 
 Show # market.red
@@ -326,7 +337,18 @@ Show # market.red
 	PlayAlertSound 13 275
 
 Show # market.red
-	BaseType == "Perfect Charging Rune" "Perfect Resolve Rune" "Perfect Robust Rune"
+	BaseType == "Idol of Sirrius"
+	StackSize >= 7
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 75 85 255
+	SetBackgroundColor 161 18 35 238
+	PlayEffect Red
+	MinimapIcon 0 Red Hexagon
+	PlayAlertSound 13 275
+
+Show # market.red
+	BaseType == "Astrid's Creativity" "Perfect Body Rune" "Perfect Desert Rune" "Perfect Inspiration Rune" "Perfect Iron Rune" "Perfect Rebirth Rune" "Perfect Robust Rune" "Perfect Storm Rune" "Perfect Ward Rune"
 	StackSize >= 7
 	SetFontSize 45
 	SetTextColor 255 255 255 255
@@ -337,19 +359,41 @@ Show # market.red
 	PlayAlertSound 3 275
 
 Show # market.red
-	BaseType == "Perfect Ward Rune"
-	StackSize >= 8
+	BaseType == "Jiquani's Soul Core of Malediction"
+	StackSize >= 7
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 75 85 255
 	SetBackgroundColor 161 18 35 238
 	PlayEffect Red
 	MinimapIcon 0 Red Diamond
+	PlayAlertSound 13 275
+
+Show # market.red
+	BaseType == "Vaal Catalysing Infuser"
+	StackSize >= 8
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 75 85 255
+	SetBackgroundColor 161 18 35 238
+	PlayEffect Red
+	MinimapIcon 0 Red Star
+	PlayAlertSound 1 275
+
+Show # market.red
+	BaseType == "Bloodbound Essence"
+	StackSize >= 8
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 75 85 255
+	SetBackgroundColor 161 18 35 238
+	PlayEffect Red
+	MinimapIcon 0 Red Hexagon
 	PlayAlertSound 3 275
 
 Show # market.red
-	BaseType == "Perfect Body Rune" "Perfect Desert Rune" "Perfect Glacial Rune" "Perfect Mind Rune" "Perfect Rebirth Rune" "Perfect Stone Rune" "Perfect Storm Rune"
-	StackSize >= 9
+	BaseType == "Perfect Charging Rune" "Perfect Glacial Rune" "Perfect Stone Rune"
+	StackSize >= 8
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 75 85 255
@@ -369,7 +413,7 @@ Show # market.red
 	PlayAlertSound 10 275
 
 Show # market.red
-	BaseType == "Tecrod's Gaze"
+	BaseType == "Tecrod's Gaze" "Ulaman's Gaze"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 75 85 255
@@ -377,6 +421,16 @@ Show # market.red
 	PlayEffect Red
 	MinimapIcon 0 Red Cross
 	PlayAlertSound 3 275
+
+Show # market.red
+	BaseType == "Bat Idol" "Carved Majesty"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 75 85 255
+	SetBackgroundColor 161 18 35 238
+	PlayEffect Red
+	MinimapIcon 0 Red Hexagon
+	PlayAlertSound 13 275
 
 Show # market.red
 	BaseType == "Hinekora's Lock"
@@ -399,7 +453,7 @@ Show # market.red
 	PlayAlertSound 1 300
 
 Show # market.red
-	BaseType == "Omen of Chaotic Effectiveness" "Omen of Chaotic Quantity" "Omen of Chaotic Rarity" "Omen of Light" "Omen of Secret Compartments"
+	BaseType == "Omen of Chance" "Omen of Chaotic Effectiveness" "Omen of Chaotic Monsters" "Omen of Chaotic Quantity" "Omen of Chaotic Rarity" "Omen of Light" "Omen of Secret Compartments" "Omen of the Hunt"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 75 85 255
@@ -409,7 +463,7 @@ Show # market.red
 	PlayAlertSound 4 275
 
 Show # market.red
-	BaseType == "Aldur's Legacy" "Emergent Vigour"
+	BaseType == "Aldur's Legacy" "Emergent Protection" "Emergent Vigour"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 75 85 255
@@ -429,7 +483,7 @@ Show # market.red
 	PlayAlertSound 2 275
 
 Show # market.red
-	BaseType == "Guatelitzi's Thesis" "Jiquani's Thesis" "Raven-Touched Shard"
+	BaseType == "Guatelitzi's Thesis" "Jiquani's Soul Core of Severing" "Jiquani's Thesis" "Raven-Touched Shard"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 75 85 255
@@ -449,7 +503,7 @@ Show # market.red
 	PlayAlertSound 12 275
 
 Show # market.red
-	BaseType == "Azmeri Reliquary Key" "Tangmazu's Reliquary Key" "The Arbiter's Reliquary Key" "The Trialmaster's Reliquary Key"
+	BaseType == "Azmeri Reliquary Key" "Tangmazu's Reliquary Key"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 75 85 255
@@ -481,40 +535,40 @@ Show # market.orange
 	PlayAlertSound 15 220
 
 Show # market.orange
-	BaseType == "Refined Chayula's Catalyst" "Refined Esh's Catalyst"
+	BaseType "Uncut Spirit Gem"
+	GemLevel = 8
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Kite
+	PlayAlertSound 15 220
+
+Show # market.orange
+	BaseType == "Greater Essence of Opulence" "Perfect Essence of Battle"
 	StackSize >= 10
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
 	SetBackgroundColor 255 153 51 238
 	PlayEffect Orange
-	MinimapIcon 0 Orange Cross
-	PlayAlertSound 2 215
+	MinimapIcon 0 Orange Hexagon
+	PlayAlertSound 3 215
 
 Show # market.orange
-	BaseType == "Ancient Concentrated Liquid Suffering"
+	BaseType == "Idol of Egrin"
 	StackSize >= 10
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
 	SetBackgroundColor 255 153 51 238
 	PlayEffect Orange
-	MinimapIcon 0 Orange Moon
-	PlayAlertSound 4 215
+	MinimapIcon 0 Orange Hexagon
+	PlayAlertSound 13 215
 
 Show # market.orange
-	BaseType == "Greater Chaos Orb"
-	StackSize >= 10
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Circle
-	PlayAlertSound 2 215
-
-Show # market.orange
-	BaseType == "Greater Rune of Tithing" "Hedgewitch Assandra's Rune of Wisdom" "Medved's Tending" "Vorana's Carnage"
+	BaseType == "Sanguar Oil"
 	StackSize >= 10
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -525,14 +579,14 @@ Show # market.orange
 	PlayAlertSound 3 215
 
 Show # market.orange
-	BaseType == "Expedition Logbook"
+	BaseType == "Ancient Infuser"
 	StackSize >= 10
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
 	SetBackgroundColor 255 153 51 238
 	PlayEffect Orange
-	MinimapIcon 0 Orange Square
+	MinimapIcon 0 Orange Circle
 	PlayAlertSound 2 215
 
 Show # market.orange
@@ -558,19 +612,8 @@ Show # market.orange
 	PlayAlertSound 2 215
 
 Show # market.orange
-	BaseType == "Sanguar Oil"
-	StackSize >= 12
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Diamond
-	PlayAlertSound 3 215
-
-Show # market.orange
 	BaseType == "Perfect Regal Orb"
-	StackSize >= 13
+	StackSize >= 14
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -581,7 +624,7 @@ Show # market.orange
 
 Show # market.orange
 	BaseType == "Perfect Orb of Transmutation"
-	StackSize >= 15
+	StackSize >= 16
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -592,7 +635,7 @@ Show # market.orange
 
 Show # market.orange
 	BaseType == "Liquid Verisium"
-	StackSize >= 16
+	StackSize >= 17
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -602,8 +645,8 @@ Show # market.orange
 	PlayAlertSound 3 215
 
 Show # market.orange
-	BaseType == "Gnawed Collarbone"
-	StackSize >= 17
+	BaseType == "Altered Collarbone"
+	StackSize >= 2
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -613,19 +656,8 @@ Show # market.orange
 	PlayAlertSound 3 215
 
 Show # market.orange
-	BaseType == "Thaumaturgic Flux (Level 20)"
-	StackSize >= 17
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Square
-	PlayAlertSound 2 215
-
-Show # market.orange
-	BaseType == "Esh's Catalyst" "Refined Carapace Catalyst"
-	StackSize >= 18
+	BaseType == "Refined Necrotic Catalyst"
+	StackSize >= 2
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -635,18 +667,7 @@ Show # market.orange
 	PlayAlertSound 2 215
 
 Show # market.orange
-	BaseType == "Refined Skittering Catalyst" "Tul's Catalyst"
-	StackSize >= 19
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Cross
-	PlayAlertSound 2 215
-
-Show # market.orange
-	BaseType == "Concentrated Liquid Fear"
+	BaseType == "Ancient Potent Liquid Contempt" "Concentrated Liquid Fear"
 	StackSize >= 2
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -668,7 +689,7 @@ Show # market.orange
 	PlayAlertSound 3 215
 
 Show # market.orange
-	BaseType == "Idol of Ralakesh" "Rabbit Idol"
+	BaseType == "Idol of Greust"
 	StackSize >= 2
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -679,7 +700,7 @@ Show # market.orange
 	PlayAlertSound 13 215
 
 Show # market.orange
-	BaseType == "Bloodvial of Komaki" "Sanguine Iron"
+	BaseType == "Bloodvial of Eldra" "Bloodvial of Komaki" "Celestial Alloy" "Sanguine Iron"
 	StackSize >= 2
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -690,7 +711,7 @@ Show # market.orange
 	PlayAlertSound 3 215
 
 Show # market.orange
-	BaseType == "Crystallised Corruption" "Vaal Cultivation Orb"
+	BaseType == "Core Destabiliser" "Vaal Blacksmith's Infuser" "Vaal Cultivation Orb"
 	StackSize >= 2
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -701,7 +722,18 @@ Show # market.orange
 	PlayAlertSound 2 215
 
 Show # market.orange
-	BaseType == "Greater Rune of Leadership" "Perfect Inspiration Rune"
+	BaseType == "Uhtred's Saga"
+	StackSize >= 2
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Moon
+	PlayAlertSound 4 215
+
+Show # market.orange
+	BaseType == "Greater Rune of Leadership" "Masterwork Rune" "Serle's Triumph"
 	StackSize >= 2
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -712,7 +744,7 @@ Show # market.orange
 	PlayAlertSound 3 215
 
 Show # market.orange
-	BaseType == "Jiquani's Soul Core of Malediction" "Soul Core of Jiquani"
+	BaseType == "Atziri's Soul Core of Vitality" "Quipolatl's Soul Core of Flow" "Soul Core of Jiquani"
 	StackSize >= 2
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -721,6 +753,28 @@ Show # market.orange
 	PlayEffect Orange
 	MinimapIcon 0 Orange Diamond
 	PlayAlertSound 13 215
+
+Show # market.orange
+	BaseType == "Refined Carapace Catalyst"
+	StackSize >= 20
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Cross
+	PlayAlertSound 2 215
+
+Show # market.orange
+	BaseType == "Thaumaturgic Flux (Level 20)"
+	StackSize >= 20
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Square
+	PlayAlertSound 2 215
 
 Show # market.orange
 	BaseType == "Orb of Annulment"
@@ -734,7 +788,18 @@ Show # market.orange
 	PlayAlertSound 4 215
 
 Show # market.orange
-	BaseType == "Idol of Eeshta"
+	BaseType == "Reaver Catalyst"
+	StackSize >= 3
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Cross
+	PlayAlertSound 2 215
+
+Show # market.orange
+	BaseType == "Idol of Eeshta" "Rabbit Idol"
 	StackSize >= 3
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -756,7 +821,7 @@ Show # market.orange
 	PlayAlertSound 3 215
 
 Show # market.orange
-	BaseType == "Core Destabiliser" "Vaal Blacksmith's Infuser"
+	BaseType == "Crystallised Corruption" "Kamasa's Orb of Sacrifice"
 	StackSize >= 3
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -767,7 +832,7 @@ Show # market.orange
 	PlayAlertSound 2 215
 
 Show # market.orange
-	BaseType == "Omen of Sanctification" "Omen of Sinistral Necromancy" "Uhtred's Saga"
+	BaseType == "Omen of Sanctification" "Omen of Sinistral Necromancy"
 	StackSize >= 3
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -789,7 +854,7 @@ Show # market.orange
 	PlayAlertSound 15 270
 
 Show # market.orange
-	BaseType == "Kolr's Hunt" "Masterwork Rune" "Serle's Triumph"
+	BaseType == "Cadigan's Epiphany" "Katla's Gloom" "Kolr's Hunt"
 	StackSize >= 3
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -800,7 +865,7 @@ Show # market.orange
 	PlayAlertSound 3 215
 
 Show # market.orange
-	BaseType == "Soul Core of Quipolatl"
+	BaseType == "Atziri's Soul Core of Devotion" "Soul Core of Quipolatl"
 	StackSize >= 3
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -812,7 +877,7 @@ Show # market.orange
 
 Show # market.orange
 	BaseType == "Simulacrum Splinter"
-	StackSize >= 36
+	StackSize >= 33
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -822,29 +887,18 @@ Show # market.orange
 	PlayAlertSound 10 230
 
 Show # market.orange
-	BaseType == "Altered Collarbone" "Preserved Collarbone"
+	BaseType == "Liquid Despair"
 	StackSize >= 4
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
 	SetBackgroundColor 255 153 51 238
 	PlayEffect Orange
-	MinimapIcon 0 Orange Cross
-	PlayAlertSound 3 215
+	MinimapIcon 0 Orange Moon
+	PlayAlertSound 4 215
 
 Show # market.orange
-	BaseType == "Reaver Catalyst"
-	StackSize >= 4
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Cross
-	PlayAlertSound 2 215
-
-Show # market.orange
-	BaseType == "Bloodvial of Eldra" "Celestial Alloy" "Incurable Hide"
+	BaseType == "Incurable Hide" "Raw Bloodstone"
 	StackSize >= 4
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -855,7 +909,18 @@ Show # market.orange
 	PlayAlertSound 3 215
 
 Show # market.orange
-	BaseType == "Cadigan's Epiphany" "Greater Rune of Nobility" "Katla's Gloom"
+	BaseType == "Olroth's Saga" "Omen of Dextral Crystallisation" "Omen of Reinforcements"
+	StackSize >= 4
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Moon
+	PlayAlertSound 4 215
+
+Show # market.orange
+	BaseType == "Greater Rune of Nobility" "Uhtred's Sidereus" "Vorana's Carnage"
 	StackSize >= 4
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -866,7 +931,7 @@ Show # market.orange
 	PlayAlertSound 3 215
 
 Show # market.orange
-	BaseType == "Atziri's Soul Core of Vitality" "Quipolatl's Soul Core of Flow"
+	BaseType == "Soul Core of Tacati"
 	StackSize >= 4
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -877,7 +942,18 @@ Show # market.orange
 	PlayAlertSound 13 215
 
 Show # market.orange
-	BaseType == "Ancient Concentrated Liquid Isolation" "Liquid Despair"
+	BaseType == "Preserved Collarbone" "Preserved Cranium"
+	StackSize >= 5
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Cross
+	PlayAlertSound 3 215
+
+Show # market.orange
+	BaseType == "Ancient Concentrated Liquid Isolation"
 	StackSize >= 5
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -888,7 +964,29 @@ Show # market.orange
 	PlayAlertSound 4 215
 
 Show # market.orange
-	BaseType == "Omen of Dextral Crystallisation"
+	BaseType == "Fox Idol" "Idol of Maxarius"
+	StackSize >= 5
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Hexagon
+	PlayAlertSound 13 215
+
+Show # market.orange
+	BaseType == "Transcendent Alloy"
+	StackSize >= 5
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Diamond
+	PlayAlertSound 3 215
+
+Show # market.orange
+	BaseType == "Medved's Saga" "Omen of Dextral Necromancy" "Omen of Sinistral Crystallisation"
 	StackSize >= 5
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -910,7 +1008,7 @@ Show # market.orange
 	PlayAlertSound 15 270
 
 Show # market.orange
-	BaseType == "Jiquani's Soul Core of Abundance" "Soul Core of Tacati"
+	BaseType == "Atziri's Soul Core of Alacrity"
 	StackSize >= 5
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -921,7 +1019,7 @@ Show # market.orange
 	PlayAlertSound 13 215
 
 Show # market.orange
-	BaseType == "Refined Necrotic Catalyst" "Refined Reaver Catalyst"
+	BaseType == "Refined Reaver Catalyst" "Refined Tul's Catalyst"
 	StackSize >= 6
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -932,51 +1030,7 @@ Show # market.orange
 	PlayAlertSound 2 215
 
 Show # market.orange
-	BaseType == "Greater Essence of Opulence"
-	StackSize >= 6
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Hexagon
-	PlayAlertSound 3 215
-
-Show # market.orange
-	BaseType == "Idol of Maxarius"
-	StackSize >= 6
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Hexagon
-	PlayAlertSound 13 215
-
-Show # market.orange
-	BaseType == "Sovereign Alloy"
-	StackSize >= 6
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Diamond
-	PlayAlertSound 3 215
-
-Show # market.orange
-	BaseType == "Kamasa's Orb of Sacrifice"
-	StackSize >= 6
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Circle
-	PlayAlertSound 2 215
-
-Show # market.orange
-	BaseType == "Olroth's Saga" "Omen of Sinistral Crystallisation" "Omen of the Blessed"
+	BaseType == "Omen of the Blessed"
 	StackSize >= 6
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -998,7 +1052,7 @@ Show # market.orange
 	PlayAlertSound 3 215
 
 Show # market.orange
-	BaseType == "Atziri's Soul Core of Devotion"
+	BaseType == "Soul Core of Citaqualotl" "Xopec's Soul Core of Power"
 	StackSize >= 6
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -1009,63 +1063,8 @@ Show # market.orange
 	PlayAlertSound 13 215
 
 Show # market.orange
-	BaseType == "Refined Xoph's Catalyst"
+	BaseType == "Refined Xoph's Catalyst" "Sibilant Catalyst"
 	StackSize >= 7
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Cross
-	PlayAlertSound 2 215
-
-Show # market.orange
-	BaseType == "Perfect Essence of Battle"
-	StackSize >= 7
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Hexagon
-	PlayAlertSound 3 215
-
-Show # market.orange
-	BaseType == "Raw Bloodstone" "Transcendent Alloy"
-	StackSize >= 7
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Diamond
-	PlayAlertSound 3 215
-
-Show # market.orange
-	BaseType == "Medved's Saga"
-	StackSize >= 7
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Moon
-	PlayAlertSound 4 215
-
-Show # market.orange
-	BaseType == "Uhtred's Sidereus"
-	StackSize >= 7
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Diamond
-	PlayAlertSound 3 215
-
-Show # market.orange
-	BaseType == "Sibilant Catalyst"
-	StackSize >= 8
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -1076,7 +1075,7 @@ Show # market.orange
 
 Show # market.orange
 	BaseType == "Potent Liquid Contempt"
-	StackSize >= 8
+	StackSize >= 7
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -1087,7 +1086,7 @@ Show # market.orange
 
 Show # market.orange
 	BaseType == "Essence of the Breach"
-	StackSize >= 8
+	StackSize >= 7
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -1097,19 +1096,19 @@ Show # market.orange
 	PlayAlertSound 3 215
 
 Show # market.orange
-	BaseType == "Omen of Amelioration"
-	StackSize >= 8
+	BaseType == "Sovereign Alloy" "The Runefather's Alloy"
+	StackSize >= 7
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
 	SetBackgroundColor 255 153 51 238
 	PlayEffect Orange
-	MinimapIcon 0 Orange Moon
-	PlayAlertSound 4 215
+	MinimapIcon 0 Orange Diamond
+	PlayAlertSound 3 215
 
 Show # market.orange
-	BaseType == "Rune of Foundations" "Rune of Renown"
-	StackSize >= 8
+	BaseType == "Betrayal of Aldur" "Rune of Renown"
+	StackSize >= 7
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -1120,7 +1119,7 @@ Show # market.orange
 
 Show # market.orange
 	BaseType == "Void Flux"
-	StackSize >= 8
+	StackSize >= 7
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -1130,7 +1129,62 @@ Show # market.orange
 	PlayAlertSound 2 215
 
 Show # market.orange
-	BaseType == "Jiquani's Soul Core of Squalls" "Soul Core of Citaqualotl" "Xopec's Soul Core of Power"
+	BaseType == "Jiquani's Soul Core of Abundance"
+	StackSize >= 7
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Diamond
+	PlayAlertSound 13 215
+
+Show # market.orange
+	BaseType == "Refined Chayula's Catalyst" "Refined Esh's Catalyst"
+	StackSize >= 8
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Cross
+	PlayAlertSound 2 215
+
+Show # market.orange
+	BaseType == "Essence of Insanity"
+	StackSize >= 8
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Hexagon
+	PlayAlertSound 3 215
+
+Show # market.orange
+	BaseType == "Idol of the Sycophant"
+	StackSize >= 8
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Hexagon
+	PlayAlertSound 13 215
+
+Show # market.orange
+	BaseType == "Rune of Foundations"
+	StackSize >= 8
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Diamond
+	PlayAlertSound 3 215
+
+Show # market.orange
+	BaseType == "Soul Core of Zantipi"
 	StackSize >= 8
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -1141,51 +1195,7 @@ Show # market.orange
 	PlayAlertSound 13 215
 
 Show # market.orange
-	BaseType == "Preserved Cranium"
-	StackSize >= 9
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Cross
-	PlayAlertSound 3 215
-
-Show # market.orange
-	BaseType == "Refined Tul's Catalyst"
-	StackSize >= 9
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Cross
-	PlayAlertSound 2 215
-
-Show # market.orange
-	BaseType == "Runic Alloy" "The Runefather's Alloy"
-	StackSize >= 9
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Diamond
-	PlayAlertSound 3 215
-
-Show # market.orange
-	BaseType == "Vaal Armourer's Infuser"
-	StackSize >= 9
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Circle
-	PlayAlertSound 2 215
-
-Show # market.orange
-	BaseType == "Omen of Dextral Necromancy"
+	BaseType == "Ancient Concentrated Liquid Suffering"
 	StackSize >= 9
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -1196,7 +1206,18 @@ Show # market.orange
 	PlayAlertSound 4 215
 
 Show # market.orange
-	BaseType == "Countess Seske's Rune of Archery"
+	BaseType == "Essence of Opulence"
+	StackSize >= 9
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Hexagon
+	PlayAlertSound 3 215
+
+Show # market.orange
+	BaseType == "Olroth's Crest of the Sun"
 	StackSize >= 9
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -1207,7 +1228,40 @@ Show # market.orange
 	PlayAlertSound 3 215
 
 Show # market.orange
-	BaseType == "Atziri's Soul Core of Alacrity"
+	BaseType == "Greater Chaos Orb"
+	StackSize >= 9
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Circle
+	PlayAlertSound 2 215
+
+Show # market.orange
+	BaseType == "Omen of Amelioration"
+	StackSize >= 9
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Moon
+	PlayAlertSound 4 215
+
+Show # market.orange
+	BaseType == "Greater Rune of Tithing" "Hedgewitch Assandra's Rune of Wisdom" "Medved's Tending"
+	StackSize >= 9
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Diamond
+	PlayAlertSound 3 215
+
+Show # market.orange
+	BaseType == "Jiquani's Soul Core of Squalls"
 	StackSize >= 9
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -1218,7 +1272,7 @@ Show # market.orange
 	PlayAlertSound 13 215
 
 Show # market.orange
-	BaseType == "Amanamu's Gaze" "Ancient Collarbone" "Ancient Jawbone" "Ancient Rib" "Kurgal's Gaze" "Ulaman's Gaze"
+	BaseType == "Amanamu's Gaze" "Ancient Collarbone" "Ancient Jawbone" "Ancient Rib"
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -1236,6 +1290,16 @@ Show # market.orange
 	PlayEffect Orange
 	MinimapIcon 0 Orange Star
 	PlayAlertSound 1 270
+
+Show # market.orange
+	BaseType == "Breachstone"
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Cross
+	PlayAlertSound 2 215
 
 Show # market.orange
 	BaseType == "Concentrated Liquid Isolation" "Concentrated Liquid Suffering" "Potent Liquid Ferocity"
@@ -1258,6 +1322,16 @@ Show # market.orange
 	PlayAlertSound 6 300
 
 Show # market.orange
+	BaseType == "Bloodbound Essence" "Essence of the Sanguar"
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Hexagon
+	PlayAlertSound 3 215
+
+Show # market.orange
 	BaseType == "Orb of Extraction"
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -1278,7 +1352,7 @@ Show # market.orange
 	PlayAlertSound 5 295
 
 Show # market.orange
-	BaseType == "Carved Majesty" "Carved Tenacity" "Idol of Sirrius"
+	BaseType == "Carved Tenacity" "Idol of Ralakesh" "Idol of Sirrius"
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -1298,7 +1372,7 @@ Show # market.orange
 	PlayAlertSound 3 215
 
 Show # market.orange
-	BaseType == "Omen of Abyssal Echoes" "Omen of Chance" "Omen of Chaotic Monsters" "Omen of Dextral Annulment" "Omen of Dextral Erasure" "Omen of Sinistral Annulment" "Omen of Sinistral Erasure" "Omen of Whittling" "Omen of the Hunt"
+	BaseType == "Omen of Abyssal Echoes" "Omen of Dextral Annulment" "Omen of Dextral Erasure" "Omen of Sinistral Annulment" "Omen of Sinistral Erasure" "Omen of Whittling"
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -1318,7 +1392,7 @@ Show # market.orange
 	PlayAlertSound 15 270
 
 Show # market.orange
-	BaseType == "Astrid's Creativity" "Emergent Possibility" "Emergent Protection" "Greater Rune of Alacrity" "Perfect Adept Rune" "Perfect Body Rune" "Perfect Charging Rune" "Perfect Desert Rune" "Perfect Glacial Rune" "Perfect Iron Rune" "Perfect Mind Rune" "Perfect Rebirth Rune" "Perfect Resolve Rune" "Perfect Robust Rune" "Perfect Stone Rune" "Perfect Storm Rune" "Perfect Ward Rune"
+	BaseType == "Astrid's Creativity" "Emergent Possibility" "Greater Rune of Alacrity" "Perfect Adept Rune" "Perfect Body Rune" "Perfect Charging Rune" "Perfect Desert Rune" "Perfect Glacial Rune" "Perfect Inspiration Rune" "Perfect Iron Rune" "Perfect Mind Rune" "Perfect Rebirth Rune" "Perfect Resolve Rune" "Perfect Robust Rune" "Perfect Stone Rune" "Perfect Storm Rune" "Perfect Ward Rune"
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -1328,7 +1402,7 @@ Show # market.orange
 	PlayAlertSound 3 215
 
 Show # market.orange
-	BaseType == "Jiquani's Soul Core of Quaking" "Jiquani's Soul Core of Radiance" "Jiquani's Soul Core of Severing" "Opiloti's Soul Core of Assault" "Quipolatl's Thesis" "Soul Core of Azcapa" "Tzamoto's Soul Core of Ferocity"
+	BaseType == "Jiquani's Soul Core of Malediction" "Jiquani's Soul Core of Quaking" "Jiquani's Soul Core of Radiance" "Opiloti's Soul Core of Assault" "Quipolatl's Thesis" "Soul Core of Azcapa" "Tzamoto's Soul Core of Ferocity"
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -1338,7 +1412,7 @@ Show # market.orange
 	PlayAlertSound 13 215
 
 Show # market.orange
-	BaseType == "Breachlord's Amalgam" "Breachlord's Rift" "Esh's Prowess" "Garukhan's Resolve" "Hyrri's Draw" "Medved's Felling" "Mórrigan's Insight" "Sevira's Devotion" "Uhtred's Omen" "Zerphi's Infamy"
+	BaseType == "Amanamu's Tithe" "Breachlord's Rift" "Esh's Prowess" "Hyrri's Draw" "Lundara's Gale" "Medved's Felling" "Mórrigan's Insight" "Sevira's Devotion" "Uhtred's Omen" "Zerphi's Infamy"
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -1348,7 +1422,7 @@ Show # market.orange
 	PlayAlertSound 12 220
 
 Show # market.orange
-	BaseType == "An Audience with the King" "Ancient Crisis Fragment" "Breachlord Sac" "Faded Crisis Fragment" "Head of the King" "Kulemak's Invitation" "Olroth's Reliquary Key" "Origin Core" "Origin Spark" "Raven's Reflection" "Ritualistic Reliquary Key" "Sevira's First Signet" "Sevira's Second Signet" "Sevira's Third Signet" "Simulacrum" "Weathered Crisis Fragment" "Xesht's Reliquary Key"
+	BaseType == "Ancient Crisis Fragment" "Breachlord Sac" "Faded Crisis Fragment" "Head of the King" "Kulemak's Invitation" "Olroth's Reliquary Key" "Origin Core" "Raven's Reflection" "Sevira's First Signet" "Sevira's Second Signet" "Sevira's Third Signet" "Simulacrum" "The Arbiter's Reliquary Key" "The Trialmaster's Reliquary Key" "Weathered Crisis Fragment" "Xesht's Reliquary Key"
 	SetFontSize 45
 	SetTextColor 25 15 5 255
 	SetBorderColor 255 245 210 255
@@ -1360,6 +1434,17 @@ Show # market.orange
 Show # market.gold
 	BaseType "Uncut Spirit Gem"
 	GemLevel = 14
+	SetFontSize 42
+	SetTextColor 255 227 119 255
+	SetBorderColor 244 190 68 255
+	SetBackgroundColor 48 36 14 238
+	PlayEffect Yellow Temp
+	MinimapIcon 1 Yellow Kite
+	PlayAlertSound 15 220
+
+Show # market.gold
+	BaseType "Uncut Spirit Gem"
+	GemLevel = 15
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
@@ -1392,17 +1477,6 @@ Show # market.gold
 
 Show # market.gold
 	BaseType "Uncut Spirit Gem"
-	GemLevel = 8
-	SetFontSize 42
-	SetTextColor 255 227 119 255
-	SetBorderColor 244 190 68 255
-	SetBackgroundColor 48 36 14 238
-	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Kite
-	PlayAlertSound 15 220
-
-Show # market.gold
-	BaseType "Uncut Spirit Gem"
 	GemLevel = 9
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1413,7 +1487,7 @@ Show # market.gold
 	PlayAlertSound 15 220
 
 Show # market.gold
-	BaseType == "Carapace Catalyst"
+	BaseType == "Preserved Jawbone"
 	StackSize >= 10
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1421,10 +1495,32 @@ Show # market.gold
 	SetBackgroundColor 48 36 14 238
 	PlayEffect Yellow Temp
 	MinimapIcon 1 Yellow Cross
-	PlayAlertSound 2 150
+	PlayAlertSound 3 165
 
 Show # market.gold
-	BaseType == "Ancient Rune of Witchcraft" "Breath of Aldur" "Greater Iron Rune" "Ire of Aldur" "Rune of the Prism" "Warding Rune of Annihilation"
+	BaseType == "Perfect Essence of Seeking" "Perfect Essence of the Mind"
+	StackSize >= 10
+	SetFontSize 42
+	SetTextColor 255 227 119 255
+	SetBorderColor 244 190 68 255
+	SetBackgroundColor 48 36 14 238
+	PlayEffect Yellow Temp
+	MinimapIcon 1 Yellow Hexagon
+	PlayAlertSound 3 175
+
+Show # market.gold
+	BaseType == "Gemcutter's Prism" "Yaomac's Orb of Sacrifice"
+	StackSize >= 10
+	SetFontSize 42
+	SetTextColor 255 227 119 255
+	SetBorderColor 244 190 68 255
+	SetBackgroundColor 48 36 14 238
+	PlayEffect Yellow Temp
+	MinimapIcon 1 Yellow Circle
+	PlayAlertSound 2 160
+
+Show # market.gold
+	BaseType == "Ancient Rune of Extraction" "Breath of Aldur" "Desert Rune" "Greater Body Rune" "Lesser Glacial Rune" "Warding Rune of Annihilation" "Warding Rune of Bodyguards" "Warding Rune of Equinox"
 	StackSize >= 10
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1435,8 +1531,8 @@ Show # market.gold
 	PlayAlertSound 3 165
 
 Show # market.gold
-	BaseType == "Refined Flesh Catalyst" "Refined Neural Catalyst"
-	StackSize >= 11
+	BaseType == "Refined Adaptive Catalyst"
+	StackSize >= 12
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
@@ -1446,7 +1542,7 @@ Show # market.gold
 	PlayAlertSound 2 150
 
 Show # market.gold
-	BaseType == "Gemcutter's Prism"
+	BaseType == "Glassblower's Bauble"
 	StackSize >= 12
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1457,7 +1553,29 @@ Show # market.gold
 	PlayAlertSound 2 160
 
 Show # market.gold
-	BaseType == "Armourer's Scrap" "Glassblower's Bauble"
+	BaseType == "Greater Regal Orb"
+	StackSize >= 13
+	SetFontSize 42
+	SetTextColor 255 227 119 255
+	SetBorderColor 244 190 68 255
+	SetBackgroundColor 48 36 14 238
+	PlayEffect Yellow Temp
+	MinimapIcon 1 Yellow Circle
+	PlayAlertSound 2 160
+
+Show # market.gold
+	BaseType == "Exceptional Verisium"
+	StackSize >= 14
+	SetFontSize 42
+	SetTextColor 255 227 119 255
+	SetBorderColor 244 190 68 255
+	SetBackgroundColor 48 36 14 238
+	PlayEffect Yellow Temp
+	MinimapIcon 1 Yellow Diamond
+	PlayAlertSound 3 160
+
+Show # market.gold
+	BaseType == "Armourer's Scrap"
 	StackSize >= 14
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1468,7 +1586,7 @@ Show # market.gold
 	PlayAlertSound 2 160
 
 Show # market.gold
-	BaseType == "Greater Regal Orb"
+	BaseType == "Blacksmith's Whetstone"
 	StackSize >= 15
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1479,41 +1597,8 @@ Show # market.gold
 	PlayAlertSound 2 160
 
 Show # market.gold
-	BaseType == "Sanguar Thread"
-	StackSize >= 16
-	SetFontSize 42
-	SetTextColor 255 227 119 255
-	SetBorderColor 244 190 68 255
-	SetBackgroundColor 48 36 14 238
-	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Diamond
-	PlayAlertSound 3 160
-
-Show # market.gold
-	BaseType == "Refined Adaptive Catalyst"
-	StackSize >= 17
-	SetFontSize 42
-	SetTextColor 255 227 119 255
-	SetBorderColor 244 190 68 255
-	SetBackgroundColor 48 36 14 238
-	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Cross
-	PlayAlertSound 2 150
-
-Show # market.gold
-	BaseType == "Greater Jeweller's Orb"
-	StackSize >= 18
-	SetFontSize 42
-	SetTextColor 255 227 119 255
-	SetBorderColor 244 190 68 255
-	SetBackgroundColor 48 36 14 238
-	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Circle
-	PlayAlertSound 2 160
-
-Show # market.gold
 	BaseType == "Thaumaturgic Flux (Level 19)"
-	StackSize >= 18
+	StackSize >= 16
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
@@ -1523,18 +1608,7 @@ Show # market.gold
 	PlayAlertSound 2 140
 
 Show # market.gold
-	BaseType == "Gnawed Collarbone"
-	StackSize >= 2
-	SetFontSize 42
-	SetTextColor 255 227 119 255
-	SetBorderColor 244 190 68 255
-	SetBackgroundColor 48 36 14 238
-	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Cross
-	PlayAlertSound 3 165
-
-Show # market.gold
-	BaseType == "Esh's Catalyst" "Refined Carapace Catalyst" "Refined Sibilant Catalyst" "Refined Skittering Catalyst" "Tul's Catalyst" "Xoph's Catalyst"
+	BaseType == "Refined Carapace Catalyst" "Refined Sibilant Catalyst" "Xoph's Catalyst"
 	StackSize >= 2
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1545,7 +1619,7 @@ Show # market.gold
 	PlayAlertSound 2 150
 
 Show # market.gold
-	BaseType == "Ancient Concentrated Liquid Fear" "Ancient Potent Liquid Contempt" "Ancient Potent Liquid Ferocity" "Liquid Disgust" "Potent Liquid Melancholy"
+	BaseType == "Ancient Liquid Despair" "Ancient Potent Liquid Ferocity" "Ancient Potent Liquid Melancholy" "Liquid Disgust"
 	StackSize >= 2
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1556,7 +1630,7 @@ Show # market.gold
 	PlayAlertSound 4 165
 
 Show # market.gold
-	BaseType == "Essence of Abrasion" "Essence of Delirium" "Essence of Insanity" "Essence of Opulence"
+	BaseType == "Essence of Abrasion" "Essence of Delirium" "Perfect Essence of Enhancement" "Perfect Essence of Haste"
 	StackSize >= 2
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1567,7 +1641,7 @@ Show # market.gold
 	PlayAlertSound 3 175
 
 Show # market.gold
-	BaseType == "Hawk Idol" "Idol of Alira" "Idol of Egrin" "Idol of Thruldana" "Idol of the Sycophant" "Ox Idol"
+	BaseType == "Primate Idol"
 	StackSize >= 2
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1578,7 +1652,7 @@ Show # market.gold
 	PlayAlertSound 13 175
 
 Show # market.gold
-	BaseType == "Liquid Verisium" "Olroth's Crest of the Sun" "Sanguar Oil" "The Runebinder's Alloy"
+	BaseType == "Liquid Verisium" "Protective Alloy" "Runic Alloy" "The Runebinder's Alloy"
 	StackSize >= 2
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1589,7 +1663,7 @@ Show # market.gold
 	PlayAlertSound 3 160
 
 Show # market.gold
-	BaseType == "Ancient Infuser" "Kopec's Orb of Sacrifice" "Orb of Chance"
+	BaseType == "Kopec's Orb of Sacrifice" "Orb of Chance" "Vaal Armourer's Infuser"
 	StackSize >= 2
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1600,7 +1674,7 @@ Show # market.gold
 	PlayAlertSound 2 160
 
 Show # market.gold
-	BaseType == "Omen of Catalysing Exaltation" "Omen of Putrefaction" "Vorana's Saga"
+	BaseType == "Omen of Answered Prayers" "Omen of Catalysing Exaltation" "Omen of Sinistral Exaltation" "Vorana's Saga"
 	StackSize >= 2
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1622,7 +1696,7 @@ Show # market.gold
 	PlayAlertSound 15 270
 
 Show # market.gold
-	BaseType == "Iron Rune" "Rune of Reach" "Saqawal's Rune of the Sky"
+	BaseType == "Countess Seske's Rune of Archery" "Craiceann's Rune of Warding" "Iron Rune" "Rune of Reach" "Saqawal's Rune of the Sky"
 	StackSize >= 2
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1633,7 +1707,7 @@ Show # market.gold
 	PlayAlertSound 3 165
 
 Show # market.gold
-	BaseType == "Blazing Flux" "Chilling Flux" "Crackling Flux" "Thaumaturgic Flux (Level 20)"
+	BaseType == "Blazing Flux" "Chilling Flux" "Crackling Flux" "Expedition Logbook" "Thaumaturgic Flux (Level 20)"
 	StackSize >= 2
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1644,7 +1718,7 @@ Show # market.gold
 	PlayAlertSound 2 140
 
 Show # market.gold
-	BaseType == "Atziri's Soul Core of Inoculation" "Estazunti's Soul Core of Convalescence" "Guatelitzi's Soul Core of Endurance" "Jiquani's Soul Core of Automation" "Jiquani's Soul Core of Munitions" "Jiquani's Soul Core of Rallying" "Jiquani's Soul Core of Rippling" "Soul Core of Atmohua" "Soul Core of Cholotl" "Soul Core of Puhuarte" "Soul Core of Ticaba" "Soul Core of Zalatl" "Soul Core of Zantipi"
+	BaseType == "Atziri's Soul Core of Inoculation" "Guatelitzi's Soul Core of Endurance" "Jiquani's Soul Core of Rallying" "Jiquani's Soul Core of Rippling" "Jiquani's Soul Core of Snares" "Soul Core of Atmohua" "Soul Core of Cholotl" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Ticaba" "Soul Core of Topotante" "Soul Core of Tzamoto" "Soul Core of Vizoma" "Soul Core of Xopec" "Soul Core of Zalatl" "Zalatl's Soul Core of Insulation"
 	StackSize >= 2
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1655,7 +1729,18 @@ Show # market.gold
 	PlayAlertSound 13 190
 
 Show # market.gold
-	BaseType == "Blacksmith's Whetstone"
+	BaseType == "Sanguar Thread"
+	StackSize >= 20
+	SetFontSize 42
+	SetTextColor 255 227 119 255
+	SetBorderColor 244 190 68 255
+	SetBackgroundColor 48 36 14 238
+	PlayEffect Yellow Temp
+	MinimapIcon 1 Yellow Diamond
+	PlayAlertSound 3 160
+
+Show # market.gold
+	BaseType == "Arcanist's Etcher" "Greater Jeweller's Orb"
 	StackSize >= 20
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1666,18 +1751,18 @@ Show # market.gold
 	PlayAlertSound 2 160
 
 Show # market.gold
-	BaseType == "Exceptional Verisium"
-	StackSize >= 25
+	BaseType == "Gnawed Collarbone"
+	StackSize >= 3
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
 	SetBackgroundColor 48 36 14 238
 	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Diamond
-	PlayAlertSound 3 160
+	MinimapIcon 1 Yellow Cross
+	PlayAlertSound 3 165
 
 Show # market.gold
-	BaseType == "Chayula's Catalyst"
+	BaseType == "Adaptive Catalyst" "Chayula's Catalyst" "Esh's Catalyst" "Necrotic Catalyst" "Tul's Catalyst"
 	StackSize >= 3
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1699,7 +1784,18 @@ Show # market.gold
 	PlayAlertSound 2 160
 
 Show # market.gold
-	BaseType == "Essence of the Abyss" "Essence of the Body" "Lesser Essence of Abrasion" "Perfect Essence of Enhancement" "Perfect Essence of Haste"
+	BaseType == "Ancient Concentrated Liquid Fear" "Potent Liquid Melancholy"
+	StackSize >= 3
+	SetFontSize 42
+	SetTextColor 255 227 119 255
+	SetBorderColor 244 190 68 255
+	SetBackgroundColor 48 36 14 238
+	PlayEffect Yellow Temp
+	MinimapIcon 1 Yellow Moon
+	PlayAlertSound 4 165
+
+Show # market.gold
+	BaseType == "Essence of the Abyss" "Essence of the Body" "Lesser Essence of Abrasion" "Perfect Essence of Opulence"
 	StackSize >= 3
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1710,7 +1806,7 @@ Show # market.gold
 	PlayAlertSound 3 175
 
 Show # market.gold
-	BaseType == "Idol of Greust" "Idol of Kraityn" "Idol of Oak" "Idol of the Martyr" "Primate Idol"
+	BaseType == "Hawk Idol" "Idol of Alira" "Idol of Kraityn" "Idol of Thruldana" "Ox Idol"
 	StackSize >= 3
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1732,7 +1828,7 @@ Show # market.gold
 	PlayAlertSound 3 160
 
 Show # market.gold
-	BaseType == "Omen of Dextral Exaltation" "Omen of Sinistral Exaltation" "Omen of the Ancients" "Omen of the Blackblooded"
+	BaseType == "Omen of Putrefaction"
 	StackSize >= 3
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1743,7 +1839,7 @@ Show # market.gold
 	PlayAlertSound 4 200
 
 Show # market.gold
-	BaseType == "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Warding" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Rune of Liberation" "Rune of the Hunt" "Thrud's Might" "Warding Rune of Stability"
+	BaseType == "Body Rune" "Charging Rune" "Courtesan Mannan's Rune of Cruelty" "Fenumus' Rune of Agony" "Lesser Body Rune" "Rune of Accumulation" "Rune of Liberation" "Rune of the Hunt" "The Greatwolf's Rune of Willpower" "Warding Rune of Desperation"
 	StackSize >= 3
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1754,7 +1850,7 @@ Show # market.gold
 	PlayAlertSound 3 165
 
 Show # market.gold
-	BaseType == "Atmohua's Soul Core of Retreat" "Jiquani's Soul Core of Targeting" "Soul Core of Opiloti" "Soul Core of Topotante" "Soul Core of Tzamoto" "Soul Core of Xopec"
+	BaseType == "Atmohua's Soul Core of Retreat" "Estazunti's Soul Core of Convalescence" "Jiquani's Soul Core of Munitions" "Jiquani's Soul Core of Targeting" "Uromoti's Soul Core of Attenuation"
 	StackSize >= 3
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1763,6 +1859,17 @@ Show # market.gold
 	PlayEffect Yellow Temp
 	MinimapIcon 1 Yellow Diamond
 	PlayAlertSound 13 190
+
+Show # market.gold
+	BaseType == "Breach Splinter"
+	StackSize >= 34
+	SetFontSize 42
+	SetTextColor 255 227 119 255
+	SetBorderColor 244 190 68 255
+	SetBackgroundColor 48 36 14 238
+	PlayEffect Yellow Temp
+	MinimapIcon 1 Yellow Cross
+	PlayAlertSound 2 150
 
 Show # market.gold
 	BaseType == "Preserved Rib"
@@ -1776,7 +1883,7 @@ Show # market.gold
 	PlayAlertSound 3 165
 
 Show # market.gold
-	BaseType == "Necrotic Catalyst" "Skittering Catalyst"
+	BaseType == "Flesh Catalyst"
 	StackSize >= 4
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1798,7 +1905,7 @@ Show # market.gold
 	PlayAlertSound 4 165
 
 Show # market.gold
-	BaseType == "Greater Essence of Haste"
+	BaseType == "Greater Essence of Haste" "Lesser Essence of Opulence" "Perfect Essence of Grounding"
 	StackSize >= 4
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1809,7 +1916,7 @@ Show # market.gold
 	PlayAlertSound 3 175
 
 Show # market.gold
-	BaseType == "Idol of Grold" "Panther Idol"
+	BaseType == "Idol of Grold" "Idol of Oak" "Idol of the Martyr" "Panther Idol"
 	StackSize >= 4
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1820,7 +1927,7 @@ Show # market.gold
 	PlayAlertSound 13 175
 
 Show # market.gold
-	BaseType == "Vermilion Gold"
+	BaseType == "Adaptive Alloy" "Mystic Alloy"
 	StackSize >= 4
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1831,7 +1938,7 @@ Show # market.gold
 	PlayAlertSound 3 160
 
 Show # market.gold
-	BaseType == "Omen of Bartering"
+	BaseType == "Omen of Bartering" "Omen of Dextral Exaltation" "Omen of the Ancients" "Omen of the Blackblooded"
 	StackSize >= 4
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1842,7 +1949,7 @@ Show # market.gold
 	PlayAlertSound 4 200
 
 Show # market.gold
-	BaseType == "Betrayal of Aldur" "Body Rune" "Fenumus' Rune of Draining" "Greater Robust Rune" "Lesser Body Rune" "Lesser Iron Rune" "Rune of Accumulation" "Saqawal's Rune of Erosion" "The Greatwolf's Rune of Claws" "The Greatwolf's Rune of Willpower"
+	BaseType == "Farrul's Rune of the Hunt" "Fenumus' Rune of Draining" "Lesser Robust Rune" "Rune of the Blossom" "Thrud's Might"
 	StackSize >= 4
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1853,18 +1960,7 @@ Show # market.gold
 	PlayAlertSound 3 165
 
 Show # market.gold
-	BaseType == "Thaumaturgic Flux (Level 13)"
-	StackSize >= 4
-	SetFontSize 42
-	SetTextColor 255 227 119 255
-	SetBorderColor 244 190 68 255
-	SetBackgroundColor 48 36 14 238
-	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Square
-	PlayAlertSound 2 140
-
-Show # market.gold
-	BaseType == "Citaqualotl's Soul Core of Foulness" "Jiquani's Soul Core of Thundering" "Tacati's Soul Core of Affliction" "Topotante's Soul Core of Dampening"
+	BaseType == "Jiquani's Soul Core of Thundering" "Tacati's Soul Core of Affliction" "Topotante's Soul Core of Dampening"
 	StackSize >= 4
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1886,7 +1982,7 @@ Show # market.gold
 	PlayAlertSound 10 230
 
 Show # market.gold
-	BaseType == "Gnawed Jawbone"
+	BaseType == "Gnawed Jawbone" "Gnawed Rib"
 	StackSize >= 5
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1897,7 +1993,18 @@ Show # market.gold
 	PlayAlertSound 3 165
 
 Show # market.gold
-	BaseType == "Ancient Liquid Despair" "Liquid Envy"
+	BaseType == "Refined Skittering Catalyst" "Skittering Catalyst"
+	StackSize >= 5
+	SetFontSize 42
+	SetTextColor 255 227 119 255
+	SetBorderColor 244 190 68 255
+	SetBackgroundColor 48 36 14 238
+	PlayEffect Yellow Temp
+	MinimapIcon 1 Yellow Cross
+	PlayAlertSound 2 150
+
+Show # market.gold
+	BaseType == "Liquid Envy"
 	StackSize >= 5
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1908,7 +2015,7 @@ Show # market.gold
 	PlayAlertSound 4 165
 
 Show # market.gold
-	BaseType == "Essence of Haste" "Essence of Ruin" "Greater Essence of Ruin" "Lesser Essence of Opulence" "Perfect Essence of Opulence"
+	BaseType == "Essence of Haste" "Essence of Sorcery" "Greater Essence of Ruin" "Perfect Essence of Command"
 	StackSize >= 5
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1919,7 +2026,18 @@ Show # market.gold
 	PlayAlertSound 3 175
 
 Show # market.gold
-	BaseType == "Protective Alloy"
+	BaseType == "Bear Idol" "Idol of Eramir"
+	StackSize >= 5
+	SetFontSize 42
+	SetTextColor 255 227 119 255
+	SetBorderColor 244 190 68 255
+	SetBackgroundColor 48 36 14 238
+	PlayEffect Yellow Temp
+	MinimapIcon 1 Yellow Hexagon
+	PlayAlertSound 13 175
+
+Show # market.gold
+	BaseType == "Expansive Alloy" "Prismatic Alloy" "Swift Alloy" "Vermilion Gold"
 	StackSize >= 5
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1941,7 +2059,7 @@ Show # market.gold
 	PlayAlertSound 2 160
 
 Show # market.gold
-	BaseType == "Adept Rune" "Ancient Rune of Retaliation" "Fenumus' Rune of Spinning" "Lesser Robust Rune" "Resolve Rune" "Robust Rune" "Rune of Vitality" "Rune of the Blossom" "Storm Rune" "Ward Rune"
+	BaseType == "Ancient Rune of Witchcraft" "Fenumus' Rune of Spinning" "Glacial Rune" "Greater Robust Rune" "Lesser Adept Rune" "Lesser Iron Rune" "Lesser Resolve Rune" "Resolve Rune" "Robust Rune" "Saqawal's Rune of Erosion" "Saqawal's Rune of Memory" "The Greatwolf's Rune of Claws" "Warding Rune of Heart"
 	StackSize >= 5
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1952,7 +2070,18 @@ Show # market.gold
 	PlayAlertSound 3 165
 
 Show # market.gold
-	BaseType == "Hayoxi's Soul Core of Heatproofing" "Jiquani's Soul Core of Snares" "Uromoti's Soul Core of Attenuation" "Zalatl's Soul Core of Insulation"
+	BaseType == "Thaumaturgic Flux (Level 15)"
+	StackSize >= 5
+	SetFontSize 42
+	SetTextColor 255 227 119 255
+	SetBorderColor 244 190 68 255
+	SetBackgroundColor 48 36 14 238
+	PlayEffect Yellow Temp
+	MinimapIcon 1 Yellow Square
+	PlayAlertSound 2 140
+
+Show # market.gold
+	BaseType == "Citaqualotl's Soul Core of Foulness" "Hayoxi's Soul Core of Heatproofing" "Jiquani's Soul Core of Automation"
 	StackSize >= 5
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1963,18 +2092,18 @@ Show # market.gold
 	PlayAlertSound 13 190
 
 Show # market.gold
-	BaseType == "Gnawed Rib"
-	StackSize >= 6
+	BaseType == "Call of the Shadows"
+	StackSize >= 5
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
 	SetBackgroundColor 48 36 14 238
 	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Cross
-	PlayAlertSound 3 165
+	MinimapIcon 1 Yellow Square
+	PlayAlertSound 10 230
 
 Show # market.gold
-	BaseType == "Flesh Catalyst"
+	BaseType == "Refined Flesh Catalyst" "Refined Neural Catalyst" "Refined Uul-Netol's Catalyst" "Uul-Netol's Catalyst"
 	StackSize >= 6
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -1985,18 +2114,7 @@ Show # market.gold
 	PlayAlertSound 2 150
 
 Show # market.gold
-	BaseType == "Ancient Potent Liquid Melancholy"
-	StackSize >= 6
-	SetFontSize 42
-	SetTextColor 255 227 119 255
-	SetBorderColor 244 190 68 255
-	SetBackgroundColor 48 36 14 238
-	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Moon
-	PlayAlertSound 4 165
-
-Show # market.gold
-	BaseType == "Essence of Command" "Essence of Ice" "Essence of Sorcery" "Lesser Essence of Command" "Lesser Essence of Haste"
+	BaseType == "Essence of Command" "Essence of Ruin" "Lesser Essence of Ruin"
 	StackSize >= 6
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -2007,18 +2125,7 @@ Show # market.gold
 	PlayAlertSound 3 175
 
 Show # market.gold
-	BaseType == "Idol of the Pharisee"
-	StackSize >= 6
-	SetFontSize 42
-	SetTextColor 255 227 119 255
-	SetBorderColor 244 190 68 255
-	SetBackgroundColor 48 36 14 238
-	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Hexagon
-	PlayAlertSound 13 175
-
-Show # market.gold
-	BaseType == "Expansive Alloy" "Sanguar Resin"
+	BaseType == "Cyclonic Alloy" "Sanguar Resin"
 	StackSize >= 6
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -2027,6 +2134,17 @@ Show # market.gold
 	PlayEffect Yellow Temp
 	MinimapIcon 1 Yellow Diamond
 	PlayAlertSound 3 160
+
+Show # market.gold
+	BaseType == "Vaal Orb"
+	StackSize >= 6
+	SetFontSize 42
+	SetTextColor 255 227 119 255
+	SetBorderColor 244 190 68 255
+	SetBackgroundColor 48 36 14 238
+	PlayEffect Yellow Temp
+	MinimapIcon 1 Yellow Circle
+	PlayAlertSound 2 160
 
 Show # market.gold
 	BaseType == "Omen of Greater Exaltation"
@@ -2040,7 +2158,7 @@ Show # market.gold
 	PlayAlertSound 4 200
 
 Show # market.gold
-	BaseType == "Passion of Aldur"
+	BaseType == "Adept Rune" "Rune of Vitality" "Storm Rune" "Thane Grannell's Rune of Mastery" "Warding Rune of Nourishment"
 	StackSize >= 6
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -2051,7 +2169,7 @@ Show # market.gold
 	PlayAlertSound 3 165
 
 Show # market.gold
-	BaseType == "Thaumaturgic Flux (Level 15)"
+	BaseType == "Thaumaturgic Flux (Level 13)"
 	StackSize >= 6
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -2062,29 +2180,7 @@ Show # market.gold
 	PlayAlertSound 2 140
 
 Show # market.gold
-	BaseType == "Xipocado's Soul Core of Dominion"
-	StackSize >= 6
-	SetFontSize 42
-	SetTextColor 255 227 119 255
-	SetBorderColor 244 190 68 255
-	SetBackgroundColor 48 36 14 238
-	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Diamond
-	PlayAlertSound 13 190
-
-Show # market.gold
-	BaseType == "Breach Splinter"
-	StackSize >= 61
-	SetFontSize 42
-	SetTextColor 255 227 119 255
-	SetBorderColor 244 190 68 255
-	SetBackgroundColor 48 36 14 238
-	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Cross
-	PlayAlertSound 2 150
-
-Show # market.gold
-	BaseType == "Adaptive Catalyst" "Refined Uul-Netol's Catalyst"
+	BaseType == "Neural Catalyst"
 	StackSize >= 7
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -2095,18 +2191,7 @@ Show # market.gold
 	PlayAlertSound 2 150
 
 Show # market.gold
-	BaseType == "Essence of Enhancement" "Essence of Seeking" "Essence of the Infinite" "Perfect Essence of Command" "Perfect Essence of Grounding"
-	StackSize >= 7
-	SetFontSize 42
-	SetTextColor 255 227 119 255
-	SetBorderColor 244 190 68 255
-	SetBackgroundColor 48 36 14 238
-	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Hexagon
-	PlayAlertSound 3 175
-
-Show # market.gold
-	BaseType == "Bear Idol" "Stoat Idol"
+	BaseType == "Boar Idol" "Idol of Silk"
 	StackSize >= 7
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -2115,28 +2200,6 @@ Show # market.gold
 	PlayEffect Yellow Temp
 	MinimapIcon 1 Yellow Hexagon
 	PlayAlertSound 13 175
-
-Show # market.gold
-	BaseType == "Adaptive Alloy" "Mystic Alloy"
-	StackSize >= 7
-	SetFontSize 42
-	SetTextColor 255 227 119 255
-	SetBorderColor 244 190 68 255
-	SetBackgroundColor 48 36 14 238
-	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Diamond
-	PlayAlertSound 3 160
-
-Show # market.gold
-	BaseType == "Yugul's Orb of Sacrifice"
-	StackSize >= 7
-	SetFontSize 42
-	SetTextColor 255 227 119 255
-	SetBorderColor 244 190 68 255
-	SetBackgroundColor 48 36 14 238
-	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Circle
-	PlayAlertSound 2 160
 
 Show # market.gold
 	BaseType == "Omen of Resurgence"
@@ -2150,7 +2213,7 @@ Show # market.gold
 	PlayAlertSound 4 200
 
 Show # market.gold
-	BaseType == "Ancient Rune of Dueling" "Ancient Rune of the Horde" "Glacial Rune" "Greater Ward Rune" "Lesser Adept Rune" "Lesser Ward Rune" "Saqawal's Rune of Memory" "Thane Grannell's Rune of Mastery" "Warding Rune of Disintegration" "Warding Rune of Heart" "Warding Rune of Nourishment"
+	BaseType == "Ancient Rune of Retaliation" "Ancient Rune of the Horde" "Passion of Aldur" "Rune of Culmination" "Rune of the Prism" "Ward Rune" "Warding Rune of Disintegration" "Warding Rune of Reinforcement"
 	StackSize >= 7
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -2172,7 +2235,7 @@ Show # market.gold
 	PlayAlertSound 13 190
 
 Show # market.gold
-	BaseType == "Uul-Netol's Catalyst"
+	BaseType == "Carapace Catalyst"
 	StackSize >= 8
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -2183,18 +2246,18 @@ Show # market.gold
 	PlayAlertSound 2 150
 
 Show # market.gold
-	BaseType == "Ancient Liquid Disgust" "Ancient Liquid Paranoia"
+	BaseType == "Essence of Enhancement" "Perfect Essence of the Infinite"
 	StackSize >= 8
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
 	SetBackgroundColor 48 36 14 238
 	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Moon
-	PlayAlertSound 4 165
+	MinimapIcon 1 Yellow Hexagon
+	PlayAlertSound 3 175
 
 Show # market.gold
-	BaseType == "Idol of Yeena" "Snake Idol"
+	BaseType == "Idol of the Pharisee" "Owl Idol" "Snake Idol"
 	StackSize >= 8
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -2205,18 +2268,7 @@ Show # market.gold
 	PlayAlertSound 13 175
 
 Show # market.gold
-	BaseType == "Prismatic Alloy"
-	StackSize >= 8
-	SetFontSize 42
-	SetTextColor 255 227 119 255
-	SetBorderColor 244 190 68 255
-	SetBackgroundColor 48 36 14 238
-	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Diamond
-	PlayAlertSound 3 160
-
-Show # market.gold
-	BaseType == "Transmutation Shard" "Vaal Orb"
+	BaseType == "Yugul's Orb of Sacrifice"
 	StackSize >= 8
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -2227,7 +2279,7 @@ Show # market.gold
 	PlayAlertSound 2 160
 
 Show # market.gold
-	BaseType == "Ancient Rune of Shattering" "Desert Rune" "Lesser Resolve Rune" "Warding Rune of Reinforcement"
+	BaseType == "Ancient Rune of Discovery" "Ancient Rune of Dueling" "Ancient Rune of Shattering" "Greater Ward Rune" "Lesser Ward Rune"
 	StackSize >= 8
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -2238,29 +2290,29 @@ Show # market.gold
 	PlayAlertSound 3 165
 
 Show # market.gold
-	BaseType == "Preserved Jawbone"
+	BaseType == "Xipocado's Soul Core of Dominion"
+	StackSize >= 8
+	SetFontSize 42
+	SetTextColor 255 227 119 255
+	SetBorderColor 244 190 68 255
+	SetBackgroundColor 48 36 14 238
+	PlayEffect Yellow Temp
+	MinimapIcon 1 Yellow Diamond
+	PlayAlertSound 13 190
+
+Show # market.gold
+	BaseType == "Ancient Liquid Disgust" "Ancient Liquid Paranoia"
 	StackSize >= 9
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
 	SetBackgroundColor 48 36 14 238
 	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Cross
-	PlayAlertSound 3 165
+	MinimapIcon 1 Yellow Moon
+	PlayAlertSound 4 165
 
 Show # market.gold
-	BaseType == "Neural Catalyst"
-	StackSize >= 9
-	SetFontSize 42
-	SetTextColor 255 227 119 255
-	SetBorderColor 244 190 68 255
-	SetBackgroundColor 48 36 14 238
-	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Cross
-	PlayAlertSound 2 150
-
-Show # market.gold
-	BaseType == "Essence of Electricity" "Essence of Insulation" "Essence of Thawing" "Greater Essence of Abrasion" "Perfect Essence of Abrasion" "Perfect Essence of Electricity" "Perfect Essence of the Infinite" "Perfect Essence of the Mind"
+	BaseType == "Essence of Grounding" "Essence of Seeking" "Essence of Thawing" "Perfect Essence of Abrasion"
 	StackSize >= 9
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -2271,18 +2323,18 @@ Show # market.gold
 	PlayAlertSound 3 175
 
 Show # market.gold
-	BaseType == "Cyclonic Alloy" "Swift Alloy"
+	BaseType == "Stoat Idol"
 	StackSize >= 9
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
 	SetBackgroundColor 48 36 14 238
 	PlayEffect Yellow Temp
-	MinimapIcon 1 Yellow Diamond
-	PlayAlertSound 3 160
+	MinimapIcon 1 Yellow Hexagon
+	PlayAlertSound 13 175
 
 Show # market.gold
-	BaseType == "Ancient Rune of Splinters" "Greater Body Rune" "Rune of Culmination" "Warding Rune of Bodyguards"
+	BaseType == "Lady Hestra's Rune of Winter"
 	StackSize >= 9
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -2293,7 +2345,7 @@ Show # market.gold
 	PlayAlertSound 3 165
 
 Show # market.gold
-	BaseType == "Altered Collarbone" "Preserved Collarbone" "Preserved Cranium"
+	BaseType == "Altered Collarbone" "Kurgal's Gaze" "Preserved Collarbone" "Preserved Cranium"
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
@@ -2313,7 +2365,7 @@ Show # market.gold
 	PlayAlertSound 4 205
 
 Show # market.gold
-	BaseType == "Breachstone" "Reaver Catalyst" "Refined Chayula's Catalyst" "Refined Esh's Catalyst" "Refined Necrotic Catalyst" "Refined Reaver Catalyst" "Refined Tul's Catalyst" "Refined Xoph's Catalyst" "Sibilant Catalyst"
+	BaseType == "Reaver Catalyst" "Refined Chayula's Catalyst" "Refined Esh's Catalyst" "Refined Necrotic Catalyst" "Refined Reaver Catalyst" "Refined Tul's Catalyst" "Refined Xoph's Catalyst" "Sibilant Catalyst"
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
@@ -2323,7 +2375,7 @@ Show # market.gold
 	PlayAlertSound 2 150
 
 Show # market.gold
-	BaseType == "Ancient Concentrated Liquid Isolation" "Ancient Concentrated Liquid Suffering" "Concentrated Liquid Fear" "Liquid Despair" "Potent Liquid Contempt"
+	BaseType == "Ancient Concentrated Liquid Isolation" "Ancient Concentrated Liquid Suffering" "Ancient Potent Liquid Contempt" "Concentrated Liquid Fear" "Liquid Despair" "Potent Liquid Contempt"
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
@@ -2333,7 +2385,7 @@ Show # market.gold
 	PlayAlertSound 4 165
 
 Show # market.gold
-	BaseType == "Essence of Horror" "Essence of Hysteria" "Essence of the Breach" "Greater Essence of Opulence" "Perfect Essence of Battle"
+	BaseType == "Essence of Horror" "Essence of Hysteria" "Essence of Insanity" "Essence of Opulence" "Essence of the Breach" "Greater Essence of Opulence" "Perfect Essence of Battle"
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
@@ -2343,7 +2395,7 @@ Show # market.gold
 	PlayAlertSound 3 175
 
 Show # market.gold
-	BaseType == "Carved Cunning" "Carved Mischief" "Idol of Eeshta" "Idol of Maxarius" "Idol of Ralakesh" "Rabbit Idol"
+	BaseType == "Carved Cunning" "Carved Mischief" "Fox Idol" "Idol of Eeshta" "Idol of Egrin" "Idol of Greust" "Idol of Maxarius" "Idol of the Sycophant" "Rabbit Idol"
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
@@ -2353,7 +2405,7 @@ Show # market.gold
 	PlayAlertSound 13 175
 
 Show # market.gold
-	BaseType == "Bloodvial of Eldra" "Bloodvial of Komaki" "Bloodvial of Sevira" "Celestial Alloy" "Incurable Hide" "Raw Bloodstone" "Runic Alloy" "Sanguine Iron" "Sovereign Alloy" "The Runefather's Alloy" "Transcendent Alloy"
+	BaseType == "Bloodvial of Eldra" "Bloodvial of Komaki" "Bloodvial of Sevira" "Celestial Alloy" "Incurable Hide" "Olroth's Crest of the Sun" "Raw Bloodstone" "Revered Starlit Ore" "Sanguar Oil" "Sanguine Iron" "Sovereign Alloy" "The Runefather's Alloy" "Transcendent Alloy" "Warding Starlit Ore"
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
@@ -2363,7 +2415,7 @@ Show # market.gold
 	PlayAlertSound 3 160
 
 Show # market.gold
-	BaseType == "Core Destabiliser" "Cryptic Key" "Crystallised Corruption" "Greater Chaos Orb" "Kamasa's Orb of Sacrifice" "Vaal Armourer's Infuser" "Vaal Blacksmith's Infuser" "Vaal Cultivation Orb"
+	BaseType == "Ancient Infuser" "Core Destabiliser" "Cryptic Key" "Crystallised Corruption" "Greater Chaos Orb" "Kamasa's Orb of Sacrifice" "Vaal Blacksmith's Infuser" "Vaal Cultivation Orb"
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
@@ -2373,7 +2425,7 @@ Show # market.gold
 	PlayAlertSound 2 160
 
 Show # market.gold
-	BaseType == "Medved's Saga" "Olroth's Saga" "Omen of Amelioration" "Omen of Dextral Crystallisation" "Omen of Dextral Necromancy" "Omen of Sanctification" "Omen of Sinistral Crystallisation" "Omen of Sinistral Necromancy" "Omen of the Blessed" "Uhtred's Saga"
+	BaseType == "Medved's Saga" "Olroth's Saga" "Omen of Amelioration" "Omen of Dextral Crystallisation" "Omen of Dextral Necromancy" "Omen of Reinforcements" "Omen of Sanctification" "Omen of Sinistral Crystallisation" "Omen of Sinistral Necromancy" "Omen of the Blessed" "Uhtred's Saga"
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
@@ -2393,7 +2445,7 @@ Show # market.gold
 	PlayAlertSound 15 270
 
 Show # market.gold
-	BaseType == "Cadigan's Epiphany" "Countess Seske's Rune of Archery" "Farrul's Rune of the Chase" "Greater Rune of Leadership" "Greater Rune of Nobility" "Greater Rune of Tithing" "Hedgewitch Assandra's Rune of Wisdom" "Katla's Gloom" "Kolr's Hunt" "Masterwork Rune" "Medved's Tending" "Perfect Inspiration Rune" "Rune of Foundations" "Rune of Renown" "Serle's Triumph" "Uhtred's Sidereus" "Vorana's Carnage"
+	BaseType == "Betrayal of Aldur" "Cadigan's Epiphany" "Farrul's Rune of the Chase" "Greater Rune of Leadership" "Greater Rune of Nobility" "Greater Rune of Tithing" "Hedgewitch Assandra's Rune of Wisdom" "Katla's Gloom" "Kolr's Hunt" "Masterwork Rune" "Medved's Tending" "Rune of Foundations" "Rune of Renown" "Serle's Triumph" "Uhtred's Sidereus" "Vorana's Carnage"
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
@@ -2403,7 +2455,7 @@ Show # market.gold
 	PlayAlertSound 3 165
 
 Show # market.gold
-	BaseType == "Expedition Logbook" "Void Flux"
+	BaseType == "Void Flux"
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
@@ -2413,7 +2465,7 @@ Show # market.gold
 	PlayAlertSound 2 140
 
 Show # market.gold
-	BaseType == "Atziri's Soul Core of Alacrity" "Atziri's Soul Core of Devotion" "Atziri's Soul Core of Vitality" "Citaqualotl's Thesis" "Jiquani's Soul Core of Abundance" "Jiquani's Soul Core of Malediction" "Jiquani's Soul Core of Squalls" "Quipolatl's Soul Core of Flow" "Soul Core of Citaqualotl" "Soul Core of Jiquani" "Soul Core of Quipolatl" "Soul Core of Tacati" "Xopec's Soul Core of Power"
+	BaseType == "Atziri's Soul Core of Alacrity" "Atziri's Soul Core of Devotion" "Atziri's Soul Core of Vitality" "Citaqualotl's Thesis" "Jiquani's Soul Core of Abundance" "Jiquani's Soul Core of Squalls" "Quipolatl's Soul Core of Flow" "Soul Core of Citaqualotl" "Soul Core of Jiquani" "Soul Core of Quipolatl" "Soul Core of Tacati" "Soul Core of Zantipi" "Xopec's Soul Core of Power"
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
@@ -2423,7 +2475,7 @@ Show # market.gold
 	PlayAlertSound 13 190
 
 Show # market.gold
-	BaseType == "Amanamu's Tithe" "Arbiter's Ignition" "Atziri's Allure" "Doedre's Undoing" "Dominus' Grasp" "Greatwolf's Bane" "Hayoxi's Fulmination" "Ixchel's Torment" "Kaom's Madness" "Lundara's Gale" "Meginord's Pride" "Sione's Temper" "Styrn's Ferocity" "Tecrod's Revenge" "Trickster's Shard" "Uhtred's Constellation" "Xibaqua's Rending"
+	BaseType == "Arbiter's Ignition" "Arbiter's Reach" "Atziri's Allure" "Breachlord's Amalgam" "Doedre's Undoing" "Garukhan's Resolve" "Greatwolf's Bane" "Ixchel's Torment" "Kaom's Madness" "Meginord's Pride" "Sione's Temper" "Styrn's Ferocity" "Tecrod's Revenge" "Trickster's Shard" "Uhtred's Constellation" "Uhtred's Rite" "Zarokh's Refrain"
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
@@ -2433,7 +2485,7 @@ Show # market.gold
 	PlayAlertSound 12 220
 
 Show # market.gold
-	BaseType == "Cowardly Fate" "Deadly Fate" "Origin Cradle" "The Triskelion Reforged" "Victorious Fate"
+	BaseType == "An Audience with the King" "Cowardly Fate" "Deadly Fate" "Origin Cradle" "Origin Spark" "Ritualistic Reliquary Key" "Shattered Triskelion" "The Triskelion Reforged" "Victorious Fate"
 	SetFontSize 42
 	SetTextColor 255 227 119 255
 	SetBorderColor 244 190 68 255
@@ -2453,14 +2505,6 @@ Show # market.yellow
 Show # market.yellow
 	BaseType "Uncut Spirit Gem"
 	GemLevel = 11
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType "Uncut Spirit Gem"
-	GemLevel = 15
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
@@ -2499,6 +2543,14 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
+	BaseType "Uncut Spirit Gem"
+	GemLevel = 5
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
 	BaseType "Uncut Skill Gem"
 	GemLevel = 7
 	SetFontSize 35
@@ -2515,7 +2567,23 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Greater Essence of Sorcery" "Lesser Essence of the Mind"
+	BaseType == "Greater Essence of Alacrity"
+	StackSize >= 10
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Artificer's Shard"
+	StackSize >= 10
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Ancient Rune of Control" "Stone Rune"
 	StackSize >= 10
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2524,30 +2592,6 @@ Show # market.yellow
 
 Show # market.yellow
 	BaseType == "Greater Orb of Transmutation"
-	StackSize >= 10
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Lesser Mind Rune" "Warding Rune of Desperation"
-	StackSize >= 10
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Greater Orb of Augmentation"
-	StackSize >= 11
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Breach Splinter"
 	StackSize >= 13
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2555,7 +2599,15 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Gnawed Rib" "Preserved Jawbone"
+	BaseType == "Greater Orb of Augmentation"
+	StackSize >= 14
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Preserved Jawbone"
 	StackSize >= 2
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2563,7 +2615,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Adaptive Catalyst" "Carapace Catalyst" "Flesh Catalyst" "Neural Catalyst" "Refined Uul-Netol's Catalyst" "Uul-Netol's Catalyst"
+	BaseType == "Carapace Catalyst" "Neural Catalyst" "Refined Flesh Catalyst" "Refined Neural Catalyst" "Refined Uul-Netol's Catalyst" "Uul-Netol's Catalyst"
 	StackSize >= 2
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2571,7 +2623,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Ancient Liquid Disgust" "Ancient Liquid Paranoia" "Ancient Potent Liquid Melancholy"
+	BaseType == "Ancient Liquid Disgust" "Ancient Liquid Paranoia"
 	StackSize >= 2
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2579,7 +2631,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Essence of Command" "Essence of Electricity" "Essence of Enhancement" "Essence of Ice" "Essence of Insulation" "Essence of Seeking" "Essence of Sorcery" "Essence of Thawing" "Essence of the Infinite" "Greater Essence of Abrasion" "Lesser Essence of Command" "Lesser Essence of Haste" "Perfect Essence of Abrasion" "Perfect Essence of Command" "Perfect Essence of Electricity" "Perfect Essence of Grounding"
+	BaseType == "Essence of Command" "Essence of Enhancement" "Essence of Grounding" "Essence of Ruin" "Essence of Seeking" "Essence of Thawing" "Lesser Essence of Ruin" "Perfect Essence of Abrasion" "Perfect Essence of Seeking" "Perfect Essence of the Infinite" "Perfect Essence of the Mind"
 	StackSize >= 2
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2587,7 +2639,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Perfect Essence of the Infinite" "Perfect Essence of the Mind"
+	BaseType == "Boar Idol" "Idol of Silk" "Idol of the Pharisee" "Owl Idol" "Snake Idol" "Stoat Idol"
 	StackSize >= 2
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2595,7 +2647,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Bear Idol" "Idol of Yeena" "Idol of the Pharisee" "Snake Idol" "Stoat Idol"
+	BaseType == "Cyclonic Alloy" "Sanguar Resin"
 	StackSize >= 2
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2603,15 +2655,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Adaptive Alloy" "Cyclonic Alloy" "Expansive Alloy" "Mystic Alloy" "Prismatic Alloy" "Sanguar Resin" "Swift Alloy"
-	StackSize >= 2
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Transmutation Shard" "Vaal Orb" "Yugul's Orb of Sacrifice"
+	BaseType == "Gemcutter's Prism" "Vaal Orb" "Yaomac's Orb of Sacrifice" "Yugul's Orb of Sacrifice"
 	StackSize >= 2
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2627,7 +2671,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Ancient Rune of Dueling" "Ancient Rune of Shattering" "Ancient Rune of Splinters" "Ancient Rune of Witchcraft" "Ancient Rune of the Horde" "Breath of Aldur" "Desert Rune" "Glacial Rune" "Greater Body Rune" "Greater Iron Rune" "Greater Ward Rune" "Ire of Aldur" "Lesser Adept Rune" "Lesser Resolve Rune" "Lesser Ward Rune" "Passion of Aldur" "Rune of Culmination" "Rune of the Prism" "Saqawal's Rune of Memory"
+	BaseType == "Adept Rune" "Ancient Rune of Discovery" "Ancient Rune of Dueling" "Ancient Rune of Extraction" "Ancient Rune of Retaliation" "Ancient Rune of Shattering" "Ancient Rune of the Horde" "Breath of Aldur" "Desert Rune" "Greater Body Rune" "Greater Ward Rune" "Lady Hestra's Rune of Winter" "Lesser Glacial Rune" "Lesser Ward Rune" "Passion of Aldur" "Rune of Culmination" "Rune of Vitality" "Rune of the Prism" "Storm Rune"
 	StackSize >= 2
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2635,7 +2679,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Thane Grannell's Rune of Mastery" "Warding Rune of Annihilation" "Warding Rune of Bodyguards" "Warding Rune of Disintegration" "Warding Rune of Heart" "Warding Rune of Nourishment" "Warding Rune of Reinforcement"
+	BaseType == "Thane Grannell's Rune of Mastery" "Ward Rune" "Warding Rune of Annihilation" "Warding Rune of Bodyguards" "Warding Rune of Disintegration" "Warding Rune of Equinox" "Warding Rune of Nourishment" "Warding Rune of Reinforcement"
 	StackSize >= 2
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2643,7 +2687,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Thaumaturgic Flux (Level 15)"
+	BaseType == "Thaumaturgic Flux (Level 13)"
 	StackSize >= 2
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2659,16 +2703,8 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Call of the Shadows"
-	StackSize >= 2
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
 	BaseType == "Verisium"
-	StackSize >= 255
+	StackSize >= 234
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
@@ -2676,63 +2712,7 @@ Show # market.yellow
 
 Show # market.yellow
 	BaseType == "Orb of Augmentation" "Orb of Transmutation"
-	StackSize >= 27
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Refined Flesh Catalyst" "Refined Neural Catalyst"
-	StackSize >= 3
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Diluted Liquid Greed"
-	StackSize >= 3
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Essence of Flames" "Essence of Grounding" "Greater Essence of Grounding" "Greater Essence of Insulation" "Greater Essence of Thawing" "Lesser Essence of Electricity" "Perfect Essence of Flames" "Perfect Essence of Ice" "Perfect Essence of Seeking"
-	StackSize >= 3
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Boar Idol" "Idol of Silk" "Owl Idol" "Wolf Idol"
-	StackSize >= 3
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Uhtred's Crest of the Chalice"
-	StackSize >= 3
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Armourer's Scrap" "Gemcutter's Prism" "Glassblower's Bauble" "Greater Regal Orb" "Yaomac's Orb of Sacrifice"
-	StackSize >= 3
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Ancient Rune of Discovery" "Ancient Rune of Extraction" "Ancient Rune of the Titan" "Greater Resolve Rune" "Lady Hestra's Rune of Winter" "Lesser Glacial Rune" "Lesser Storm Rune" "Rebirth Rune" "Rune of Consistency" "Warding Rune of Equinox"
-	StackSize >= 3
+	StackSize >= 24
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
@@ -2740,6 +2720,62 @@ Show # market.yellow
 
 Show # market.yellow
 	BaseType == "Refined Adaptive Catalyst"
+	StackSize >= 3
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Ancient Liquid Envy" "Diluted Liquid Greed"
+	StackSize >= 3
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Essence of Insulation" "Essence of the Infinite" "Greater Essence of Abrasion" "Greater Essence of Command" "Lesser Essence of Alacrity" "Lesser Essence of Haste" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Perfect Essence of Electricity" "Perfect Essence of Flames" "Perfect Essence of Ice"
+	StackSize >= 3
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Idol of Yeena" "Wolf Idol"
+	StackSize >= 3
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Exceptional Verisium" "Uhtred's Crest of the Chalice"
+	StackSize >= 3
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Armourer's Scrap" "Blacksmith's Whetstone" "Glassblower's Bauble" "Greater Regal Orb"
+	StackSize >= 3
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Ancient Rune of Mechanism" "Ancient Rune of Splinters" "Ancient Rune of the Titan" "Greater Iron Rune" "Lesser Storm Rune" "Rune of Consistency" "Thane Girt's Rune of Wildness" "Thane Leld's Rune of Spring" "Warding Rune of Armature" "Warding Rune of Glancing"
+	StackSize >= 3
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Essence of Alacrity" "Essence of Flames" "Essence of Ice" "Greater Essence of Grounding" "Greater Essence of Insulation" "Greater Essence of Thawing" "Lesser Essence of Battle" "Lesser Essence of Electricity" "Lesser Essence of Grounding" "Lesser Essence of Thawing" "Perfect Essence of Alacrity" "Perfect Essence of Ruin" "Perfect Essence of Sorcery"
 	StackSize >= 4
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2747,15 +2783,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Ancient Diluted Liquid Guilt" "Ancient Liquid Envy"
-	StackSize >= 4
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Essence of Battle" "Greater Essence of Command" "Lesser Essence of Alacrity" "Lesser Essence of Ice" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Perfect Essence of Sorcery"
+	BaseType == "Cat Idol" "Stag Idol"
 	StackSize >= 4
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2771,7 +2799,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Blacksmith's Whetstone" "Greater Jeweller's Orb"
+	BaseType == "Arcanist's Etcher" "Greater Jeweller's Orb"
 	StackSize >= 4
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2779,7 +2807,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Ancient Rune of Blades" "Craiceann's Rune of Recovery" "Farrul's Rune of Grace" "Greater Adept Rune" "Greater Charging Rune" "Inspiration Rune" "Lesser Desert Rune" "Thane Leld's Rune of Spring" "Thane Myrk's Rune of Summer" "Warding Rune of Armature"
+	BaseType == "Craiceann's Rune of Recovery" "Greater Adept Rune" "Greater Charging Rune" "Greater Resolve Rune" "Ire of Aldur" "Rebirth Rune" "Thane Myrk's Rune of Summer"
 	StackSize >= 4
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2795,64 +2823,8 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Ancient Diluted Liquid Greed" "Diluted Liquid Guilt"
+	BaseType == "Essence of Electricity" "Lesser Essence of Sorcery"
 	StackSize >= 5
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Essence of Alacrity" "Greater Essence of Seeking" "Lesser Essence of Flames" "Lesser Essence of Ruin" "Lesser Essence of Seeking" "Lesser Essence of Thawing" "Perfect Essence of Ruin"
-	StackSize >= 5
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Cat Idol"
-	StackSize >= 5
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Crimson Iron" "Exceptional Verisium"
-	StackSize >= 5
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Arcanist's Etcher" "Chance Shard"
-	StackSize >= 5
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Ancient Rune of Decay" "Ancient Rune of Mechanism" "Thane Girt's Rune of Wildness" "Warding Rune of Hollowing"
-	StackSize >= 5
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Thaumaturgic Flux (Level 18)"
-	StackSize >= 5
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Lesser Essence of Sorcery" "Perfect Essence of Thawing"
-	StackSize >= 6
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
@@ -2860,6 +2832,30 @@ Show # market.yellow
 
 Show # market.yellow
 	BaseType == "Scarlet Hide"
+	StackSize >= 5
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Chance Shard"
+	StackSize >= 5
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Ancient Rune of Blades" "Ancient Rune of Decay" "Farrul's Rune of Grace" "Lesser Desert Rune" "Lesser Rebirth Rune"
+	StackSize >= 5
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Diluted Liquid Guilt"
 	StackSize >= 6
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2867,32 +2863,8 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Orb of Alchemy"
+	BaseType == "Greater Essence of the Infinite" "Lesser Essence of Command" "Lesser Essence of Ice" "Lesser Essence of Seeking"
 	StackSize >= 6
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Omen of the Liege"
-	StackSize >= 6
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Greater Storm Rune" "Mind Rune" "Warding Rune of Salvaging"
-	StackSize >= 6
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Essence of the Mind" "Greater Essence of the Infinite" "Lesser Essence of Battle" "Lesser Essence of Enhancement" "Lesser Essence of Grounding" "Lesser Essence of Insulation" "Perfect Essence of Alacrity" "Perfect Essence of the Body"
-	StackSize >= 7
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
@@ -2900,6 +2872,46 @@ Show # market.yellow
 
 Show # market.yellow
 	BaseType == "Exalted Orb"
+	StackSize >= 6
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Crimson Iron" "Vorana's Crest of the Scythe"
+	StackSize >= 6
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Artificer's Orb" "Orb of Alchemy"
+	StackSize >= 6
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Inspiration Rune" "Lesser Inspiration Rune" "Warding Rune of Hollowing" "Warding Rune of Protection"
+	StackSize >= 6
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Thaumaturgic Flux (Level 18)"
+	StackSize >= 6
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Breach Splinter"
 	StackSize >= 7
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2907,7 +2919,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Stag Idol"
+	BaseType == "Ancient Diluted Liquid Greed" "Ancient Diluted Liquid Guilt" "Ancient Diluted Liquid Ire"
 	StackSize >= 7
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2915,7 +2927,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Artificer's Orb"
+	BaseType == "Essence of Battle" "Essence of the Mind" "Greater Essence of Seeking" "Lesser Essence of Flames" "Perfect Essence of Thawing" "Perfect Essence of the Body"
 	StackSize >= 7
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2923,7 +2935,23 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Ancient Rune of Animosity" "Ancient Rune of Control" "Ancient Rune of Detonation" "Charging Rune" "Greater Desert Rune" "Greater Glacial Rune" "Greater Rebirth Rune" "Lesser Inspiration Rune" "Lesser Rebirth Rune" "Rune of Confrontation" "Rune of Vital Flame" "Stone Rune" "Warding Rune of Glancing" "Warding Rune of Protection" "Warding Rune of Symbiosis"
+	BaseType == "Regal Orb"
+	StackSize >= 7
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Omen of the Liege"
+	StackSize >= 7
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Ancient Rune of Animosity" "Ancient Rune of Detonation" "Greater Rebirth Rune" "Greater Storm Rune" "Mind Rune" "Rune of Confrontation" "Rune of Vital Flame" "Warding Rune of Obsession" "Warding Rune of Salvaging" "Warding Rune of Stability"
 	StackSize >= 7
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2939,30 +2967,6 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Greater Essence of Enhancement" "Perfect Essence of Insulation"
-	StackSize >= 8
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Vorana's Crest of the Scythe"
-	StackSize >= 8
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
-	BaseType == "Artificer's Shard" "Regal Orb"
-	StackSize >= 8
-	SetFontSize 35
-	SetTextColor 245 216 141 255
-	SetBorderColor 172 132 59 255
-	SetBackgroundColor 25 22 16 238
-
-Show # market.yellow
 	BaseType == "Omen of Gambling"
 	StackSize >= 8
 	SetFontSize 35
@@ -2971,7 +2975,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Warding Rune of Obsession"
+	BaseType == "Greater Glacial Rune" "Warding Rune of Courage" "Warding Rune of Symbiosis"
 	StackSize >= 8
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2979,7 +2983,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Ancient Diluted Liquid Ire" "Diluted Liquid Ire"
+	BaseType == "Greater Essence of Enhancement" "Lesser Essence of Enhancement" "Perfect Essence of Insulation"
 	StackSize >= 9
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2987,7 +2991,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Greater Essence of the Body"
+	BaseType == "Vaal Arcanist's Infuser"
 	StackSize >= 9
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -2995,7 +2999,7 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Greater Mind Rune"
+	BaseType == "Greater Desert Rune"
 	StackSize >= 9
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -3003,14 +3007,14 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Gnawed Collarbone" "Gnawed Jawbone" "Preserved Rib"
+	BaseType == "Gnawed Collarbone" "Gnawed Jawbone" "Gnawed Rib" "Preserved Rib"
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Chayula's Catalyst" "Esh's Catalyst" "Necrotic Catalyst" "Refined Carapace Catalyst" "Refined Sibilant Catalyst" "Refined Skittering Catalyst" "Skittering Catalyst" "Tul's Catalyst" "Xoph's Catalyst"
+	BaseType == "Adaptive Catalyst" "Chayula's Catalyst" "Esh's Catalyst" "Flesh Catalyst" "Necrotic Catalyst" "Refined Carapace Catalyst" "Refined Sibilant Catalyst" "Refined Skittering Catalyst" "Skittering Catalyst" "Tul's Catalyst" "Xoph's Catalyst"
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
@@ -3024,42 +3028,42 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Ancient Concentrated Liquid Fear" "Ancient Liquid Despair" "Ancient Potent Liquid Contempt" "Ancient Potent Liquid Ferocity" "Liquid Disgust" "Liquid Envy" "Liquid Paranoia" "Potent Liquid Melancholy"
+	BaseType == "Ancient Concentrated Liquid Fear" "Ancient Liquid Despair" "Ancient Potent Liquid Ferocity" "Ancient Potent Liquid Melancholy" "Liquid Disgust" "Liquid Envy" "Liquid Paranoia" "Potent Liquid Melancholy"
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Essence of Abrasion" "Essence of Delirium" "Essence of Haste" "Essence of Insanity" "Essence of Opulence" "Essence of Ruin" "Essence of the Abyss" "Essence of the Body" "Greater Essence of Haste" "Greater Essence of Ruin" "Lesser Essence of Abrasion" "Lesser Essence of Opulence" "Perfect Essence of Enhancement" "Perfect Essence of Haste" "Perfect Essence of Opulence"
+	BaseType == "Essence of Abrasion" "Essence of Delirium" "Essence of Haste" "Essence of Sorcery" "Essence of the Abyss" "Essence of the Body" "Greater Essence of Haste" "Greater Essence of Ruin" "Lesser Essence of Abrasion" "Lesser Essence of Opulence" "Perfect Essence of Command" "Perfect Essence of Enhancement" "Perfect Essence of Grounding" "Perfect Essence of Haste" "Perfect Essence of Opulence"
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Hawk Idol" "Idol of Alira" "Idol of Egrin" "Idol of Greust" "Idol of Grold" "Idol of Kraityn" "Idol of Oak" "Idol of Thruldana" "Idol of the Martyr" "Idol of the Sycophant" "Ox Idol" "Panther Idol" "Primate Idol"
+	BaseType == "Bear Idol" "Hawk Idol" "Idol of Alira" "Idol of Eramir" "Idol of Grold" "Idol of Kraityn" "Idol of Oak" "Idol of Thruldana" "Idol of the Martyr" "Ox Idol" "Panther Idol" "Primate Idol"
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Bloodvial of Rithva" "Liquid Verisium" "Olroth's Crest of the Sun" "Protective Alloy" "Revered Starlit Ore" "Sanguar Oil" "The Runebinder's Alloy" "Veridical Starlit Ore" "Vermilion Gold" "Warding Starlit Ore"
+	BaseType == "Adaptive Alloy" "Bloodvial of Rithva" "Expansive Alloy" "Liquid Verisium" "Mystic Alloy" "Prismatic Alloy" "Protective Alloy" "Runic Alloy" "Swift Alloy" "The Runebinder's Alloy" "Veridical Starlit Ore" "Vermilion Gold"
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Ancient Infuser" "Greater Exalted Orb" "Kopec's Orb of Sacrifice" "Orb of Chance"
+	BaseType == "Greater Exalted Orb" "Kopec's Orb of Sacrifice" "Orb of Chance" "Vaal Armourer's Infuser"
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Omen of Bartering" "Omen of Catalysing Exaltation" "Omen of Dextral Exaltation" "Omen of Putrefaction" "Omen of Sinistral Exaltation" "Omen of the Ancients" "Omen of the Blackblooded" "Vorana's Saga"
+	BaseType == "Omen of Answered Prayers" "Omen of Bartering" "Omen of Catalysing Exaltation" "Omen of Dextral Exaltation" "Omen of Putrefaction" "Omen of Sinistral Exaltation" "Omen of the Ancients" "Omen of the Blackblooded" "Vorana's Saga"
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
@@ -3073,21 +3077,21 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Adept Rune" "Ancient Rune of Retaliation" "Betrayal of Aldur" "Body Rune" "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Warding" "Emergent Instinct" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Fenumus' Rune of Spinning" "Greater Robust Rune" "Iron Rune" "Lesser Body Rune" "Lesser Iron Rune" "Lesser Robust Rune" "Resolve Rune" "Robust Rune" "Rune of Accumulation" "Rune of Liberation"
+	BaseType == "Ancient Rune of Witchcraft" "Body Rune" "Charging Rune" "Countess Seske's Rune of Archery" "Courtesan Mannan's Rune of Cruelty" "Craiceann's Rune of Warding" "Emergent Instinct" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Fenumus' Rune of Spinning" "Glacial Rune" "Greater Robust Rune" "Iron Rune" "Lesser Adept Rune" "Lesser Body Rune" "Lesser Iron Rune" "Lesser Resolve Rune" "Lesser Robust Rune"
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Rune of Reach" "Rune of Vitality" "Rune of the Blossom" "Rune of the Hunt" "Saqawal's Rune of Erosion" "Saqawal's Rune of the Sky" "Storm Rune" "The Greatwolf's Rune of Claws" "The Greatwolf's Rune of Willpower" "Thrud's Might" "Ward Rune" "Warding Rune of Stability"
+	BaseType == "Resolve Rune" "Robust Rune" "Rune of Accumulation" "Rune of Liberation" "Rune of Reach" "Rune of the Blossom" "Rune of the Hunt" "Saqawal's Rune of Erosion" "Saqawal's Rune of Memory" "Saqawal's Rune of the Sky" "The Greatwolf's Rune of Claws" "The Greatwolf's Rune of Willpower" "Thrud's Might" "Warding Rune of Desperation" "Warding Rune of Heart"
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Blazing Flux" "Chilling Flux" "Crackling Flux" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 20)"
+	BaseType == "Blazing Flux" "Chilling Flux" "Crackling Flux" "Expedition Logbook" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 20)"
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
@@ -3101,21 +3105,28 @@ Show # market.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Jiquani's Soul Core of Thundering" "Soul Core of Atmohua" "Soul Core of Cholotl" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Ticaba" "Soul Core of Topotante" "Soul Core of Tzamoto" "Soul Core of Xopec" "Soul Core of Zalatl" "Soul Core of Zantipi" "Tacati's Soul Core of Affliction" "Topotante's Soul Core of Dampening" "Uromoti's Soul Core of Attenuation" "Zalatl's Soul Core of Insulation"
+	BaseType == "Jiquani's Soul Core of Thundering" "Soul Core of Atmohua" "Soul Core of Cholotl" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Ticaba" "Soul Core of Topotante" "Soul Core of Tzamoto" "Soul Core of Vizoma" "Soul Core of Xopec" "Soul Core of Zalatl" "Tacati's Soul Core of Affliction" "Topotante's Soul Core of Dampening" "Uromoti's Soul Core of Attenuation" "Zalatl's Soul Core of Insulation"
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Ahn's Citadel" "Ailith's Chimes" "Arbiter's Reach" "Atziri's Impatience" "Daresso's Passion" "Darktongue's Reproach" "Eonyr's Thunder" "Kalisa's Crescendo" "Morgana's Tempest" "Ngamahu's Fire" "Olroth's Conviction" "Olroth's Hubris" "Prototype Seventeen" "Sevira's Malice" "Styrn's Mountain" "Tangmazu's Thurible" "Uhtred's Rite" "Uruk's Smelting" "Zarokh's Refrain" "Zarokh's Revolt"
+	BaseType == "Ahn's Citadel" "Ailith's Chimes" "Atziri's Impatience" "Daresso's Passion" "Darktongue's Reproach" "Dominus' Grasp" "Eonyr's Thunder" "Hayoxi's Fulmination" "Kalisa's Crescendo" "Morgana's Tempest" "Olroth's Conviction" "Olroth's Hubris" "Paquate's Pact" "Prototype Seventeen" "Sevira's Malice" "Sin's Lament" "Solerai's Spite" "Styrn's Mountain" "Tangmazu's Thurible" "Tasalio's Rhythm" "Uruk's Smelting" "Xibaqua's Rending"
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
 	SetBackgroundColor 25 22 16 238
 
 Show # market.yellow
-	BaseType == "Shattered Triskelion" "Simulacrum Splinter" "Twilight Reliquary Key"
+	BaseType == "Zarokh's Revolt"
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # market.yellow
+	BaseType == "Call of the Shadows" "Simulacrum Splinter" "Twilight Reliquary Key"
 	SetFontSize 35
 	SetTextColor 245 216 141 255
 	SetBorderColor 172 132 59 255
@@ -3130,6 +3141,17 @@ Show # market.unpriced
 	PlayEffect Purple
 	MinimapIcon 0 Purple Star
 	PlayAlertSound 14 300
+
+Show # unique.watch
+	BaseType == "Diamond" "Leather Vest" "Prismatic Ring" "Ring" "Ruby" "Runeforged Garment" "Runemastered Explorer Armour" "Runemastered Knight Armour" "Runemastered Leather Vest" "Runemastered Moulded Mitts" "Runemastered Silk Robe" "Runemastered Spiral Wraps" "Runemastered Torment Club" "Runemastered Tribal Mask" "Sapphire" "Stellar Amulet" "Timeless Jewel" "Tribal Mask"
+	Rarity Unique
+	SetFontSize 42
+	SetTextColor 250 224 255 255
+	SetBorderColor 201 130 255 255
+	SetBackgroundColor 66 31 85 238
+	PlayEffect Purple
+	MinimapIcon 1 Purple UpsideDownHouse
+	PlayAlertSound 7 215
 
 Show # unique.red.beam
 	BaseType == "Incense Relic"
@@ -3153,19 +3175,8 @@ Show # unique.watch
 	MinimapIcon 0 Purple UpsideDownHouse
 	PlayAlertSound 8 270
 
-Show # unique.watch
-	BaseType == "Diamond" "Leather Vest" "Prismatic Ring" "Ring" "Ruby" "Runemastered Explorer Armour" "Runemastered Knight Armour" "Runemastered Moulded Mitts" "Runemastered Tribal Mask" "Sapphire" "Timeless Jewel" "Tribal Mask"
-	Rarity Unique
-	SetFontSize 42
-	SetTextColor 250 224 255 255
-	SetBorderColor 201 130 255 255
-	SetBackgroundColor 66 31 85 238
-	PlayEffect Purple
-	MinimapIcon 1 Purple UpsideDownHouse
-	PlayAlertSound 7 215
-
 Show # unique.red.beam
-	BaseType == "Golden Charm" "Maji Platemail" "Runemastered Chain Tiara" "Runemastered Grand Manchettes" "Runemastered Grand Regalia" "Runemastered Iron Crown" "Runemastered Runic Fork" "Runemastered Trimmed Greaves" "Runic Fork" "Tethering Bands"
+	BaseType == "Golden Charm" "Lamellar Mail" "Maji Platemail" "Runemastered Grand Regalia" "Runemastered Lamellar Mail" "Runemastered Maji Platemail" "Runemastered Runic Fork" "Runic Fork" "Tethering Bands"
 	Rarity Unique
 	SetFontSize 45
 	SetTextColor 255 255 255 255
@@ -3176,7 +3187,7 @@ Show # unique.red.beam
 	PlayAlertSound 6 275
 
 Show # unique.orange.beam
-	BaseType == "Aberrant Sledge" "Anemic Flask" "Chain Tiara" "Commander Sword" "Cursed Blade" "Emerald" "Gargantuan Mana Flask" "Grand Manchettes" "Grand Regalia" "Heartwood Shortbow" "Lamellar Mail" "Lavish Crown" "Morning Star" "Ornate Gauntlets" "Runeforged Barbed Spear" "Runeforged Composite Bow" "Runeforged Conqueror Plate" "Runeforged Garment" "Runeforged Hardwood Spear" "Runeforged Morning Star" "Runeforged Pointed Maul"
+	BaseType == "Anemic Flask" "Chain Tiara" "Commander Sword" "Condemned Talisman" "Cursed Blade" "Emerald" "Featherweight Boots" "Grand Manchettes" "Grand Regalia" "Lavish Crown" "Ornate Gauntlets" "Runeforged Barbed Spear" "Runeforged Bloodletting Dagger" "Runeforged Champion Cuirass" "Runeforged Composite Bow" "Runeforged Conqueror Plate" "Runeforged Crone Knife" "Runeforged Glass Shank" "Runeforged Hardwood Spear" "Runeforged Morning Star"
 	Rarity Unique
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -3187,7 +3198,7 @@ Show # unique.orange.beam
 	PlayAlertSound 6 260
 
 Show # unique.orange.beam
-	BaseType == "Runemastered Adorned Coat" "Runemastered Ancient Leggings" "Runemastered Array Buckler" "Runemastered Assassin Garb" "Runemastered Blacksteel Tower Shield" "Runemastered Burnished Gauntlets" "Runemastered Cinched Boots" "Runemastered Crucible Tower Shield" "Runemastered Decorated Helm" "Runemastered Embroidered Gloves" "Runemastered Familial Talisman" "Runemastered Fine Bracers" "Runemastered Furtive Wraps"
+	BaseType == "Runeforged Piercing Crossbow" "Runeforged Pointed Maul" "Runeforged Shortbow" "Runemastered Aberrant Sledge" "Runemastered Adorned Coat" "Runemastered Altar Robe" "Runemastered Ancient Leggings" "Runemastered Ancient Visor" "Runemastered Arcane Raiment" "Runemastered Array Buckler" "Runemastered Ascetic Garb" "Runemastered Assassin Garb" "Runemastered Blacksteel Tower Shield" "Runemastered Chain Tiara" "Runemastered Chieftain Cuirass"
 	Rarity Unique
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -3198,7 +3209,7 @@ Show # unique.orange.beam
 	PlayAlertSound 6 260
 
 Show # unique.orange.beam
-	BaseType == "Runemastered Gilded Vestments" "Runemastered Grand Visage" "Runemastered Heraldric Tower Shield" "Runemastered Heroic Armour" "Runemastered Hunter Hood" "Runemastered Intricate Crest Shield" "Runemastered Jade Tiara" "Runemastered Long Quarterstaff" "Runemastered Marabout Garb" "Runemastered Nettle Talisman" "Runemastered Ornate Ringmail" "Runemastered Plumed Cap" "Runemastered Primal Markings" "Runemastered Riveted Mitts"
+	BaseType == "Runemastered Cinched Boots" "Runemastered Closed Helm" "Runemastered Corvus Mantle" "Runemastered Crucible Tower Shield" "Runemastered Death Mask" "Runemastered Decorated Helm" "Runemastered Deified Crest Shield" "Runemastered Embroidered Gloves" "Runemastered Feathered Tiara" "Runemastered Fine Bracers" "Runemastered Frayed Shoes" "Runemastered Furtive Wraps" "Runemastered Glacial Fortress" "Runemastered Goliath Greathelm"
 	Rarity Unique
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -3209,7 +3220,29 @@ Show # unique.orange.beam
 	PlayAlertSound 6 260
 
 Show # unique.orange.beam
-	BaseType == "Runemastered Scale Mail" "Runemastered Scholar's Raiment" "Runemastered Shaman Mantle" "Runemastered Smuggler Coat" "Runemastered Tense Crossbow" "Runemastered Torment Jacket" "Runemastered Vampiric Longsword" "Runemastered Velvet Cap" "Runemastered Viper Cap" "Runemastered Waxed Jacket" "Silver Charm" "Time-Lost Diamond" "Unset Ring" "Vampiric Longsword" "Winged Dagger"
+	BaseType == "Runemastered Grand Manchettes" "Runemastered Grand Visage" "Runemastered Heraldric Tower Shield" "Runemastered Hunter Hood" "Runemastered Intricate Crest Shield" "Runemastered Jingling Crest Shield" "Runemastered Lavish Crown" "Runemastered Long Quarterstaff" "Runemastered Marabout Garb" "Runemastered Martyr Crown" "Runemastered Monument Greaves" "Runemastered Ornate Ringmail" "Runemastered Primal Markings"
+	Rarity Unique
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Star
+	PlayAlertSound 6 260
+
+Show # unique.orange.beam
+	BaseType == "Runemastered Reckoner Jacket" "Runemastered Sacrificial Regalia" "Runemastered Smuggler Coat" "Runemastered Spined Bracers" "Runemastered Tense Crossbow" "Runemastered Trimmed Greaves" "Runemastered Utility Wraps" "Runemastered Vaal Tower Shield" "Runemastered Vampiric Longsword" "Runemastered Velvet Cap" "Runemastered Vermeil Circlet" "Runemastered Viper Cap" "Silver Charm" "Time-Lost Diamond" "Unset Ring" "Vampiric Longsword"
+	Rarity Unique
+	SetFontSize 45
+	SetTextColor 25 15 5 255
+	SetBorderColor 255 245 210 255
+	SetBackgroundColor 255 153 51 238
+	PlayEffect Orange
+	MinimapIcon 0 Orange Star
+	PlayAlertSound 6 260
+
+Show # unique.orange.beam
+	BaseType == "Winged Dagger"
 	Rarity Unique
 	SetFontSize 45
 	SetTextColor 25 15 5 255
@@ -3242,7 +3275,7 @@ Show # unique.orange.beam
 	PlayAlertSound 10 245
 
 Show # unique.gold.beam
-	BaseType == "Runemastered Heavy Belt" "Runemastered Silk Robe"
+	BaseType == "Runemastered Heavy Belt"
 	Rarity Unique
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -3342,7 +3375,7 @@ Show # unique.quiet
 	SetBackgroundColor 49 29 23 238
 
 Show # unique.gold
-	BaseType == "Aeonic Quarterstaff" "Amethyst Ring" "Array Buckler" "Blacksteel Tower Shield" "Bloodstone Amulet" "Brimmed Helm" "Composite Bow" "Conqueror Plate" "Covetous Blade" "Crucible Tower Shield" "Decorated Helm" "Deified Crest Shield" "Embroidered Gloves" "Engraved Bracers" "Featherweight Boots" "Fierce Greathelm" "Furtive Wraps" "Garment" "Giant Maul" "Glass Shank" "Intricate Crest Shield" "Jade Amulet" "Knight Armour" "Mail Belt"
+	BaseType == "Aberrant Sledge" "Aeonic Quarterstaff" "Amethyst Ring" "Array Buckler" "Blacksteel Tower Shield" "Bloodstone Amulet" "Brimmed Helm" "Composite Bow" "Conqueror Plate" "Covetous Blade" "Crucible Tower Shield" "Decorated Helm" "Embroidered Gloves" "Engraved Bracers" "Gargantuan Mana Flask" "Garment" "Giant Maul" "Glass Shank" "Gold Ring" "Heartwood Shortbow" "Intricate Crest Shield" "Jade Amulet" "Knight Armour" "Morning Star"
 	Rarity Unique
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -3353,7 +3386,7 @@ Show # unique.gold
 	PlayAlertSound 3 100
 
 Show # unique.gold
-	BaseType == "Ornate Belt" "Ornate Ringmail" "Plate Belt" "Plumed Cap" "Primed Quiver" "Pyrophyte Staff" "Reckoner Jacket" "Runeforged Arced Blade" "Runeforged Bastard Sword" "Runeforged Champion Cuirass" "Runeforged Changeling Talisman" "Runeforged Crescent Quarterstaff" "Runeforged Crude Bow" "Runeforged Crumbling Maul" "Runeforged Cultist Greathammer" "Runeforged Dualstring Bow" "Runeforged Dyad Crossbow" "Runeforged Familial Talisman"
+	BaseType == "Ornate Ringmail" "Plumed Cap" "Primed Quiver" "Pyrophyte Staff" "Runeforged Arced Blade" "Runeforged Bastard Sword" "Runeforged Changeling Talisman" "Runeforged Crescent Quarterstaff" "Runeforged Crude Bow" "Runeforged Crumbling Maul" "Runeforged Cultist Greathammer" "Runeforged Dualstring Bow" "Runeforged Dyad Crossbow" "Runeforged Familial Talisman" "Runeforged Forge Maul" "Runeforged Forked Spear" "Runeforged Fur Plate"
 	Rarity Unique
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -3364,7 +3397,7 @@ Show # unique.gold
 	PlayAlertSound 3 100
 
 Show # unique.gold
-	BaseType == "Runeforged Felled Greatclub" "Runeforged Forge Maul" "Runeforged Forked Spear" "Runeforged Fur Plate" "Runeforged Gothic Quarterstaff" "Runeforged Hunting Spear" "Runeforged Ironhead Spear" "Runeforged Kalguuran Forgehammer" "Runeforged Long Quarterstaff" "Runeforged Makeshift Crossbow" "Runeforged Marching Mace" "Runeforged Nettle Talisman" "Runeforged Oak Greathammer" "Runeforged Recurve Bow" "Runeforged Shortbow"
+	BaseType == "Runeforged Gothic Quarterstaff" "Runeforged Hunting Spear" "Runeforged Ironhead Spear" "Runeforged Kalguuran Forgehammer" "Runeforged Long Quarterstaff" "Runeforged Nettle Talisman" "Runeforged Oak Greathammer" "Runeforged Recurve Bow" "Runeforged Sanctuary Sword" "Runeforged Shortsword" "Runeforged Slim Mace" "Runeforged Spiked Club" "Runeforged Steelpoint Quarterstaff" "Runeforged Studded Greatclub" "Runeforged Temple Maul"
 	Rarity Unique
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -3375,7 +3408,7 @@ Show # unique.gold
 	PlayAlertSound 3 100
 
 Show # unique.gold
-	BaseType == "Runeforged Slim Mace" "Runeforged Spiked Club" "Runeforged Steelpoint Quarterstaff" "Runeforged Studded Greatclub" "Runeforged Temple Maul" "Runeforged Tense Crossbow" "Runeforged Vicious Talisman" "Runeforged War Spear" "Runeforged Warden Bow" "Runeforged Warpick" "Runeforged Winged Spear" "Runeforged Wooden Club" "Runeforged Wrapped Quarterstaff" "Runeforged Zealot Bow" "Runemastered Aberrant Sledge" "Runemastered Ancestral Mail"
+	BaseType == "Runeforged Tense Crossbow" "Runeforged Vicious Talisman" "Runeforged War Spear" "Runeforged Warden Bow" "Runeforged Warpick" "Runeforged Winged Spear" "Runeforged Wooden Club" "Runeforged Zealot Bow" "Runemastered Ancestral Mail" "Runemastered Anchorite Garb" "Runemastered Antler Focus" "Runemastered Barricade Tower Shield" "Runemastered Blazon Crest Shield" "Runemastered Bold Sabatons" "Runemastered Bolstered Mitts"
 	Rarity Unique
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -3386,7 +3419,7 @@ Show # unique.gold
 	PlayAlertSound 3 100
 
 Show # unique.gold
-	BaseType == "Runemastered Anchorite Garb" "Runemastered Ancient Mail" "Runemastered Ancient Visor" "Runemastered Barricade Tower Shield" "Runemastered Beaded Circlet" "Runemastered Bolstered Mitts" "Runemastered Braced Sabatons" "Runemastered Brimmed Helm" "Runemastered Bronze Greaves" "Runemastered Cleric Vestments" "Runemastered Cloaked Mail" "Runemastered Corvus Mantle" "Runemastered Covered Sabatons" "Runemastered Covert Hood"
+	BaseType == "Runemastered Braced Sabatons" "Runemastered Brimmed Helm" "Runemastered Bronze Greaves" "Runemastered Buckled Wraps" "Runemastered Burnished Gauntlets" "Runemastered Cleric Vestments" "Runemastered Corsair Cap" "Runemastered Covert Hood" "Runemastered Cowled Helm" "Runemastered Crescent Targe" "Runemastered Cultist Crown" "Runemastered Doubled Gauntlets" "Runemastered Dyad Crossbow" "Runemastered Elementalist Robe"
 	Rarity Unique
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -3397,7 +3430,7 @@ Show # unique.gold
 	PlayAlertSound 3 100
 
 Show # unique.gold
-	BaseType == "Runemastered Cowled Helm" "Runemastered Crescent Targe" "Runemastered Crystal Focus" "Runemastered Cultist Crown" "Runemastered Doubled Gauntlets" "Runemastered Elementalist Robe" "Runemastered Engraved Focus" "Runemastered Exquisite Vest" "Runemastered Face Mask" "Runemastered Feathered Sandals" "Runemastered Felled Greatclub" "Runemastered Felt Cap" "Runemastered Fierce Greathelm" "Runemastered Firm Bracers"
+	BaseType == "Runemastered Emblem Crest Shield" "Runemastered Embossed Boots" "Runemastered Exquisite Vest" "Runemastered Face Mask" "Runemastered Familial Talisman" "Runemastered Feathered Sandals" "Runemastered Felled Greatclub" "Runemastered Felt Cap" "Runemastered Fierce Greathelm" "Runemastered Firm Bracers" "Runemastered Gauze Wraps" "Runemastered Gilded Vestments" "Runemastered Gladiator Armour" "Runemastered Gold Circlet"
 	Rarity Unique
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -3408,7 +3441,7 @@ Show # unique.gold
 	PlayAlertSound 3 100
 
 Show # unique.gold
-	BaseType == "Runemastered Full Plate" "Runemastered Gauze Wraps" "Runemastered Gold Circlet" "Runemastered Goldcast Cuffs" "Runemastered Gothic Quarterstaff" "Runemastered Hardwood Targe" "Runemastered Havoc Raiment" "Runemastered Heavy Crown" "Runemastered Hermit Garb" "Runemastered Hewn Mask" "Runemastered Hooded Mask" "Runemastered Hunting Shoes" "Runemastered Iron Cuirass" "Runemastered Iron Greaves" "Runemastered Ironclad Vestments"
+	BaseType == "Runemastered Goldcast Cuffs" "Runemastered Gothic Quarterstaff" "Runemastered Grand Cuisses" "Runemastered Hardwood Targe" "Runemastered Havoc Raiment" "Runemastered Heavy Crown" "Runemastered Hermit Garb" "Runemastered Heroic Armour" "Runemastered Hewn Mask" "Runemastered Hooded Mask" "Runemastered Hunting Shoes" "Runemastered Iron Buckler" "Runemastered Iron Crown" "Runemastered Iron Cuirass" "Runemastered Iron Greaves"
 	Rarity Unique
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -3419,7 +3452,7 @@ Show # unique.gold
 	PlayAlertSound 3 100
 
 Show # unique.gold
-	BaseType == "Runemastered Ironhead Spear" "Runemastered Jewelled Gloves" "Runemastered Jingling Crest Shield" "Runemastered Keth Raiment" "Runemastered Lace Hood" "Runemastered Laced Boots" "Runemastered Lattice Sandals" "Runemastered Layered Gauntlets" "Runemastered Leatherbound Hood" "Runemastered Lizardscale Boots" "Runemastered Mail Sabatons" "Runemastered Mail Vestments" "Runemastered Maraketh Cuirass" "Runemastered Martyr Crown"
+	BaseType == "Runemastered Ironclad Vestments" "Runemastered Ironhead Spear" "Runemastered Jade Tiara" "Runemastered Jewelled Gloves" "Runemastered Lace Hood" "Runemastered Laced Boots" "Runemastered Lattice Sandals" "Runemastered Layered Gauntlets" "Runemastered Leatherbound Hood" "Runemastered Lizardscale Boots" "Runemastered Magus Tiara" "Runemastered Mail Vestments" "Runemastered Maraketh Cuirass" "Runemastered Nettle Talisman"
 	Rarity Unique
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -3430,7 +3463,7 @@ Show # unique.gold
 	PlayAlertSound 3 100
 
 Show # unique.gold
-	BaseType == "Runemastered Oak Greathammer" "Runemastered Omen Crest Shield" "Runemastered Ornate Buckler" "Runemastered Pathfinder Coat" "Runemastered Pauascale Gloves" "Runemastered Pilgrim Vestments" "Runemastered Plate Gauntlets" "Runemastered Quilted Vest" "Runemastered Rampart Tower Shield" "Runemastered Revered Vestments" "Runemastered Rhoahide Coat" "Runemastered Ringmail Gauntlets" "Runemastered Rough Greaves"
+	BaseType == "Runemastered Oak Greathammer" "Runemastered Omen Crest Shield" "Runemastered Ornate Buckler" "Runemastered Pathfinder Coat" "Runemastered Pauascale Gloves" "Runemastered Pilgrim Vestments" "Runemastered Plate Gauntlets" "Runemastered Plumed Cap" "Runemastered Plumed Focus" "Runemastered Rampart Tower Shield" "Runemastered Reefsteel Greaves" "Runemastered Revered Vestments" "Runemastered Riveted Mitts" "Runemastered Rope Cuffs"
 	Rarity Unique
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -3441,7 +3474,7 @@ Show # unique.gold
 	PlayAlertSound 3 100
 
 Show # unique.gold
-	BaseType == "Runemastered Rusted Greathelm" "Runemastered Sacrificial Mantle" "Runemastered Sacrificial Regalia" "Runemastered Sectioned Bracers" "Runemastered Secured Leggings" "Runemastered Shielded Helm" "Runemastered Shrouded Vest" "Runemastered Silk Slippers" "Runemastered Sombre Gloves" "Runemastered Spiked Buckler" "Runemastered Spired Greathelm" "Runemastered Stacked Sabatons" "Runemastered Stitched Gloves" "Runemastered Stocky Mitts"
+	BaseType == "Runemastered Rough Greaves" "Runemastered Sacrificial Mantle" "Runemastered Scale Mail" "Runemastered Scholar's Raiment" "Runemastered Sectioned Bracers" "Runemastered Secured Leggings" "Runemastered Serpentscale Coat" "Runemastered Shaman Mantle" "Runemastered Shrouded Vest" "Runemastered Silk Slippers" "Runemastered Sombre Gloves" "Runemastered Spired Greathelm" "Runemastered Stacked Sabatons" "Runemastered Steel Plate"
 	Rarity Unique
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -3452,7 +3485,7 @@ Show # unique.gold
 	PlayAlertSound 3 100
 
 Show # unique.gold
-	BaseType == "Runemastered Stone Greaves" "Runemastered Straw Sandals" "Runemastered Studded Boots" "Runemastered Studded Greatclub" "Runemastered Studded Vest" "Runemastered Suede Bracers" "Runemastered Tattered Robe" "Runemastered Tempered Mitts" "Runemastered Tenebrous Crown" "Runemastered Threaded Shoes" "Runemastered Tideseer Mantle" "Runemastered Titan Mitts" "Runemastered Torment Club" "Runemastered Torn Gloves" "Runemastered Vaal Cuirass"
+	BaseType == "Runemastered Stitched Gloves" "Runemastered Stocky Mitts" "Runemastered Stone Greaves" "Runemastered Strider Vest" "Runemastered Studded Boots" "Runemastered Studded Greatclub" "Runemastered Studded Vest" "Runemastered Tattered Robe" "Runemastered Tempered Mitts" "Runemastered Tenebrous Crown" "Runemastered Threaded Shoes" "Runemastered Tideseer Mantle" "Runemastered Titan Mitts" "Runemastered Tonal Focus" "Runemastered Torn Gloves"
 	Rarity Unique
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -3463,7 +3496,7 @@ Show # unique.gold
 	PlayAlertSound 3 100
 
 Show # unique.gold
-	BaseType == "Runemastered Vaal Tower Shield" "Runemastered Veiled Mask" "Runemastered Veridical Chain" "Runemastered Verisium Cuffs" "Runemastered Vermeil Circlet" "Runemastered Voodoo Focus" "Runemastered Warding Quarterstaff" "Runemastered Warrior Greathelm" "Runemastered Wayfarer Jacket" "Runemastered Wooden Buckler" "Runemastered Wooden Club" "Runemastered Woven Focus" "Runemastered Wrapped Sandals" "Searing Wand" "Shrine Sceptre"
+	BaseType == "Runemastered Twig Focus" "Runemastered Vaal Cuirass" "Runemastered Veiled Mask" "Runemastered Veridical Chain" "Runemastered Verisium Cuffs" "Runemastered Visored Helm" "Runemastered Voodoo Focus" "Runemastered Votive Raiment" "Runemastered Warding Quarterstaff" "Runemastered Warrior Greathelm" "Runemastered Waxed Jacket" "Runemastered Wayfarer Jacket" "Runemastered Woven Focus" "Runemastered Wrapped Sandals" "Sacred Focus"
 	Rarity Unique
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -3474,7 +3507,7 @@ Show # unique.gold
 	PlayAlertSound 3 100
 
 Show # unique.gold
-	BaseType == "Solar Amulet" "Sombre Gloves" "Stellar Amulet" "Stone Charm" "Thawing Charm" "Transcendent Mana Flask" "Trarthan Cannon" "Tribal Bow" "Two-Stone Ring" "Ultimate Mana Flask" "Vermeil Circlet"
+	BaseType == "Sapphire Ring" "Shrine Sceptre" "Solar Amulet" "Spired Greathelm" "Stone Charm" "Thawing Charm" "Torment Club" "Transcendent Mana Flask" "Two-Stone Ring" "Vermeil Circlet"
 	Rarity Unique
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -3485,7 +3518,7 @@ Show # unique.gold
 	PlayAlertSound 3 100
 
 Show # unique.gold
-	BaseType == "Abyss Tablet" "Ritual Tablet"
+	BaseType == "Abyss Tablet" "Overseer Tablet" "Ritual Tablet"
 	Rarity Unique
 	SetFontSize 42
 	SetTextColor 255 227 119 255
@@ -3496,7 +3529,7 @@ Show # unique.gold
 	PlayAlertSound 7 205
 
 Show # unique.yellow
-	BaseType == "Adorned Coat" "Amethyst Charm" "Ancient Leggings" "Ashbark Talisman" "Broadhead Quiver" "Chronal Sceptre" "Cinched Boots" "Closed Helm" "Felt Cap" "Fine Bracers" "Fur Plate" "Glacial Fortress" "Gold Ring" "Goliath Greathelm" "Grand Cuisses" "Grand Spear" "Greatbow" "Hardwood Spear" "Heavy Crown" "Heraldric Tower Shield" "Heroic Armour" "Iron Crown" "Lapis Amulet" "Lattice Sandals" "Pearl Ring" "Perching Staff" "Permafrost Staff"
+	BaseType == "Abyssal Signet" "Adorned Coat" "Amethyst Charm" "Ancient Leggings" "Ashbark Talisman" "Assassin Garb" "Bloodletting Dagger" "Broadhead Quiver" "Burnished Gauntlets" "Chronal Sceptre" "Closed Helm" "Conscripted Instrument" "Construct Hammer" "Deified Crest Shield" "Dousing Charm" "Fanatic Bow" "Feathered Sandals" "Felt Cap" "Fierce Greathelm" "Fine Belt" "Fine Bracers" "Flanged Mace" "Fur Plate" "Furtive Wraps" "Gauze Wraps"
 	Rarity Unique
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -3504,7 +3537,7 @@ Show # unique.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # unique.yellow
-	BaseType == "Piercing Crossbow" "Pronged Spear" "Riveted Mitts" "Rotwood Oar" "Runeforged Leaden Greathammer" "Runemastered Aged Cuffs" "Runemastered Blazon Crest Shield" "Runemastered Bone Raiment" "Runemastered Chain Mail" "Runemastered Dyad Crossbow" "Runemastered Elite Greathelm" "Runemastered Emblem Crest Shield" "Runemastered Embossed Boots" "Runemastered Feathered Robe" "Runemastered Guarded Helm" "Runemastered Horned Crown"
+	BaseType == "Glacial Fortress" "Gold Amulet" "Grand Cuisses" "Grand Spear" "Greatbow" "Grounding Charm" "Hardwood Spear" "Heavy Crown" "Heraldric Tower Shield" "Iron Crown" "Lapis Amulet" "Lattice Sandals" "Mail Belt" "Ornate Belt" "Perching Staff" "Permafrost Staff" "Plate Belt" "Pronged Spear" "Reckoner Jacket" "Riveted Mitts" "Runeforged Felled Greatclub" "Runeforged Leaden Greathammer" "Runeforged Makeshift Crossbow" "Runeforged Marching Mace"
 	Rarity Unique
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -3512,7 +3545,7 @@ Show # unique.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # unique.yellow
-	BaseType == "Runemastered Intricate Gloves" "Runemastered Leather Vest" "Runemastered Plated Buckler" "Runemastered Ridged Buckler" "Runemastered Rogue Armour" "Runemastered Rusted Cuirass" "Runemastered Scout's Vest" "Runemastered Shabby Hood" "Runemastered Sigil Crest Shield" "Runemastered Soldier Greathelm" "Runemastered Solid Mask" "Runemastered Spiritbone Crown" "Runemastered Splintered Tower Shield" "Runemastered Steel Plate"
+	BaseType == "Runeforged Sturdy Crossbow" "Runeforged Wrapped Quarterstaff" "Runemastered Aged Cuffs" "Runemastered Ancient Mail" "Runemastered Beaded Circlet" "Runemastered Bone Raiment" "Runemastered Braced Tower Shield" "Runemastered Chain Mail" "Runemastered Cloaked Mail" "Runemastered Covered Sabatons" "Runemastered Crystal Focus" "Runemastered Elite Greathelm" "Runemastered Engraved Focus" "Runemastered Feathered Robe"
 	Rarity Unique
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -3520,7 +3553,7 @@ Show # unique.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # unique.yellow
-	BaseType == "Runemastered Twig Circlet" "Runemastered Twig Focus" "Runemastered Venerable Defender" "Runemastered Wicker Tiara" "Runemastered Wrapped Greathelm" "Sacral Quiver" "Sacred Focus" "Sacrificial Regalia" "Sanctuary Sword" "Sapphire Ring" "Shaman Mantle" "Spiral Wraps" "Spired Greathelm" "Stocky Mitts" "Stoic Sceptre" "Studded Boots" "Torment Club" "Totemic Greatclub" "Trimmed Greaves" "Twilight Longsword" "Twisted Wand"
+	BaseType == "Runemastered Full Plate" "Runemastered Guarded Helm" "Runemastered Hexer's Robe" "Runemastered Horned Crown" "Runemastered Intricate Gloves" "Runemastered Keth Raiment" "Runemastered Leather Buckler" "Runemastered Mail Sabatons" "Runemastered Painted Tower Shield" "Runemastered Plated Buckler" "Runemastered Quilted Vest" "Runemastered Rhoahide Coat" "Runemastered Ridged Buckler" "Runemastered Ringmail Gauntlets"
 	Rarity Unique
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -3528,7 +3561,7 @@ Show # unique.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # unique.yellow
-	BaseType == "Ultimate Life Flask" "Veridical Chain" "Viper Cap"
+	BaseType == "Runemastered Rogue Armour" "Runemastered Rusted Cuirass" "Runemastered Rusted Greathelm" "Runemastered Scout's Vest" "Runemastered Shabby Hood" "Runemastered Shielded Helm" "Runemastered Sigil Crest Shield" "Runemastered Soldier Greathelm" "Runemastered Solid Mask" "Runemastered Spiked Buckler" "Runemastered Spiritbone Crown" "Runemastered Splintered Tower Shield" "Runemastered Straw Sandals" "Runemastered Suede Bracers"
 	Rarity Unique
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -3536,7 +3569,23 @@ Show # unique.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # unique.yellow
-	BaseType == "Delirium Tablet" "Overseer Tablet"
+	BaseType == "Runemastered Twig Circlet" "Runemastered Wicker Tiara" "Runemastered Wooden Buckler" "Runemastered Wooden Club" "Runemastered Wrapped Greathelm" "Sacral Quiver" "Sacrificial Regalia" "Sanctuary Sword" "Searing Wand" "Shaman Mantle" "Shortbow" "Sombre Gloves" "Spiked Club" "Spiral Wraps" "Stocky Mitts" "Stoic Sceptre" "Studded Boots" "Totemic Greatclub" "Trarthan Cannon" "Tribal Bow" "Trimmed Greaves" "Twilight Longsword"
+	Rarity Unique
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # unique.yellow
+	BaseType == "Twisted Wand" "Ultimate Life Flask" "Ultimate Mana Flask" "Veridical Chain" "Viper Cap" "Warding Quarterstaff"
+	Rarity Unique
+	SetFontSize 35
+	SetTextColor 245 216 141 255
+	SetBorderColor 172 132 59 255
+	SetBackgroundColor 25 22 16 238
+
+Show # unique.yellow
+	BaseType == "Delirium Tablet"
 	Rarity Unique
 	SetFontSize 35
 	SetTextColor 245 216 141 255
@@ -3560,20 +3609,8 @@ Show # unique.unquoted
 	SetBorderColor 104 72 50 255
 	SetBackgroundColor 29 20 15 238
 
-Show # tablet.orange
-	BaseType == "Overseer Tablet"
-	Rarity Normal
-	Corrupted False
-	SetFontSize 45
-	SetTextColor 25 15 5 255
-	SetBorderColor 255 245 210 255
-	SetBackgroundColor 255 153 51 238
-	PlayEffect Orange
-	MinimapIcon 0 Orange Square
-	PlayAlertSound 4 215
-
 Show # tablet.gold
-	BaseType == "Abyss Tablet" "Delirium Tablet" "Ritual Tablet"
+	BaseType == "Abyss Tablet" "Delirium Tablet" "Irradiated Tablet" "Ritual Tablet"
 	Rarity Magic
 	Corrupted False
 	SetFontSize 42
@@ -3585,7 +3622,7 @@ Show # tablet.gold
 	PlayAlertSound 4 145
 
 Show # tablet.gold
-	BaseType == "Abyss Tablet" "Delirium Tablet" "Irradiated Tablet" "Ritual Tablet"
+	BaseType == "Abyss Tablet" "Delirium Tablet" "Irradiated Tablet" "Overseer Tablet" "Ritual Tablet"
 	Rarity Normal
 	Corrupted False
 	SetFontSize 42
@@ -3597,7 +3634,7 @@ Show # tablet.gold
 	PlayAlertSound 4 145
 
 Show # tablet.gold
-	BaseType == "Abyss Tablet" "Delirium Tablet"
+	BaseType == "Abyss Tablet" "Delirium Tablet" "Irradiated Tablet" "Ritual Tablet"
 	Rarity Rare
 	Corrupted False
 	SetFontSize 42
@@ -3609,7 +3646,7 @@ Show # tablet.gold
 	PlayAlertSound 4 145
 
 Show # tablet.yellow
-	BaseType == "Breach Tablet" "Irradiated Tablet" "Overseer Tablet" "Temple Tablet"
+	BaseType == "Breach Tablet" "Expedition Tablet" "Overseer Tablet" "Temple Tablet"
 	Rarity Magic
 	Corrupted False
 	SetFontSize 35
@@ -3627,7 +3664,7 @@ Show # tablet.yellow
 	SetBackgroundColor 25 22 16 238
 
 Show # tablet.yellow
-	BaseType == "Breach Tablet" "Irradiated Tablet" "Overseer Tablet" "Ritual Tablet" "Temple Tablet"
+	BaseType == "Breach Tablet" "Expedition Tablet" "Overseer Tablet" "Temple Tablet"
 	Rarity Rare
 	Corrupted False
 	SetFontSize 35
@@ -4353,7 +4390,17 @@ Show # rare.t3
 	SetBackgroundColor 31 43 32 238
 
 Show # special.base
-	BaseType == "Absent Amulet" "Biostatic Ring" "Corona Amulet" "Distorted Amulet" "Dusk Amulet" "Dusk Ring" "Forking Belt" "Gloam Amulet" "Gloam Ring" "Grasping Ring" "Invoking Belt" "Kinetic Ring" "Lament Amulet" "Mnemonic Ring" "Oneiric Ring" "Penumbra Amulet" "Penumbra Ring" "Portent Amulet" "Refined Breach Ring" "Stalking Belt" "Tenebrous Amulet" "Tenebrous Ring" "Twisted Amulet" "Vitalic Ring"
+	BaseType == "Absent Amulet" "Biostatic Ring" "Corona Amulet" "Distorted Amulet" "Dusk Amulet" "Dusk Ring" "Enriched Bloodstone Amulet" "Enriched Crimson Amulet" "Forking Belt" "Gloam Amulet" "Gloam Ring" "Grasping Ring" "Invoking Belt" "Kinetic Ring" "Lament Amulet" "Mnemonic Ring" "Oneiric Ring" "Penumbra Amulet" "Penumbra Ring" "Portent Amulet" "Refined Breach Ring" "Stalking Belt" "Tenebrous Amulet" "Tenebrous Ring" "Twisted Amulet"
+	Rarity Normal Magic Rare
+	SetFontSize 39
+	SetTextColor 233 227 255 255
+	SetBorderColor 175 162 255 255
+	SetBackgroundColor 40 32 59 238
+	PlayEffect Purple Temp
+	MinimapIcon 1 Purple Triangle
+
+Show # special.base
+	BaseType == "Vitalic Ring"
 	Rarity Normal Magic Rare
 	SetFontSize 39
 	SetTextColor 233 227 255 255
@@ -4563,7 +4610,7 @@ Hide # market.below
 	DisableDropSound
 
 Hide # market.below
-	BaseType "Uncut Skill Gem" "Uncut Spirit Gem" "Uncut Support Gem"
+	BaseType "Uncut Skill Gem" "Uncut Support Gem"
 	GemLevel = 5
 	DisableDropSound
 
@@ -4583,126 +4630,114 @@ Hide # market.below
 	DisableDropSound
 
 Hide # market.below
-	BaseType == "Adaptive Alloy" "Adaptive Catalyst" "Ancient Diluted Liquid Greed" "Ancient Diluted Liquid Guilt" "Ancient Diluted Liquid Ire" "Ancient Liquid Disgust" "Ancient Liquid Envy" "Ancient Liquid Paranoia" "Ancient Potent Liquid Melancholy" "Ancient Rune of Animosity" "Ancient Rune of Blades" "Ancient Rune of Control" "Ancient Rune of Decay" "Ancient Rune of Detonation" "Ancient Rune of Discovery" "Ancient Rune of Dueling"
+	BaseType == "Adept Rune" "Ancient Diluted Liquid Greed" "Ancient Diluted Liquid Guilt" "Ancient Diluted Liquid Ire" "Ancient Liquid Disgust" "Ancient Liquid Envy" "Ancient Liquid Paranoia" "Ancient Rune of Animosity" "Ancient Rune of Blades" "Ancient Rune of Control" "Ancient Rune of Decay" "Ancient Rune of Detonation" "Ancient Rune of Discovery" "Ancient Rune of Dueling" "Ancient Rune of Extraction" "Ancient Rune of Mechanism"
 	DisableDropSound
 
 Hide # market.below
-	BaseType == "Ancient Rune of Extraction" "Ancient Rune of Mechanism" "Ancient Rune of Prowess" "Ancient Rune of Shattering" "Ancient Rune of Splinters" "Ancient Rune of Witchcraft" "Ancient Rune of the Horde" "Ancient Rune of the Titan" "Arakaali's Lust" "Arcanist's Etcher" "Arjun's Medal" "Armourer's Scrap" "Artificer's Orb" "Artificer's Shard" "Bear Idol" "Bhatair's Vengeance" "Blacksmith's Whetstone" "Boar Idol" "Breach Splinter"
+	BaseType == "Ancient Rune of Prowess" "Ancient Rune of Retaliation" "Ancient Rune of Shattering" "Ancient Rune of Splinters" "Ancient Rune of the Horde" "Ancient Rune of the Titan" "Arakaali's Lust" "Arcanist's Etcher" "Arjun's Medal" "Armourer's Scrap" "Artificer's Orb" "Artificer's Shard" "Bhatair's Vengeance" "Blacksmith's Whetstone" "Boar Idol" "Breach Splinter" "Breath of Aldur" "Carapace Catalyst" "Cat Idol" "Chance Shard"
 	DisableDropSound
 
 Hide # market.below
-	BaseType == "Breath of Aldur" "Call of the Shadows" "Carapace Catalyst" "Cat Idol" "Chance Shard" "Charging Rune" "Cholotl's Soul Core of War" "Cirel's Cultivation" "Craiceann's Rune of Recovery" "Crimson Iron" "Cyclonic Alloy" "Desert Rune" "Diluted Liquid Greed" "Diluted Liquid Guilt" "Diluted Liquid Ire" "Einhar's Beastrite" "Essence of Alacrity" "Essence of Battle" "Essence of Command" "Essence of Electricity" "Essence of Enhancement"
+	BaseType == "Cholotl's Soul Core of War" "Cirel's Cultivation" "Craiceann's Rune of Recovery" "Crimson Iron" "Cyclonic Alloy" "Desert Rune" "Diluted Liquid Greed" "Diluted Liquid Guilt" "Diluted Liquid Ire" "Einhar's Beastrite" "Essence of Alacrity" "Essence of Battle" "Essence of Command" "Essence of Electricity" "Essence of Enhancement" "Essence of Flames" "Essence of Grounding" "Essence of Ice" "Essence of Insulation" "Essence of Ruin"
 	DisableDropSound
 
 Hide # market.below
-	BaseType == "Essence of Flames" "Essence of Grounding" "Essence of Ice" "Essence of Insulation" "Essence of Seeking" "Essence of Sorcery" "Essence of Thawing" "Essence of the Infinite" "Essence of the Mind" "Exalted Orb" "Exceptional Verisium" "Expansive Alloy" "Farrul's Rune of Grace" "Flesh Catalyst" "Gemcutter's Prism" "Glacial Rune" "Glassblower's Bauble" "Gnawed Rib" "Greater Adept Rune" "Greater Body Rune" "Greater Charging Rune"
+	BaseType == "Essence of Seeking" "Essence of Thawing" "Essence of the Infinite" "Essence of the Mind" "Exalted Orb" "Exceptional Verisium" "Farrul's Rune of Grace" "Gemcutter's Prism" "Glassblower's Bauble" "Greater Adept Rune" "Greater Body Rune" "Greater Charging Rune" "Greater Desert Rune" "Greater Essence of Abrasion" "Greater Essence of Alacrity" "Greater Essence of Battle" "Greater Essence of Command" "Greater Essence of Electricity"
 	DisableDropSound
 
 Hide # market.below
-	BaseType == "Greater Desert Rune" "Greater Essence of Abrasion" "Greater Essence of Alacrity" "Greater Essence of Battle" "Greater Essence of Command" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Grounding" "Greater Essence of Ice" "Greater Essence of Insulation" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Thawing" "Greater Essence of the Body"
+	BaseType == "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Grounding" "Greater Essence of Ice" "Greater Essence of Insulation" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Thawing" "Greater Essence of the Body" "Greater Essence of the Infinite" "Greater Essence of the Mind" "Greater Glacial Rune" "Greater Inspiration Rune" "Greater Iron Rune" "Greater Jeweller's Orb"
 	DisableDropSound
 
 Hide # market.below
-	BaseType == "Greater Essence of the Infinite" "Greater Essence of the Mind" "Greater Glacial Rune" "Greater Inspiration Rune" "Greater Iron Rune" "Greater Jeweller's Orb" "Greater Mind Rune" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Greater Rebirth Rune" "Greater Regal Orb" "Greater Resolve Rune" "Greater Stone Rune" "Greater Storm Rune" "Greater Ward Rune" "Guatelitzi's Ablation" "Helbrym's Hide" "Idol of Silk" "Idol of Yeena"
+	BaseType == "Greater Mind Rune" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Greater Rebirth Rune" "Greater Regal Orb" "Greater Resolve Rune" "Greater Stone Rune" "Greater Storm Rune" "Greater Ward Rune" "Guatelitzi's Ablation" "Helbrym's Hide" "Idol of Silk" "Idol of Yeena" "Idol of the Pharisee" "Innocence's Ambition" "Inspiration Rune" "Ire of Aldur" "Kulemak's Dominion" "Kurgal's Leash" "Lady Hestra's Rune of Winter"
 	DisableDropSound
 
 Hide # market.below
-	BaseType == "Idol of the Pharisee" "Inspiration Rune" "Ire of Aldur" "Kulemak's Dominion" "Kurgal's Leash" "Lady Hestra's Rune of Winter" "Lesser Adept Rune" "Lesser Desert Rune" "Lesser Essence of Alacrity" "Lesser Essence of Battle" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Enhancement" "Lesser Essence of Flames" "Lesser Essence of Grounding" "Lesser Essence of Haste" "Lesser Essence of Ice"
+	BaseType == "Lesser Desert Rune" "Lesser Essence of Alacrity" "Lesser Essence of Battle" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Enhancement" "Lesser Essence of Flames" "Lesser Essence of Grounding" "Lesser Essence of Haste" "Lesser Essence of Ice" "Lesser Essence of Insulation" "Lesser Essence of Ruin" "Lesser Essence of Seeking" "Lesser Essence of Sorcery" "Lesser Essence of Thawing"
 	DisableDropSound
 
 Hide # market.below
-	BaseType == "Lesser Essence of Insulation" "Lesser Essence of Ruin" "Lesser Essence of Seeking" "Lesser Essence of Sorcery" "Lesser Essence of Thawing" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Lesser Essence of the Mind" "Lesser Glacial Rune" "Lesser Inspiration Rune" "Lesser Jeweller's Orb" "Lesser Mind Rune" "Lesser Rebirth Rune" "Lesser Resolve Rune" "Lesser Stone Rune" "Lesser Storm Rune" "Lesser Ward Rune"
+	BaseType == "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Lesser Essence of the Mind" "Lesser Glacial Rune" "Lesser Inspiration Rune" "Lesser Jeweller's Orb" "Lesser Mind Rune" "Lesser Rebirth Rune" "Lesser Stone Rune" "Lesser Storm Rune" "Lesser Ward Rune" "Medved's Crest of the Circle" "Mind Rune" "Neural Catalyst" "Ngamahu's Fire" "Oisín's Oath" "Omen of Gambling" "Omen of Greater Exaltation" "Omen of Refreshment"
 	DisableDropSound
 
 Hide # market.below
-	BaseType == "Medved's Crest of the Circle" "Mind Rune" "Mystic Alloy" "Neural Catalyst" "Oisín's Oath" "Omen of Gambling" "Omen of Greater Exaltation" "Omen of Refreshment" "Omen of Resurgence" "Omen of the Liege" "Omen of the Sovereign" "Orb of Alchemy" "Orb of Augmentation" "Orb of Transmutation" "Owl Idol" "Paquate's Pact" "Passion of Aldur" "Perfect Essence of Abrasion" "Perfect Essence of Alacrity" "Perfect Essence of Command"
+	BaseType == "Omen of Resurgence" "Omen of the Liege" "Omen of the Sovereign" "Orb of Alchemy" "Orb of Augmentation" "Orb of Transmutation" "Owl Idol" "Passion of Aldur" "Perfect Essence of Abrasion" "Perfect Essence of Alacrity" "Perfect Essence of Electricity" "Perfect Essence of Flames" "Perfect Essence of Ice" "Perfect Essence of Insulation" "Perfect Essence of Ruin" "Perfect Essence of Seeking" "Perfect Essence of Sorcery"
 	DisableDropSound
 
 Hide # market.below
-	BaseType == "Perfect Essence of Electricity" "Perfect Essence of Flames" "Perfect Essence of Grounding" "Perfect Essence of Ice" "Perfect Essence of Insulation" "Perfect Essence of Ruin" "Perfect Essence of Seeking" "Perfect Essence of Sorcery" "Perfect Essence of Thawing" "Perfect Essence of the Body" "Perfect Essence of the Infinite" "Perfect Essence of the Mind" "Preserved Jawbone" "Prismatic Alloy" "Ratha's Assault" "Rebirth Rune"
+	BaseType == "Perfect Essence of Thawing" "Perfect Essence of the Body" "Perfect Essence of the Infinite" "Perfect Essence of the Mind" "Preserved Jawbone" "Ratha's Assault" "Rebirth Rune" "Refined Adaptive Catalyst" "Refined Flesh Catalyst" "Refined Neural Catalyst" "Refined Uul-Netol's Catalyst" "Regal Orb" "Regal Shard" "Romira's Requital" "Rune of Confrontation" "Rune of Consistency" "Rune of Culmination" "Rune of Vital Flame"
 	DisableDropSound
 
 Hide # market.below
-	BaseType == "Refined Adaptive Catalyst" "Refined Flesh Catalyst" "Refined Neural Catalyst" "Refined Uul-Netol's Catalyst" "Regal Orb" "Regal Shard" "Romira's Requital" "Rune of Confrontation" "Rune of Consistency" "Rune of Culmination" "Rune of Vital Flame" "Rune of the Prism" "Sanguar Resin" "Sanguar Thread" "Saqawal's Rune of Memory" "Scarlet Hide" "Scroll of Wisdom" "Snake Idol" "Solerai's Spite" "Stag Idol" "Stoat Idol" "Stone Rune"
+	BaseType == "Rune of Vitality" "Rune of the Prism" "Sanguar Resin" "Sanguar Thread" "Scarlet Hide" "Scroll of Wisdom" "Snake Idol" "Stag Idol" "Stoat Idol" "Stone Rune" "Storm Rune" "Tacati's Ire" "Tawhoa's Tending" "Thane Girt's Rune of Wildness" "Thane Grannell's Rune of Mastery" "Thane Leld's Rune of Spring" "Thane Myrk's Rune of Summer" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 17)"
 	DisableDropSound
 
 Hide # market.below
-	BaseType == "Swift Alloy" "Tacati's Ire" "Tasalio's Rhythm" "Tawhoa's Tending" "Thane Girt's Rune of Wildness" "Thane Grannell's Rune of Mastery" "Thane Leld's Rune of Spring" "Thane Myrk's Rune of Summer" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 17)" "Thaumaturgic Flux (Level 18)" "Thaumaturgic Flux (Level 19)" "Transmutation Shard" "Tul's Avalanche" "Uhtred's Crest of the Chalice"
+	BaseType == "Thaumaturgic Flux (Level 18)" "Thaumaturgic Flux (Level 19)" "Transmutation Shard" "Tul's Avalanche" "Uhtred's Crest of the Chalice" "Uul-Netol's Catalyst" "Vaal Arcanist's Infuser" "Vaal Orb" "Vaal Siphoner" "Varashta's Blessing" "Venerable Starlit Ore" "Verisium" "Vilenta's Propulsion" "Viridi's Lead" "Vorana's Crest of the Scythe" "Vruun's Aftermath" "Vruun's Inevitability" "Ward Rune" "Warding Rune of Annihilation"
 	DisableDropSound
 
 Hide # market.below
-	BaseType == "Uul-Netol's Catalyst" "Vaal Arcanist's Infuser" "Vaal Orb" "Vaal Siphoner" "Varashta's Blessing" "Venerable Starlit Ore" "Verisium" "Vilenta's Propulsion" "Viridi's Lead" "Vorana's Crest of the Scythe" "Vruun's Aftermath" "Vruun's Inevitability" "Warding Rune of Annihilation" "Warding Rune of Armature" "Warding Rune of Bodyguards" "Warding Rune of Courage" "Warding Rune of Desperation" "Warding Rune of Disintegration"
+	BaseType == "Warding Rune of Armature" "Warding Rune of Bodyguards" "Warding Rune of Courage" "Warding Rune of Disintegration" "Warding Rune of Equinox" "Warding Rune of Glancing" "Warding Rune of Hollowing" "Warding Rune of Nourishment" "Warding Rune of Obsession" "Warding Rune of Protection" "Warding Rune of Reinforcement" "Warding Rune of Salvaging" "Warding Rune of Stability" "Warding Rune of Symbiosis" "Wolf Idol"
 	DisableDropSound
 
 Hide # market.below
-	BaseType == "Warding Rune of Equinox" "Warding Rune of Glancing" "Warding Rune of Heart" "Warding Rune of Hollowing" "Warding Rune of Nourishment" "Warding Rune of Obsession" "Warding Rune of Protection" "Warding Rune of Reinforcement" "Warding Rune of Salvaging" "Warding Rune of Symbiosis" "Wolf Idol" "Xipocado's Soul Core of Dominion" "Yaomac's Orb of Sacrifice" "Yugul's Orb of Sacrifice"
+	BaseType == "Xipocado's Soul Core of Dominion" "Yaomac's Orb of Sacrifice" "Yugul's Orb of Sacrifice"
 	DisableDropSound
 
 Hide # unique.below
-	BaseType == "Abyssal Signet" "Acrid Wand" "Aged Cuffs" "Altar Robe" "Amphora Relic" "Ancestral Mail" "Anchorite Garb" "Ancient Mail" "Ancient Visor" "Antidote Charm" "Antler Focus" "Arcane Raiment" "Arced Blade" "Artillery Bow" "Ascetic Garb" "Ashen Staff" "Assassin Garb" "Attuned Wand" "Azure Amulet" "Barbed Spear" "Barricade Tower Shield" "Barrier Quarterstaff" "Bastard Sword" "Beaded Circlet" "Blazon Crest Shield" "Bloodletting Dagger"
+	BaseType == "Acrid Wand" "Aged Cuffs" "Altar Robe" "Amphora Relic" "Ancestral Mail" "Anchorite Garb" "Ancient Mail" "Ancient Visor" "Antidote Charm" "Antler Focus" "Arcane Raiment" "Arced Blade" "Artillery Bow" "Ascetic Garb" "Ashen Staff" "Attuned Wand" "Azure Amulet" "Barbed Spear" "Barricade Tower Shield" "Barrier Quarterstaff" "Bastard Sword" "Beaded Circlet" "Blazon Crest Shield" "Blunt Quiver" "Bold Sabatons" "Bolstered Mitts" "Bone Raiment"
 	Rarity Unique
 	DisableDropSound
 
 Hide # unique.below
-	BaseType == "Blunt Quiver" "Bold Sabatons" "Bolstered Mitts" "Bone Raiment" "Bone Wand" "Braced Sabatons" "Braced Tower Shield" "Breach Tablet" "Bronze Greaves" "Buckled Wraps" "Burnished Gauntlets" "Chain Mail" "Champion Cuirass" "Changeling Talisman" "Chieftain Cuirass" "Chiming Staff" "Clasped Sceptre" "Cleric Vestments" "Cloaked Mail" "Conscripted Instrument" "Corsair Cap" "Corvus Mantle" "Covered Sabatons" "Covert Hood" "Cowled Helm"
+	BaseType == "Bone Wand" "Braced Sabatons" "Braced Tower Shield" "Breach Tablet" "Bronze Greaves" "Buckled Wraps" "Chain Mail" "Champion Cuirass" "Changeling Talisman" "Chieftain Cuirass" "Chiming Staff" "Cinched Boots" "Clasped Sceptre" "Cleric Vestments" "Cloaked Mail" "Corsair Cap" "Corvus Mantle" "Covered Sabatons" "Covert Hood" "Cowled Helm" "Crescent Quarterstaff" "Crescent Targe" "Crimson Amulet" "Crone Knife" "Crude Bow" "Crumbling Maul"
 	Rarity Unique
 	DisableDropSound
 
 Hide # unique.below
-	BaseType == "Crescent Quarterstaff" "Crescent Targe" "Crimson Amulet" "Crone Knife" "Crude Bow" "Crumbling Maul" "Crystal Focus" "Cultist Crown" "Cultist Greathammer" "Death Mask" "Desolate Crossbow" "Destroyer Mitts" "Double Belt" "Doubled Gauntlets" "Dousing Charm" "Druidic Staff" "Dualstring Bow" "Dyad Crossbow" "Elementalist Robe" "Elite Greathelm" "Emblem Crest Shield" "Embossed Boots" "Emerald Ring" "Engraved Focus" "Execratus Hammer"
+	BaseType == "Crystal Focus" "Cultist Crown" "Cultist Greathammer" "Death Mask" "Desolate Crossbow" "Destroyer Mitts" "Double Belt" "Doubled Gauntlets" "Druidic Staff" "Dualstring Bow" "Dyad Crossbow" "Elementalist Robe" "Elite Greathelm" "Emblem Crest Shield" "Embossed Boots" "Emerald Ring" "Engraved Focus" "Execratus Hammer" "Explorer Armour" "Exquisite Vest" "Face Mask" "Familial Talisman" "Feathered Robe" "Feathered Tiara" "Felled Greatclub"
 	Rarity Unique
 	DisableDropSound
 
 Hide # unique.below
-	BaseType == "Explorer Armour" "Exquisite Vest" "Face Mask" "Familial Talisman" "Fanatic Bow" "Feathered Robe" "Feathered Sandals" "Feathered Tiara" "Felled Greatclub" "Fine Belt" "Fire Quiver" "Firm Bracers" "Flanged Mace" "Forge Maul" "Forked Spear" "Frayed Shoes" "Frigid Wand" "Full Plate" "Galvanic Wand" "Gargantuan Life Flask" "Gauze Wraps" "Gelid Staff" "Gilded Vestments" "Gladiator Armour" "Gold Amulet" "Gold Circlet" "Goldcast Cuffs"
+	BaseType == "Fire Quiver" "Firm Bracers" "Forge Maul" "Forked Spear" "Frayed Shoes" "Frigid Wand" "Full Plate" "Galvanic Wand" "Gargantuan Life Flask" "Gelid Staff" "Gilded Vestments" "Gladiator Armour" "Gold Circlet" "Goldcast Cuffs" "Goliath Greathelm" "Gothic Quarterstaff" "Grand Visage" "Guarded Helm" "Hardwood Targe" "Havoc Raiment" "Heavy Bow" "Helix Spear" "Hermit Garb" "Heroic Armour" "Hewn Mask" "Hexer's Robe" "Hooded Mask" "Horned Crown"
 	Rarity Unique
 	DisableDropSound
 
 Hide # unique.below
-	BaseType == "Gothic Quarterstaff" "Grand Visage" "Grounding Charm" "Guarded Helm" "Hardwood Targe" "Havoc Raiment" "Heavy Bow" "Helix Spear" "Hermit Garb" "Hewn Mask" "Hexer's Robe" "Hooded Mask" "Horned Crown" "Hunter Hood" "Hunting Shoes" "Hunting Spear" "Intricate Gloves" "Iron Buckler" "Iron Cuirass" "Iron Greaves" "Iron Ring" "Ironhead Spear" "Jade Tiara" "Jewelled Gloves" "Jingling Crest Shield" "Kalguuran Cuffs" "Kalguuran Forgehammer"
+	BaseType == "Hunter Hood" "Hunting Shoes" "Hunting Spear" "Intricate Gloves" "Iron Buckler" "Iron Cuirass" "Iron Greaves" "Iron Ring" "Ironhead Spear" "Jade Tiara" "Jewelled Gloves" "Jingling Crest Shield" "Kalguuran Cuffs" "Kalguuran Forgehammer" "Keth Raiment" "Lace Hood" "Laced Boots" "Laminate Buckler" "Layered Gauntlets" "Lazuli Ring" "Leaden Greathammer" "Leather Buckler" "Leatherbound Hood" "Linen Belt" "Lizardscale Boots" "Loaded Belt"
 	Rarity Unique
 	DisableDropSound
 
 Hide # unique.below
-	BaseType == "Keth Raiment" "Lace Hood" "Laced Boots" "Laminate Buckler" "Layered Gauntlets" "Lazuli Ring" "Leaden Greathammer" "Leather Buckler" "Leatherbound Hood" "Linen Belt" "Lizardscale Boots" "Loaded Belt" "Long Belt" "Long Quarterstaff" "Lumbering Talisman" "Lunar Amulet" "Magus Tiara" "Mail Sabatons" "Mail Vestments" "Makeshift Crossbow" "Marabout Garb" "Maraketh Cuirass" "Marching Mace" "Martyr Crown" "Monument Greaves" "Nettle Talisman"
+	BaseType == "Long Belt" "Long Quarterstaff" "Lumbering Talisman" "Lunar Amulet" "Magus Tiara" "Mail Sabatons" "Mail Vestments" "Makeshift Crossbow" "Marabout Garb" "Maraketh Cuirass" "Marching Mace" "Martyr Crown" "Monument Greaves" "Nettle Talisman" "Oak Greathammer" "Omen Crest Shield" "Omen Sceptre" "Ornate Buckler" "Painted Tower Shield" "Pathfinder Coat" "Pauascale Gloves" "Pearl Ring" "Penetrating Quiver" "Piercing Crossbow"
 	Rarity Unique
 	DisableDropSound
 
 Hide # unique.below
-	BaseType == "Oak Greathammer" "Omen Crest Shield" "Omen Sceptre" "Ornate Buckler" "Painted Tower Shield" "Pathfinder Coat" "Pauascale Gloves" "Penetrating Quiver" "Pilgrim Vestments" "Plate Gauntlets" "Plated Buckler" "Plated Vestments" "Pointed Maul" "Primal Markings" "Quilted Vest" "Rampart Tower Shield" "Rattling Sceptre" "Ravenous Staff" "Rawhide Belt" "Recurve Bow" "Reefsteel Greaves" "Reflecting Staff" "Revered Vestments" "Rhoahide Coat"
+	BaseType == "Pilgrim Vestments" "Plate Gauntlets" "Plated Buckler" "Plated Vestments" "Pointed Maul" "Primal Markings" "Quilted Vest" "Rampart Tower Shield" "Rattling Sceptre" "Ravenous Staff" "Rawhide Belt" "Recurve Bow" "Reefsteel Greaves" "Reflecting Staff" "Revered Vestments" "Rhoahide Coat" "Ridged Buckler" "Ringmail Gauntlets" "Roaring Staff" "Rogue Armour" "Rope Cuffs" "Rotwood Oar" "Rough Greaves" "Ruby Charm" "Ruby Ring"
 	Rarity Unique
 	DisableDropSound
 
 Hide # unique.below
-	BaseType == "Ridged Buckler" "Ringmail Gauntlets" "Roaring Staff" "Rogue Armour" "Rope Cuffs" "Rough Greaves" "Ruby Charm" "Ruby Ring" "Rusted Cuirass" "Rusted Greathelm" "Sacrificial Mantle" "Sapphire Charm" "Scale Mail" "Scarlet Pendant" "Scholar's Raiment" "Scout's Vest" "Seaglass Spear" "Seal Relic" "Sectioned Bracers" "Secured Leggings" "Serpentscale Coat" "Shabby Hood" "Shaded Mask" "Shielded Helm" "Shortbow" "Shortsword" "Shrouded Vest"
+	BaseType == "Runemastered Venerable Defender" "Rusted Cuirass" "Rusted Greathelm" "Sacrificial Mantle" "Sapphire Charm" "Scale Mail" "Scarlet Pendant" "Scholar's Raiment" "Scout's Vest" "Seaglass Spear" "Seal Relic" "Sectioned Bracers" "Secured Leggings" "Serpentscale Coat" "Shabby Hood" "Shaded Mask" "Shielded Helm" "Shortsword" "Shrouded Vest" "Sickle Sword" "Sigil Crest Shield" "Silk Slippers" "Siphoning Wand" "Slim Mace" "Smuggler Coat"
 	Rarity Unique
 	DisableDropSound
 
 Hide # unique.below
-	BaseType == "Sickle Sword" "Sigil Crest Shield" "Silk Slippers" "Siphoning Wand" "Slim Mace" "Smuggler Coat" "Soldier Greathelm" "Solid Mask" "Spiked Buckler" "Spiked Club" "Spined Bracers" "Spiritbone Crown" "Splintered Tower Shield" "Stacked Sabatons" "Staunching Charm" "Steel Plate" "Steelpoint Quarterstaff" "Stitched Gloves" "Stone Greaves" "Straw Sandals" "Strider Vest" "Studded Greatclub" "Studded Vest" "Suede Bracers" "Tapestry Relic"
+	BaseType == "Soldier Greathelm" "Solid Mask" "Spiked Buckler" "Spined Bracers" "Spiritbone Crown" "Splintered Tower Shield" "Stacked Sabatons" "Staunching Charm" "Steel Plate" "Steelpoint Quarterstaff" "Stitched Gloves" "Stone Greaves" "Straw Sandals" "Strider Vest" "Studded Greatclub" "Studded Vest" "Sturdy Crossbow" "Suede Bracers" "Tapestry Relic" "Tattered Robe" "Tempered Mitts" "Temple Maul" "Tenebrous Crown" "Tense Crossbow" "Threaded Shoes"
 	Rarity Unique
 	DisableDropSound
 
 Hide # unique.below
-	BaseType == "Tattered Robe" "Tempered Mitts" "Temple Maul" "Tenebrous Crown" "Tense Crossbow" "Threaded Shoes" "Tideseer Mantle" "Titan Mitts" "Tonal Focus" "Topaz Charm" "Topaz Ring" "Torn Gloves" "Toxic Quiver" "Twig Circlet" "Twig Focus" "Utility Wraps" "Vaal Cuirass" "Vaal Tower Shield" "Veiled Mask" "Velvet Cap" "Venerable Defender" "Vicious Talisman" "Visceral Quiver" "Visored Helm" "Volant Quiver" "Volatile Wand" "Voltaic Staff"
+	BaseType == "Tideseer Mantle" "Titan Mitts" "Tonal Focus" "Topaz Charm" "Topaz Ring" "Torn Gloves" "Toxic Quiver" "Twig Circlet" "Twig Focus" "Utility Wraps" "Vaal Cuirass" "Vaal Tower Shield" "Veiled Mask" "Velvet Cap" "Venerable Defender" "Vicious Talisman" "Visceral Quiver" "Visored Helm" "Volant Quiver" "Volatile Wand" "Voltaic Staff" "Voodoo Focus" "Votive Raiment" "War Spear" "Warden Bow" "Warpick" "Warrior Greathelm" "Waxed Jacket"
 	Rarity Unique
 	DisableDropSound
 
 Hide # unique.below
-	BaseType == "Voodoo Focus" "Votive Raiment" "War Spear" "Warden Bow" "Warding Quarterstaff" "Warpick" "Warrior Greathelm" "Waxed Jacket" "Wayfarer Jacket" "Wicker Tiara" "Winged Spear" "Withered Wand" "Wooden Buckler" "Wooden Club" "Woven Focus" "Wrapped Greathelm" "Wrapped Quarterstaff" "Wrapped Sandals" "Zealot Bow"
+	BaseType == "Wayfarer Jacket" "Wicker Tiara" "Winged Spear" "Withered Wand" "Wooden Buckler" "Wooden Club" "Woven Focus" "Wrapped Greathelm" "Wrapped Quarterstaff" "Wrapped Sandals" "Zealot Bow"
 	Rarity Unique
-	DisableDropSound
-
-Hide # tablet.below
-	BaseType == "Expedition Tablet"
-	Rarity Magic
-	Corrupted False
-	DisableDropSound
-
-Hide # tablet.below
-	BaseType == "Expedition Tablet"
-	Rarity Rare
-	Corrupted False
 	DisableDropSound
 
 Show # unique.other
@@ -4808,181 +4843,181 @@ Hide # gear.ordinary
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Elegant Mitts" "Elegant Plate" "Elegant Slippers" "Elegant Wraps" "Elementalist Robe" "Elite Greathelm" "Embellished Gloves" "Emblem Crest Shield" "Embossed Boots" "Embroidered Boots" "Embroidered Gloves" "Emerald Ring" "Empyreal Crest Shield" "Engraved Bracers" "Engraved Crest Shield" "Engraved Crossbow" "Engraved Focus" "Engraved Helm" "Engraved Knife" "Enlightened Robe" "Esoteric Crossbow" "Ethereal Blade" "Evangelist Garb"
+	BaseType == "Elegant Mitts" "Elegant Plate" "Elegant Slippers" "Elegant Wraps" "Elementalist Robe" "Elite Greathelm" "Embellished Gloves" "Emblem Crest Shield" "Embossed Boots" "Embroidered Boots" "Embroidered Gloves" "Emerald Ring" "Empyreal Crest Shield" "Engraved Bracers" "Engraved Crest Shield" "Engraved Crossbow" "Engraved Focus" "Engraved Helm" "Engraved Knife" "Enlightened Robe" "Enriched Bloodstone Amulet" "Enriched Crimson Amulet"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Execratus Hammer" "Explorer Armour" "Exquisite Vest" "Extravagant Crossbow" "Face Mask" "Faithful Leggings" "Falchion" "Falconer's Jacket" "Familial Talisman" "Fanatic Bow" "Fanatic Greathammer" "Fang Talisman" "Faridun Mask" "Feathered Mitts" "Feathered Raiment" "Feathered Robe" "Feathered Sandals" "Feathered Targe" "Feathered Tiara" "Featherweight Boots" "Felled Greatclub" "Felt Cap" "Fierce Greathelm" "Fine Belt" "Fine Bracers"
+	BaseType == "Esoteric Crossbow" "Ethereal Blade" "Evangelist Garb" "Execratus Hammer" "Explorer Armour" "Exquisite Vest" "Extravagant Crossbow" "Face Mask" "Faithful Leggings" "Falchion" "Falconer's Jacket" "Familial Talisman" "Fanatic Bow" "Fanatic Greathammer" "Fang Talisman" "Faridun Mask" "Feathered Mitts" "Feathered Raiment" "Feathered Robe" "Feathered Sandals" "Feathered Targe" "Feathered Tiara" "Featherweight Boots" "Felled Greatclub"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Fire Quiver" "Firm Bracers" "Fists of Stone" "Flamberge" "Flanged Mace" "Flared Boots" "Flared Mace" "Flax Sandals" "Flexed Crossbow" "Flexile Sabatons" "Flourished Longsword" "Flowing Raiment" "Flying Spear" "Forest Crown" "Forge Maul" "Forked Spear" "Forking Belt" "Fortified Hammer" "Fortress Sabatons" "Fortress Tower Shield" "Frayed Shoes" "Freebooter Cap" "Frenzied Talisman" "Frigid Wand" "Full Plate" "Fungal Talisman" "Fur Plate"
+	BaseType == "Felt Cap" "Fierce Greathelm" "Fine Belt" "Fine Bracers" "Fire Quiver" "Firm Bracers" "Fists of Stone" "Flamberge" "Flanged Mace" "Flared Boots" "Flared Mace" "Flax Sandals" "Flexed Crossbow" "Flexile Sabatons" "Flourished Longsword" "Flowing Raiment" "Flying Spear" "Forest Crown" "Forge Maul" "Forked Spear" "Forking Belt" "Fortified Hammer" "Fortress Sabatons" "Fortress Tower Shield" "Frayed Shoes" "Freebooter Cap" "Frenzied Talisman"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Fur-lined Targe" "Furtive Wraps" "Fury Talisman" "Gallant Helm" "Galvanic Wand" "Gargantuan Life Flask" "Gargantuan Mana Flask" "Garment" "Gauze Wraps" "Gelid Staff" "Gemini Bow" "Gemini Crossbow" "Giant Life Flask" "Giant Mana Flask" "Giant Maul" "Gilded Vestments" "Gilt Leggings" "Glacial Fortress" "Gladiator Armour" "Gladiatorial Helm" "Glass Shank" "Gleaming Cuffs" "Gloam Amulet" "Gloam Ring" "Glorious Plate"
+	BaseType == "Frigid Wand" "Full Plate" "Fungal Talisman" "Fur Plate" "Fur-lined Targe" "Furtive Wraps" "Fury Talisman" "Gallant Helm" "Galvanic Wand" "Gargantuan Life Flask" "Gargantuan Mana Flask" "Garment" "Gauze Wraps" "Gelid Staff" "Gemini Bow" "Gemini Crossbow" "Giant Life Flask" "Giant Mana Flask" "Giant Maul" "Gilded Vestments" "Gilt Leggings" "Glacial Fortress" "Gladiator Armour" "Gladiatorial Helm" "Glass Shank" "Gleaming Cuffs"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Glowering Crest Shield" "Gold Amulet" "Gold Circlet" "Gold Gloves" "Gold Ring" "Goldcast Cuffs" "Golden Blade" "Golden Bracers" "Golden Caligae" "Golden Charm" "Golden Flame" "Golden Greaves" "Golden Hoop" "Golden Mail" "Golden Mantle" "Golden Obi" "Golden Plate" "Golden Shield" "Golden Targe" "Golden Visage" "Golden Wreath" "Goldwork Sabatons" "Goldworked Tower Shield" "Goliath Greathelm" "Gothic Quarterstaff" "Gothic Sword"
+	BaseType == "Gloam Amulet" "Gloam Ring" "Glorious Plate" "Glowering Crest Shield" "Gold Amulet" "Gold Circlet" "Gold Gloves" "Gold Ring" "Goldcast Cuffs" "Golden Blade" "Golden Bracers" "Golden Caligae" "Golden Charm" "Golden Flame" "Golden Greaves" "Golden Hoop" "Golden Mail" "Golden Mantle" "Golden Obi" "Golden Plate" "Golden Shield" "Golden Targe" "Golden Visage" "Golden Wreath" "Goldwork Sabatons" "Goldworked Tower Shield" "Goliath Greathelm"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Graceful Quarterstaff" "Grand Bracers" "Grand Cuisses" "Grand Life Flask" "Grand Mana Flask" "Grand Manchettes" "Grand Regalia" "Grand Spear" "Grand Targe" "Grand Visage" "Grasping Mail" "Grasping Ring" "Greatbow" "Greater Life Flask" "Greater Mana Flask" "Greatmace" "Greatsword" "Grim Gloves" "Grinning Mask" "Grounding Charm" "Guarded Helm" "Guardian Bow" "Guardian Greathelm" "Guardian Quarterstaff" "Guardian Spear"
+	BaseType == "Gothic Quarterstaff" "Gothic Sword" "Graceful Quarterstaff" "Grand Bracers" "Grand Cuisses" "Grand Life Flask" "Grand Mana Flask" "Grand Manchettes" "Grand Regalia" "Grand Spear" "Grand Targe" "Grand Visage" "Grasping Mail" "Grasping Ring" "Greatbow" "Greater Life Flask" "Greater Mana Flask" "Greatmace" "Greatsword" "Grim Gloves" "Grinning Mask" "Grounding Charm" "Guarded Helm" "Guardian Bow" "Guardian Greathelm"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Gutspike Buckler" "Hallowed Crown" "Hallowed Focus" "Hallowed Sceptre" "Hardened Bracers" "Hardleather Coat" "Hardwood Spear" "Hardwood Targe" "Hatungo Garb" "Havoc Raiment" "Hawker's Jacket" "Heartcarver Mantle" "Heartwood Shortbow" "Heavy Belt" "Heavy Bow" "Heavy Crown" "Heavy Greathammer" "Heavy Plate" "Heavy Trap" "Hefty Quarterstaff" "Heirloom Cuffs" "Helix Spear" "Heraldric Tower Shield" "Hermit Garb" "Heroic Armour" "Hewn Mask"
+	BaseType == "Guardian Quarterstaff" "Guardian Spear" "Gutspike Buckler" "Hallowed Crown" "Hallowed Focus" "Hallowed Sceptre" "Hardened Bracers" "Hardleather Coat" "Hardwood Spear" "Hardwood Targe" "Hatungo Garb" "Havoc Raiment" "Hawker's Jacket" "Heartcarver Mantle" "Heartwood Shortbow" "Heavy Belt" "Heavy Bow" "Heavy Crown" "Heavy Greathammer" "Heavy Plate" "Heavy Trap" "Hefty Quarterstaff" "Heirloom Cuffs" "Helix Spear" "Heraldric Tower Shield"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Hexed Blade" "Hexer's Robe" "Holy Longsword" "Homeguard Greathelm" "Honed Dagger" "Hooded Mask" "Hook Trap" "Horned Crown" "Howling Talisman" "Hungering Longsword" "Hunter Hood" "Hunting Bracers" "Hunting Coat" "Hunting Shoes" "Hunting Spear" "Icicle Staff" "Imperial Greathelm" "Imperial Robe" "Imperial Sword" "Infernal Crossbow" "Inquisitor Crown" "Intricate Crest Shield" "Intricate Crossbow" "Intricate Gloves" "Invoking Belt"
+	BaseType == "Hermit Garb" "Heroic Armour" "Hewn Mask" "Hexed Blade" "Hexer's Robe" "Holy Longsword" "Homeguard Greathelm" "Honed Dagger" "Hooded Mask" "Hook Trap" "Horned Crown" "Howling Talisman" "Hungering Longsword" "Hunter Hood" "Hunting Bracers" "Hunting Coat" "Hunting Shoes" "Hunting Spear" "Icicle Staff" "Imperial Greathelm" "Imperial Robe" "Imperial Sword" "Infernal Crossbow" "Inquisitor Crown" "Intricate Crest Shield" "Intricate Crossbow"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Iron Buckler" "Iron Crown" "Iron Cuirass" "Iron Greaves" "Iron Ring" "Ironclad Vestments" "Ironhead Spear" "Ironmail Gauntlets" "Ironwood Greathammer" "Ironwood Shortbow" "Ironwood Targe" "Itinerant Jacket" "Jade Amulet" "Jade Club" "Jade Talisman" "Jade Tiara" "Jagged Spear" "Jaw Trap" "Jewelled Gloves" "Jingling Buckler" "Jingling Crest Shield" "Jingling Focus" "Juggernaut Plate" "Jungle Tiara" "Kalguuran Cuffs"
+	BaseType == "Intricate Gloves" "Invoking Belt" "Iron Buckler" "Iron Crown" "Iron Cuirass" "Iron Greaves" "Iron Ring" "Ironclad Vestments" "Ironhead Spear" "Ironmail Gauntlets" "Ironwood Greathammer" "Ironwood Shortbow" "Ironwood Targe" "Itinerant Jacket" "Jade Amulet" "Jade Club" "Jade Talisman" "Jade Tiara" "Jagged Spear" "Jaw Trap" "Jewelled Gloves" "Jingling Buckler" "Jingling Crest Shield" "Jingling Focus" "Juggernaut Plate" "Jungle Tiara"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Kalguuran Forgehammer" "Kalguuran Shortsword" "Kamasan Tiara" "Keth Raiment" "Khanda" "Kinetic Ring" "Knight Armour" "Knightly Mitts" "Kopis" "Lace Hood" "Laced Boots" "Laced Sandals" "Lamellar Mail" "Lament Amulet" "Laminate Buckler" "Lapis Amulet" "Lattice Sandals" "Lavish Crown" "Layered Gauntlets" "Layered Vest" "Lazuli Ring" "Lead Trap" "Leaden Greathammer" "Leather Buckler" "Leather Vest" "Leatherbound Hood" "Leatherplate Boots"
+	BaseType == "Kalguuran Cuffs" "Kalguuran Forgehammer" "Kalguuran Shortsword" "Kamasan Tiara" "Keth Raiment" "Khanda" "Kinetic Ring" "Knight Armour" "Knightly Mitts" "Kopis" "Lace Hood" "Laced Boots" "Laced Sandals" "Lamellar Mail" "Lament Amulet" "Laminate Buckler" "Lapis Amulet" "Lattice Sandals" "Lavish Crown" "Layered Gauntlets" "Layered Vest" "Lazuli Ring" "Lead Trap" "Leaden Greathammer" "Leather Buckler" "Leather Vest" "Leatherbound Hood"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Lesser Life Flask" "Lesser Mana Flask" "Lethal Trap" "Leyline Focus" "Linen Belt" "Linen Wraps" "Lionheart Greaves" "Lithe Blade" "Lizardscale Boots" "Lizardscale Coat" "Loaded Belt" "Long Belt" "Long Quarterstaff" "Lumbering Talisman" "Lumen Mace" "Lunar Amulet" "Lunar Quarterstaff" "Lupine Sceptre" "Luxurious Robe" "Luxurious Slippers" "Machete" "Magus Tiara" "Mail Belt" "Mail Breaker" "Mail Sabatons" "Mail Vestments" "Mailed Crown"
+	BaseType == "Leatherplate Boots" "Lesser Life Flask" "Lesser Mana Flask" "Lethal Trap" "Leyline Focus" "Linen Belt" "Linen Wraps" "Lionheart Greaves" "Lithe Blade" "Lizardscale Boots" "Lizardscale Coat" "Loaded Belt" "Long Belt" "Long Quarterstaff" "Lumbering Talisman" "Lumen Mace" "Lunar Amulet" "Lunar Quarterstaff" "Lupine Sceptre" "Luxurious Robe" "Luxurious Slippers" "Machete" "Magus Tiara" "Mail Belt" "Mail Breaker" "Mail Sabatons"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Maji Platemail" "Maji Talisman" "Makeshift Crossbow" "Mammoth Targe" "Mantled Mail" "Marabout Garb" "Maraketh Cuirass" "Marauding Mace" "Marching Mace" "Martyr Crown" "Masked Greathelm" "Massive Greathammer" "Massive Mitts" "Massive Spear" "Masterwork Trap" "Mechanised Trap" "Medallion Trap" "Medium Life Flask" "Medium Mana Flask" "Mercenary Greathelm" "Mercenary Targe" "Messer" "Metalworked Tower Shield" "Midnight Dirk"
+	BaseType == "Mail Vestments" "Mailed Crown" "Maji Platemail" "Maji Talisman" "Makeshift Crossbow" "Mammoth Targe" "Mantled Mail" "Marabout Garb" "Maraketh Cuirass" "Marauding Mace" "Marching Mace" "Martyr Crown" "Masked Greathelm" "Massive Greathammer" "Massive Mitts" "Massive Spear" "Masterwork Trap" "Mechanised Trap" "Medallion Trap" "Medium Life Flask" "Medium Mana Flask" "Mercenary Greathelm" "Mercenary Targe" "Messer"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Militant Bow" "Mnemonic Ring" "Molten Hammer" "Molten Shortsword" "Monastic Garb" "Montante" "Monument Greaves" "Moon Dagger" "Morning Star" "Mortuary Sword" "Mosaic Targe" "Moulded Mitts" "Mystic Raiment" "Narrow Hood" "Nettle Talisman" "Noble Circlet" "Noble Greathelm" "Noble Sabatons" "Noble Tower Shield" "Oak Buckler" "Oak Greathammer" "Oak Mask" "Obliterator Bow" "Obsidian Dagger" "Occultist Mantle" "Ochre Sceptre"
+	BaseType == "Metalworked Tower Shield" "Midnight Dirk" "Militant Bow" "Mnemonic Ring" "Molten Hammer" "Molten Shortsword" "Monastic Garb" "Montante" "Monument Greaves" "Moon Dagger" "Morning Star" "Mortuary Sword" "Mosaic Targe" "Moulded Mitts" "Mystic Raiment" "Narrow Hood" "Nettle Talisman" "Noble Circlet" "Noble Greathelm" "Noble Sabatons" "Noble Tower Shield" "Oak Buckler" "Oak Greathammer" "Oak Mask" "Obliterator Bow" "Obsidian Dagger"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Offering Wand" "Oiled Jacket" "Omen Crest Shield" "Omen Sceptre" "Ominous Gloves" "Oneiric Ring" "Opulent Gloves" "Oracular Focus" "Orichalcum Spear" "Ornate Belt" "Ornate Buckler" "Ornate Cuffs" "Ornate Gauntlets" "Ornate Greaves" "Ornate Knife" "Ornate Longsword" "Ornate Mitts" "Ornate Plate" "Ornate Ringmail" "Overclad Armour" "Padded Leggings" "Painted Buckler" "Painted Crest Shield" "Painted Crossbow" "Painted Tower Shield"
+	BaseType == "Occultist Mantle" "Ochre Sceptre" "Offering Wand" "Oiled Jacket" "Omen Crest Shield" "Omen Sceptre" "Ominous Gloves" "Oneiric Ring" "Opulent Gloves" "Oracular Focus" "Orichalcum Spear" "Ornate Belt" "Ornate Buckler" "Ornate Cuffs" "Ornate Gauntlets" "Ornate Greaves" "Ornate Knife" "Ornate Longsword" "Ornate Mitts" "Ornate Plate" "Ornate Ringmail" "Overclad Armour" "Padded Leggings" "Painted Buckler" "Painted Crest Shield"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Paragon Greathelm" "Paralysing Staff" "Pariah Mask" "Parrying Dagger" "Patchwork Vest" "Pathfinder Coat" "Pauascale Gloves" "Pearl Buckler" "Pearl Ring" "Pearlescent Amulet" "Pelage Targe" "Pelt Leggings" "Pelt Mantle" "Penetrating Quiver" "Penumbra Amulet" "Penumbra Ring" "Perching Staff" "Permafrost Staff" "Phalanx Tower Shield" "Phantom Kris" "Piercing Crossbow" "Pilgrim Vestments" "Pious Leggings" "Pious Quarterstaff" "Plate Belt"
+	BaseType == "Painted Crossbow" "Painted Tower Shield" "Paragon Greathelm" "Paralysing Staff" "Pariah Mask" "Parrying Dagger" "Patchwork Vest" "Pathfinder Coat" "Pauascale Gloves" "Pearl Buckler" "Pearl Ring" "Pearlescent Amulet" "Pelage Targe" "Pelt Leggings" "Pelt Mantle" "Penetrating Quiver" "Penumbra Amulet" "Penumbra Ring" "Perching Staff" "Permafrost Staff" "Phalanx Tower Shield" "Phantom Kris" "Piercing Crossbow" "Pilgrim Vestments"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Plate Gauntlets" "Plate Piercer" "Plated Buckler" "Plated Greaves" "Plated Mace" "Plated Mitts" "Plated Vestments" "Plumed Cap" "Plumed Focus" "Pointed Maul" "Polished Bracers" "Polished Targe" "Portent Amulet" "Precise Greathammer" "Primal Markings" "Primal Talisman" "Primed Quiver" "Primordial Blade" "Primordial Wand" "Prismatic Ring" "Pronged Spear" "Protector Bow" "Pyrophyte Staff" "Quartered Crest Shield" "Quickslip Shoes"
+	BaseType == "Pious Leggings" "Pious Quarterstaff" "Plate Belt" "Plate Gauntlets" "Plate Piercer" "Plated Buckler" "Plated Greaves" "Plated Mace" "Plated Mitts" "Plated Vestments" "Plumed Cap" "Plumed Focus" "Pointed Maul" "Polished Bracers" "Polished Targe" "Portent Amulet" "Precise Greathammer" "Primal Markings" "Primal Talisman" "Primed Quiver" "Primordial Blade" "Primordial Wand" "Prismatic Ring" "Pronged Spear" "Protector Bow"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Quilted Vest" "Rabid Talisman" "Radiant Focus" "Raider Plate" "Rambler Jacket" "Rampart Tower Shield" "Rattling Sceptre" "Ravenous Staff" "Rawhide Belt" "Rawhide Boots" "Razor Quarterstaff" "Reaching Quarterstaff" "Reaping Staff" "Reckoner Jacket" "Recurve Bow" "Reefsteel Greaves" "Refined Bracers" "Refined Breach Ring" "Refined Trap" "Reflecting Staff" "Regalia Longsword" "Rending Staff" "Revered Vestments" "Rhoahide Coat"
+	BaseType == "Pyrophyte Staff" "Quartered Crest Shield" "Quickslip Shoes" "Quilted Vest" "Rabid Talisman" "Radiant Focus" "Raider Plate" "Rambler Jacket" "Rampart Tower Shield" "Rattling Sceptre" "Ravenous Staff" "Rawhide Belt" "Rawhide Boots" "Razor Quarterstaff" "Reaching Quarterstaff" "Reaping Staff" "Reckoner Jacket" "Recurve Bow" "Reefsteel Greaves" "Refined Bracers" "Refined Breach Ring" "Refined Trap" "Reflecting Staff" "Regalia Longsword"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Rider Bow" "Ridged Buckler" "Riding Coat" "Righteous Cuffs" "Ring" "Ring Mail" "Ringed Buckler" "Ringmail Gauntlets" "Rippled Longsword" "Ritual Dagger" "Ritual Sword" "River Raiment" "Riveted Mitts" "Roaring Staff" "Roaring Talisman" "Robust Crossbow" "Rogue Armour" "Rope Cuffs" "Rotted Hood" "Rotwood Oar" "Rough Greaves" "Royal Tower Shield" "Ruby Charm" "Ruby Ring" "Rugged Cuirass" "Ruination Maul" "Runed Focus"
+	BaseType == "Rending Staff" "Revered Vestments" "Rhoahide Coat" "Rider Bow" "Ridged Buckler" "Riding Coat" "Righteous Cuffs" "Ring" "Ring Mail" "Ringed Buckler" "Ringmail Gauntlets" "Rippled Longsword" "Ritual Dagger" "Ritual Sword" "River Raiment" "Riveted Mitts" "Roaring Staff" "Roaring Talisman" "Robust Crossbow" "Rogue Armour" "Rope Cuffs" "Rotted Hood" "Rotwood Oar" "Rough Greaves" "Royal Tower Shield" "Ruby Charm" "Ruby Ring"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Runefather's Grasping Mail" "Runic Fork" "Runic Shortsword" "Runner Vest" "Rusted Cuirass" "Rusted Greathelm" "Sabre" "Sacral Quiver" "Sacramental Robe" "Sacred Focus" "Sacred Maul" "Sacrificial Mantle" "Sacrificial Regalia" "Saintly Crown" "Sanctified Staff" "Sanctuary Sword" "Sandsworn Cuirass" "Sandsworn Sandals" "Sandsworn Tiara" "Sapphire Charm" "Sapphire Ring" "Saw Blade" "Scale Mail" "Scalper's Jacket" "Scarlet Pendant"
+	BaseType == "Rugged Cuirass" "Ruination Maul" "Runed Focus" "Runefather's Grasping Mail" "Runic Fork" "Runic Shortsword" "Runner Vest" "Rusted Cuirass" "Rusted Greathelm" "Sabre" "Sacral Quiver" "Sacramental Robe" "Sacred Focus" "Sacred Maul" "Sacrificial Mantle" "Sacrificial Regalia" "Saintly Crown" "Sanctified Staff" "Sanctuary Sword" "Sandsworn Cuirass" "Sandsworn Sandals" "Sandsworn Tiara" "Sapphire Charm" "Sapphire Ring" "Saw Blade"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Scholar's Raiment" "Scimitar" "Scoundrel Armour" "Scoundrel Jacket" "Scout's Vest" "Seaglass Spear" "Searing Wand" "Seastorm Mantle" "Sectarian Crest Shield" "Sectioned Bracers" "Secured Leggings" "Secured Wraps" "Seer Crest Shield" "Sekhema Sandals" "Sekheman Crest Shield" "Sentinel Greathelm" "Serpentscale Boots" "Serpentscale Coat" "Serrated Quiver" "Shabby Hood" "Shaded Mask" "Shaman Mantle" "Shamanistic Leggings" "Shielded Helm"
+	BaseType == "Scale Mail" "Scalper's Jacket" "Scarlet Pendant" "Scholar's Raiment" "Scimitar" "Scoundrel Armour" "Scoundrel Jacket" "Scout's Vest" "Seaglass Spear" "Searing Wand" "Seastorm Mantle" "Sectarian Crest Shield" "Sectioned Bracers" "Secured Leggings" "Secured Wraps" "Seer Crest Shield" "Sekhema Sandals" "Sekheman Crest Shield" "Sentinel Greathelm" "Serpentscale Boots" "Serpentscale Coat" "Serrated Quiver" "Shabby Hood" "Shaded Mask"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Shortbow" "Shortsword" "Shrine Sceptre" "Shrouded Mail" "Shrouded Vest" "Sickle Sword" "Siege Crossbow" "Sigil Crest Shield" "Signet Cuffs" "Silk Robe" "Silk Slippers" "Silver Charm" "Silverbuckled Shoes" "Simple Dagger" "Sinew Belt" "Sinister Quarterstaff" "Siphoning Wand" "Sirenscale Gloves" "Skinning Knife" "Skulking Mask" "Skullcrusher Quarterstaff" "Skycrown Tiara" "Slaughter Blade" "Sleek Boots" "Sleek Jacket"
+	BaseType == "Shaman Mantle" "Shamanistic Leggings" "Shielded Helm" "Shortbow" "Shortsword" "Shrine Sceptre" "Shrouded Mail" "Shrouded Vest" "Sickle Sword" "Siege Crossbow" "Sigil Crest Shield" "Signet Cuffs" "Silk Robe" "Silk Slippers" "Silver Charm" "Silverbuckled Shoes" "Simple Dagger" "Sinew Belt" "Sinister Quarterstaff" "Siphoning Wand" "Sirenscale Gloves" "Skinning Knife" "Skulking Mask" "Skullcrusher Quarterstaff" "Skycrown Tiara"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Slicing Quarterstaff" "Slim Mace" "Slipstrike Vest" "Smithing Hammer" "Smooth Quarterstaff" "Smuggler Coat" "Snakewood Greathammer" "Snakewood Shortbow" "Snare Trap" "Soaring Mask" "Soaring Spear" "Soaring Targe" "Solar Amulet" "Soldier Cuirass" "Soldier Greathelm" "Soldier Helm" "Soldiering Sabatons" "Solemn Maul" "Solid Mask" "Sombre Gloves" "Sorcerous Tiara" "Spectral Kris" "Spike Trap" "Spiked Bracers" "Spiked Buckler"
+	BaseType == "Slaughter Blade" "Sleek Boots" "Sleek Jacket" "Slicing Quarterstaff" "Slim Mace" "Slipstrike Vest" "Smithing Hammer" "Smooth Quarterstaff" "Smuggler Coat" "Snakewood Greathammer" "Snakewood Shortbow" "Snare Trap" "Soaring Mask" "Soaring Spear" "Soaring Targe" "Solar Amulet" "Soldier Cuirass" "Soldier Greathelm" "Soldier Helm" "Soldiering Sabatons" "Solemn Maul" "Solid Mask" "Sombre Gloves" "Sorcerous Tiara" "Spectral Kris"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Spiked Club" "Spiked Spear" "Spikeward Buckler" "Spined Bracers" "Spiny Talisman" "Spiral Wraps" "Spired Greathelm" "Spiritbone Crown" "Splintered Tower Shield" "Stacked Sabatons" "Staghorn Focus" "Stalking Belt" "Stalking Bracers" "Stalking Spear" "Staunching Charm" "Steel Plate" "Steelhead Spear" "Steelmail Gauntlets" "Steelpoint Quarterstaff" "Steelpoint Shoes" "Stellar Amulet" "Stitched Gloves" "Stocky Mitts" "Stoic Crest Shield"
+	BaseType == "Spike Trap" "Spiked Bracers" "Spiked Buckler" "Spiked Club" "Spiked Spear" "Spikeward Buckler" "Spined Bracers" "Spiny Talisman" "Spiral Wraps" "Spired Greathelm" "Spiritbone Crown" "Splintered Tower Shield" "Stacked Sabatons" "Staghorn Focus" "Stalking Belt" "Stalking Bracers" "Stalking Spear" "Staunching Charm" "Steel Plate" "Steelhead Spear" "Steelmail Gauntlets" "Steelpoint Quarterstaff" "Steelpoint Shoes" "Stellar Amulet"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Stoic Sceptre" "Stone Charm" "Stone Cuirass" "Stone Greaves" "Stone Targe" "Stone Tower Shield" "Storm Dagger" "Stout Crossbow" "Stratified Targe" "Straw Sandals" "Strider Vest" "Strife Pick" "Striking Quarterstaff" "Striking Spear" "Structured Hammer" "Studded Boots" "Studded Greatclub" "Studded Sandals" "Studded Targe" "Studded Vest" "Sturdy Crossbow" "Suede Bracers" "Swathed Cap" "Swift Bracers" "Swift Spear" "Swiftstalker Coat"
+	BaseType == "Stitched Gloves" "Stocky Mitts" "Stoic Crest Shield" "Stoic Sceptre" "Stone Charm" "Stone Cuirass" "Stone Greaves" "Stone Targe" "Stone Tower Shield" "Storm Dagger" "Stout Crossbow" "Stratified Targe" "Straw Sandals" "Strider Vest" "Strife Pick" "Striking Quarterstaff" "Striking Spear" "Structured Hammer" "Studded Boots" "Studded Greatclub" "Studded Sandals" "Studded Targe" "Studded Vest" "Sturdy Crossbow" "Suede Bracers"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Tasalian Focus" "Tasalian Greaves" "Tattered Robe" "Taut Crossbow" "Tawhoan Greatclub" "Tawhoan Tower Shield" "Tempered Mitts" "Templar Vestments" "Temple Maul" "Temple Spear" "Temporal Blade" "Tenebrous Amulet" "Tenebrous Crown" "Tenebrous Ring" "Tense Crossbow" "Tethering Bands" "Thane Mail" "Thawing Charm" "Threaded Shoes" "Thunder Talisman" "Tideseer Mantle" "Titan Mitts" "Tonal Focus" "Topaz Charm" "Topaz Ring" "Torment Club"
+	BaseType == "Swathed Cap" "Swift Bracers" "Swift Spear" "Swiftstalker Coat" "Tasalian Focus" "Tasalian Greaves" "Tattered Robe" "Taut Crossbow" "Tawhoan Greatclub" "Tawhoan Tower Shield" "Tempered Mitts" "Templar Vestments" "Temple Maul" "Temple Spear" "Temporal Blade" "Tenebrous Amulet" "Tenebrous Crown" "Tenebrous Ring" "Tense Crossbow" "Tethering Bands" "Thane Mail" "Thawing Charm" "Threaded Shoes" "Thunder Talisman" "Tideseer Mantle"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Torn Gloves" "Torture Wand" "Totemic Greatclub" "Totemic Greaves" "Tournament Mail" "Toxic Quiver" "Trailblazer Armour" "Transcendent Life Flask" "Transcendent Mana Flask" "Trapper Hood" "Trarthan Cannon" "Treasured Blade" "Treerunner Shoes" "Tribal Bow" "Tribal Mask" "Trimmed Greaves" "Twig Circlet" "Twig Focus" "Twilight Longsword" "Twilight Tiara" "Twin Bow" "Twin Crossbow" "Twisted Amulet" "Twisted Wand" "Two-Point Quiver"
+	BaseType == "Titan Mitts" "Tonal Focus" "Topaz Charm" "Topaz Ring" "Torment Club" "Torn Gloves" "Torture Wand" "Totemic Greatclub" "Totemic Greaves" "Tournament Mail" "Toxic Quiver" "Trailblazer Armour" "Transcendent Life Flask" "Transcendent Mana Flask" "Trapper Hood" "Trarthan Cannon" "Treasured Blade" "Treerunner Shoes" "Tribal Bow" "Tribal Mask" "Trimmed Greaves" "Twig Circlet" "Twig Focus" "Twilight Longsword" "Twilight Tiara" "Twin Bow"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Two-Stone Ring" "Tyrant Blade" "Ultimate Life Flask" "Ultimate Mana Flask" "Umbral Garb" "Unset Ring" "Urn Trap" "Utility Belt" "Utility Wraps" "Utzaal Cuirass" "Vaal Crest Shield" "Vaal Cuirass" "Vaal Gloves" "Vaal Greaves" "Vaal Mitts" "Vaal Tower Shield" "Vaal Wraps" "Vagabond Armour" "Vampiric Longsword" "Vampiric Sword" "Varnished Crossbow" "Veiled Mask" "Velour Shoes" "Velvet Cap" "Venerable Defender" "Venerated Mantle"
+	BaseType == "Twin Crossbow" "Twisted Amulet" "Twisted Wand" "Two-Point Quiver" "Two-Stone Ring" "Tyrant Blade" "Ultimate Life Flask" "Ultimate Mana Flask" "Umbral Garb" "Unset Ring" "Urn Trap" "Utility Belt" "Utility Wraps" "Utzaal Cuirass" "Vaal Crest Shield" "Vaal Cuirass" "Vaal Gloves" "Vaal Greaves" "Vaal Mitts" "Vaal Tower Shield" "Vaal Wraps" "Vagabond Armour" "Vampiric Longsword" "Vampiric Sword" "Varnished Crossbow" "Veiled Mask"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Veridical Chain" "Vermeil Circlet" "Veteran Sabatons" "Vicious Talisman" "Vile Robe" "Viper Cap" "Visceral Quiver" "Visored Helm" "Vitalic Ring" "Volant Quiver" "Volatile Wand" "Voltaic Staff" "Voltaic Trap" "Voltfang Talisman" "Voodoo Focus" "Votive Raiment" "Wanderer Armour" "Wanderer Shoes" "War Spear" "War Wraps" "Warbow" "Warded Helm" "Warden Bow" "Warding Quarterstaff" "Warlock Leggings" "Warlord Cuirass" "Warmonger Bow"
+	BaseType == "Velour Shoes" "Velvet Cap" "Venerable Defender" "Venerated Mantle" "Veridical Chain" "Vermeil Circlet" "Veteran Sabatons" "Vicious Talisman" "Vile Robe" "Viper Cap" "Visceral Quiver" "Visored Helm" "Vitalic Ring" "Volant Quiver" "Volatile Wand" "Voltaic Staff" "Voltaic Trap" "Voltfang Talisman" "Voodoo Focus" "Votive Raiment" "Wanderer Armour" "Wanderer Shoes" "War Spear" "War Wraps" "Warbow" "Warded Helm" "Warden Bow"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Warmonger Greathelm" "Warpick" "Warrior Greathelm" "Waxed Jacket" "Waxing Quarterstaff" "Wayfarer Jacket" "Wayfarer Shoes" "Wayward Crest Shield" "Weaver Leggings" "Whorl Focus" "Wicker Tiara" "Wide Belt" "Wildwood Talisman" "Wingbeat Talisman" "Winged Dagger" "Winged Spear" "Withered Wand" "Wolfskin Mantle" "Wooden Buckler" "Wooden Club" "Wool Cap" "Woven Cap" "Woven Focus" "Wrapped Cap" "Wrapped Greathelm" "Wrapped Quarterstaff"
+	BaseType == "Warding Quarterstaff" "Warlock Leggings" "Warlord Cuirass" "Warmonger Bow" "Warmonger Greathelm" "Warpick" "Warrior Greathelm" "Waxed Jacket" "Waxing Quarterstaff" "Wayfarer Jacket" "Wayfarer Shoes" "Wayward Crest Shield" "Weaver Leggings" "Whorl Focus" "Wicker Tiara" "Wide Belt" "Wildwood Talisman" "Wingbeat Talisman" "Winged Dagger" "Winged Spear" "Withered Wand" "Wolfskin Mantle" "Wooden Buckler" "Wooden Club" "Wool Cap"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
 
 Hide # gear.ordinary
-	BaseType == "Wrapped Sandals" "Wrath Sceptre" "Wreath Focus" "Wyrmscale Coat" "Zealot Bow" "Zealot Crown" "Zealot Gauntlets" "Zealot Greathammer" "Zenith Vestments"
+	BaseType == "Woven Cap" "Woven Focus" "Wrapped Cap" "Wrapped Greathelm" "Wrapped Quarterstaff" "Wrapped Sandals" "Wrath Sceptre" "Wreath Focus" "Wyrmscale Coat" "Zealot Bow" "Zealot Crown" "Zealot Gauntlets" "Zealot Greathammer" "Zenith Vestments"
 	Rarity Normal Magic Rare
 	AreaLevel >= 65
 	DisableDropSound
