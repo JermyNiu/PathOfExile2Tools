@@ -1,0 +1,764 @@
+{
+ "ascendancy": "Mercenary1",
+ "description": "国际服 PC · 1.0.1 Hotfix 5 · 99 级研究样机。\n长走廊或跟不上主角时换这档。取消铺电，换行走速度。无需闪现或插旗。\n武器组一。按头盔手装诅咒光环及两诅咒，权杖接怨毒。不要以为负电能防电持续伤害。此档是唯一辅助。\n指引只提供路线与备注。未验六人 200 亢奋或巅峰王。",
+ "inventory_slots": [
+  {
+   "additional_text": "核对伊克斯的专注与 13 米在场范围。双诅咒范围更小。\n<rgb(175, 96, 37)>{<b>{Fixation of Yix\nStellar Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Spiral into Mania}\n<rgb(136, 136, 255)>{+6 to all Attributes}\n<rgb(136, 136, 255)>{+100 to maximum Life}\n<rgb(136, 136, 255)>{Allies in your Presence have 50% increased Critical Hit Chance}\n<rgb(136, 136, 255)>{Allies in your Presence have 46% increased Critical Damage Bonus}\n<rgb(136, 136, 255)>{Allies in your Presence have 19% increased Attack Speed}\n<rgb(136, 136, 255)>{Allies in your Presence have 24% increased Cast Speed}\n<rgb(136, 136, 255)>{50% reduced Presence Area of Effect}",
+   "inventory_id": "Amulet1",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "<rgb(175, 96, 37)>{<b>{Ingenuity\nUtility Belt}}\n\n<rgb(136, 136, 255)>{Has 1 Charm Slot}\n<rgb(136, 136, 255)>{20% of Flask Recovery applied Instantly}\n<rgb(136, 136, 255)>{6% increased Charm Charges used}\n<rgb(136, 136, 255)>{30% increased bonuses gained from left Equipped Ring}\n<rgb(136, 136, 255)>{29% increased bonuses gained from right Equipped Ring}",
+   "inventory_id": "Belt1",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "面板电抗负 200%，另三抗不低于 75%。务必躲电持续伤害。\n增强  ·  塔卡提的灵核 / 塔卡提的灵核 / 埃曼纳姆的凝视\n<rgb(175, 96, 37)>{<b>{Doryani's Prototype\nRunemastered Scale Mail}}\n\n<rgb(184, 218, 241)>{+26% to Chaos Resistance}\n<rgb(184, 218, 241)>{+2 to Armour per 1 Spirit}\n<rgb(136, 136, 255)>{85% increased Armour and Evasion}\n<rgb(136, 136, 255)>{+64 to maximum Life}\n<rgb(136, 136, 255)>{-36% to Lightning Resistance}\n<rgb(136, 136, 255)>{+100% of Armour also applies to Lightning Damage}\n<rgb(136, 136, 255)>{Enemies in your Presence have Lightning Resistance equal to yours}\n<rgb(136, 136, 255)>{Lightning Resistance does not affect Lightning damage taken}",
+   "inventory_id": "BodyArmour1",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "快鞋不铺地。尽量贴着主角走。\n增强  ·  狩猎符文 / 法瑞尔的追逐符文\n<rgb(255, 255, 119)>{<b>{Miracle Tread\nFortress Sabatons}}\n\n<rgb(184, 218, 241)>{5% increased Movement Speed}\n<rgb(184, 218, 241)>{8% increased Movement Speed while Sprinting}\n<rgb(162, 145, 96)>{Gain Deflection Rating equal to 23% of Evasion Rating}\n<rgb(136, 136, 255)>{35% increased Movement Speed}\n<rgb(136, 136, 255)>{+75 to Armour}\n<rgb(136, 136, 255)>{+74 to Evasion Rating}\n<rgb(136, 136, 255)>{+157 to maximum Life}\n<rgb(136, 136, 255)>{+42% to Fire Resistance}\n<rgb(136, 136, 255)>{+42% to Cold Resistance}",
+   "inventory_id": "Boots1",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "<rgb(136, 136, 255)>{<b>{Seething Ultimate Life Flask of the Ample}}\n\n<rgb(136, 136, 255)>{50% reduced Amount Recovered}\n<rgb(136, 136, 255)>{Instant Recovery}\n<rgb(136, 136, 255)>{69% increased maximum Charges}",
+   "inventory_id": "Flask1",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "<rgb(136, 136, 255)>{<b>{Bubbling Ultimate Mana Flask of the Perpetual}}\n\n<rgb(136, 136, 255)>{30% of Recovery applied Instantly}\n<rgb(136, 136, 255)>{62% increased Charges gained}",
+   "inventory_id": "Flask1",
+   "slot_x": 1
+  },
+  {
+   "additional_text": "<rgb(175, 96, 37)>{<b>{For Utopia\nStone Charm}}\n\n<rgb(136, 136, 255)>{Used when you become Stunned}\n<rgb(136, 136, 255)>{Defend with 200% of Armour during effect}",
+   "inventory_id": "Flask1",
+   "slot_x": 2
+  },
+  {
+   "additional_text": "<rgb(175, 96, 37)>{<b>{The Black Cat\nGrounding Charm}}\n\n<rgb(136, 136, 255)>{Used when you become Shocked}\n<rgb(136, 136, 255)>{20% increased Duration}\n<rgb(136, 136, 255)>{Lightning Damage of Enemies Hitting you is Unlucky during effect}",
+   "inventory_id": "Flask1",
+   "slot_x": 3
+  },
+  {
+   "additional_text": "增强  ·  塔卡提的灵核\n<rgb(255, 255, 119)>{<b>{Pandemonium Touch\nAncient Cuffs}}\n\n<rgb(184, 218, 241)>{+13% to Chaos Resistance}\n<rgb(162, 145, 96)>{99% increased Armour and Energy Shield}\n<rgb(136, 136, 255)>{26% increased Armour and Energy Shield}\n<rgb(136, 136, 255)>{+108 to maximum Life}\n<rgb(136, 136, 255)>{+21 to maximum Life}\n<rgb(136, 136, 255)>{+2 to Level of all Melee Skills}\n<rgb(136, 136, 255)>{+33% to Fire Resistance}\n<rgb(136, 136, 255)>{+17% to Fire and Chaos Resistances}",
+   "inventory_id": "Gloves1",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "手放诅咒光环，内含 19 级衰弱和 19 级时空锁链。不要把头盔自带的狼人当作普通狼群。\n手动放置 诅咒光环，内放 衰弱 19 级、时空锁链 19 级、仪祭诅咒、强效诅咒、范围扩大 II\n增强  ·  塔卡提的灵核 / 苍髯皓首之遗产\n<rgb(175, 96, 37)>{<b>{Alpha's Howl\nPlumed Cap}}\n\n<rgb(184, 218, 241)>{+13% to Chaos Resistance}\n<rgb(184, 218, 241)>{+50 to all Attributes}\n<rgb(136, 136, 255)>{Grants Skill: Level 18 Werewolf Pack}\n<rgb(136, 136, 255)>{83% increased Evasion Rating}\n<rgb(136, 136, 255)>{+60 to Spirit}\n<rgb(136, 136, 255)>{+73% to Cold Resistance}\n<rgb(136, 136, 255)>{Presence Radius is doubled}\n<rgb(136, 136, 255)>{Packleader}",
+   "inventory_id": "Helm1",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "斯瓦林。格挡时仍会穿透一部分。关闭格挡施放。\n增强  ·  公牛雕像\n<rgb(175, 96, 37)>{<b>{Svalinn\nRunemastered Crucible Tower Shield}}\n\n<rgb(184, 218, 241)>{11% increased Block chance}\n<rgb(184, 218, 241)>{15% increased Block chance}\n<rgb(136, 136, 255)>{19% of Damage is taken from Mana before Life}\n<rgb(136, 136, 255)>{Grants Skill: Raise Shield}\n<rgb(136, 136, 255)>{Grants Skill: Level 18 Cast on Block}\n<rgb(136, 136, 255)>{+67 to maximum Runic Ward}\n<rgb(136, 136, 255)>{245% increased Armour}\n<rgb(136, 136, 255)>{Chance to Block Damage is Lucky}\n<rgb(136, 136, 255)>{You take 8% of damage from Blocked Hits}",
+   "inventory_id": "Offhand1",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "<rgb(175, 96, 37)>{<b>{Ventor's Gamble\nGold Ring}}\n\n<rgb(136, 136, 255)>{6% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+30 to maximum Life}\n<rgb(136, 136, 255)>{9% reduced Rarity of Items found}\n<rgb(136, 136, 255)>{+39% to Fire Resistance}\n<rgb(136, 136, 255)>{+32% to Cold Resistance}\n<rgb(136, 136, 255)>{-46% to Lightning Resistance}",
+   "inventory_id": "Ring1",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "<rgb(175, 96, 37)>{<b>{Ventor's Gamble\nGold Ring}}\n\n<rgb(136, 136, 255)>{11% increased Rarity of Items found}\n<rgb(136, 136, 255)>{+71 to maximum Life}\n<rgb(136, 136, 255)>{+19 to Spirit}\n<rgb(136, 136, 255)>{12% reduced Rarity of Items found}\n<rgb(136, 136, 255)>{+10% to Fire Resistance}\n<rgb(136, 136, 255)>{+28% to Cold Resistance}\n<rgb(136, 136, 255)>{-48% to Lightning Resistance}",
+   "inventory_id": "Ring2",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "怨毒为 17 级权杖授予。要近身叠层，不给开场满暴击。\n装备授予 怨毒，手动连 持续时间延长 II\n增强  ·  狂猿雕像\n<rgb(255, 255, 119)>{<b>{Empyrean Star\nOmen Sceptre}}\n\n<rgb(184, 218, 241)>{Allies in your Presence deal 40% increased Damage}\n<rgb(136, 136, 255)>{Grants Skill: Level 17 Malice}\n<rgb(162, 145, 96)>{Allies in your Presence deal 28 to 42 added Attack Fire Damage}\n<rgb(162, 145, 96)>{+30 to Intelligence}\n<rgb(136, 136, 255)>{Allies in your Presence deal 104% increased Damage}\n<rgb(136, 136, 255)>{Allies in your Presence have 19% increased Cast Speed}\n<rgb(136, 136, 255)>{+4 to Level of all Minion Skills}\n<rgb(136, 136, 255)>{Minions have 40% increased maximum Life}",
+   "inventory_id": "Weapon1",
+   "slot_x": 0
+  }
+ ],
+ "name": "TAC31-F · 战术家 · 快鞋护主",
+ "passives": [
+  {
+   "id": "AscendancyMercenary1Notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMercenary1Notable3",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMercenary1Notable6",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMercenary1Notable7",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMercenary1Small1",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMercenary1Small2",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMercenary1Small6",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMercenary1Small7_",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyMercenary1Start",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "手动选择 Kaom's Lesson  ·  30% increased Armour, Evasion and Energy Shield",
+   "id": "QuestFlagRewardPassiveAct4Totem",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveCroneDropUsed",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "手动选择 Goddess of Justice  ·  30% increased Mana Recovery from Flasks",
+   "id": "QuestFlagRewardPassiveJusticeScaleActive",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "手动选择 Kabala Clan Relic  ·  +1 Charm Slot / 30% increased Charm Charges gained",
+   "id": "QuestFlagRewardPassiveMedallion",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "手动选择 Venom Draught of Clarity  ·  25% increased Mana Regeneration Rate",
+   "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "手动选择 Dexterity Tattoo of Tawhoa  ·  +5 to Dexterity",
+   "id": "QuestFlagRewardPassiveTattoo1_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "手动选择 Cold Tattoo of Tasalio  ·  +5% to Cold Resistance",
+   "id": "QuestFlagRewardPassiveTattoo2",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "手动选择 Fire Tattoo of Ngamahu  ·  +5% to Fire Resistance",
+   "id": "QuestFlagRewardPassiveTattoo3",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_of_effect4",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour14",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour35",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour42",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour43",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour44",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour45_",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour46",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour47",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour48",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour49",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour5",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion2",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion26",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion28",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion46",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion48",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion50",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion52",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion53",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion55",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes13",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "attributes14",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes17_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes18",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "attributes31",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes44",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "attributes49",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "attributes52",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "attributes53",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes59_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes6",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes64",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "attributes65",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes72",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes79",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes83",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes85",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras1",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras13",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras14",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras15_",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras17",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras18",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras19",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras20",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras21",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras23",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras26",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras27",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras29",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras3",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras4",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras6",
+   "weapon_set": 0
+  },
+  {
+   "id": "auras8",
+   "weapon_set": 0
+  },
+  {
+   "id": "banners11",
+   "weapon_set": 0
+  },
+  {
+   "id": "banners14",
+   "weapon_set": 0
+  },
+  {
+   "id": "banners3",
+   "weapon_set": 0
+  },
+  {
+   "id": "block15",
+   "weapon_set": 0
+  },
+  {
+   "id": "block7_",
+   "weapon_set": 0
+  },
+  {
+   "id": "damage_from_mana10",
+   "weapon_set": 0
+  },
+  {
+   "id": "duelist597",
+   "weapon_set": 0
+  },
+  {
+   "id": "duelist_mercenary_notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield_and_armour21",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield_and_armour24",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield_and_armour38",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield_and_armour39",
+   "weapon_set": 0
+  },
+  {
+   "id": "energy_shield_and_armour40",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "intelligence2",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "intelligence34",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "intelligence45",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(134, 189, 163)>{敏捷 · Dexterity}",
+   "id": "intelligence49",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "intelligence51",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "intelligence52",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "intelligence53_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "intelligence54",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "intelligence58",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "intelligence75_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "intelligence76",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "宝钻  ·  20785\n<rgb(255, 255, 119)>{<b>{Eagle Heart\nRuby}}\n\n<rgb(136, 136, 255)>{14% increased Critical Damage Bonus}\n<rgb(136, 136, 255)>{6% increased Block chance}\n<rgb(136, 136, 255)>{Banner Skills have 9% increased Area of Effect}\n<rgb(136, 136, 255)>{20% increased Glory generation for Banner Skills}",
+   "id": "jewel_slot1984",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "宝钻  ·  344\n<rgb(255, 255, 119)>{<b>{Carrion Scar\nRuby}}\n\n<rgb(136, 136, 255)>{16% increased Critical Damage Bonus}\n<rgb(136, 136, 255)>{18% increased Presence Area of Effect}\n<rgb(136, 136, 255)>{Banner Skills have 11% increased Area of Effect}\n<rgb(136, 136, 255)>{19% increased Glory generation for Banner Skills}",
+   "id": "jewel_slot2012",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_recoup21",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_recoup5",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_regeneration10",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_regeneration11",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_regeneration15_",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_regeneration33",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_regeneration34",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_regeneration35",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_regeneration4_",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration35",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration36_",
+   "weapon_set": 0
+  },
+  {
+   "id": "mana_regeneration37",
+   "weapon_set": 0
+  },
+  {
+   "id": "marauder_brute_notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "marauder_brute_notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "passive_keystone_whispers_of_doom",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "strength10",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "strength11",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "strength13",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(134, 189, 163)>{敏捷 · Dexterity}",
+   "id": "strength16",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "strength17",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(134, 189, 163)>{敏捷 · Dexterity}",
+   "id": "strength2",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "strength24_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "strength27",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength31",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength32",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength33_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength34",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength40_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength50",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength70",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "strength71",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength75",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength76",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength78_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength79",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "strength8",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength80",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength85",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength86",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "strength89",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "strength9",
+   "weapon_set": 0
+  },
+  {
+   "id": "templar_druid_notable2",
+   "weapon_set": 0
+  }
+ ],
+ "skills": [
+  {
+   "additional_text": "宝石 20 级，品质 20%，整套生效 20 级，品质 20%。",
+   "id": "Metadata/Items/Gem/SkillGemOverwhelmingPresence",
+   "support_skills": [
+    "Metadata/Items/Gem/SupportGemArbitersReach",
+    "Metadata/Items/Gems/SupportGemVitalityTwo"
+   ]
+  },
+  {
+   "additional_text": "宝石 20 级，腐化再加 1 级，品质 20%，整套生效 22 级，品质 25%。\n核对紧急时刻 22 级、25% 品质。保留腐化加一级和达拉的渴望。",
+   "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemIngenuityTwo",
+    "Metadata/Items/Gems/SupportGemClarityTwo",
+    "Metadata/Items/Gem/SupportGemHerDeclaration",
+    "Metadata/Items/Gem/SupportGemDiallasDesire"
+   ]
+  },
+  {
+   "additional_text": "宝石 20 级，品质 20%，整套生效 25 级，品质 20%。\n核对普通狼群整套达到 25 级。开场看狼图标。只按一份分担池，狼死、离队或不分担时归零。",
+   "id": "Metadata/Items/Gems/SkillGemWolfPack",
+   "support_skills": [
+    "Metadata/Items/Gem/SupportGemRomirasRequital",
+    "Metadata/Items/Gems/SupportGemMeatShieldTwo",
+    "Metadata/Items/Gems/SupportGemElementalArmy",
+    "Metadata/Items/Gems/SupportGemMinionMastery"
+   ]
+  }
+ ]
+}

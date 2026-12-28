@@ -1,0 +1,746 @@
+{
+ "ascendancy": "Huntress3",
+ "description": "国际服 PC · 1.0.1 Hotfix 5 · 99 级仪式师研究原型。\n沿用 B 的三孔高血影衣和时光掌控。女王冲锋把元素军械 II 换为生命偷取 III，影爆组不要改。\n只开武器组二，阿格纳与神圣之火。先解锁女王冲锋，照升华、手套、胸甲备注手动连线。疾跑绕圈。TAC31-S 走内圈铺电，跟不上再换 TAC31-F。\n未实测六人 200 亢奋或巅峰首领。",
+ "inventory_slots": [
+  {
+   "additional_text": "缺失生命回复按敌人的击中算。自击不触发项链。虫群命中活敌人才有偷取。实际涂油选时光掌控。\n<rgb(175, 96, 37)>{<b>{Defiance of Destiny\nJade Amulet}}\n\n<rgb(184, 218, 241)>{Allocates Temporal Mastery}\n<rgb(136, 136, 255)>{+13 to Dexterity}\n<rgb(136, 136, 255)>{12% increased maximum Life}\n<rgb(136, 136, 255)>{+13 to Strength}\n<rgb(136, 136, 255)>{39% increased Mana Regeneration Rate}\n<rgb(136, 136, 255)>{Recover 30% of Missing Life before being Hit by an Enemy}",
+   "inventory_id": "Amulet1",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "法师遗产是双钻石、铋和水银，核对重复遗产增效。\n<rgb(175, 96, 37)>{<b>{Mageblood\nUtility Belt}}\n\n<rgb(136, 136, 255)>{Has 2 Charm Slots}\n<rgb(136, 136, 255)>{20% of Flask Recovery applied Instantly}\n<rgb(136, 136, 255)>{All Mage's Legacies have 48% increased effect per duplicate Mage's Legacy you have}\n<rgb(136, 136, 255)>{Legacy of Diamond}\n<rgb(136, 136, 255)>{Legacy of Diamond}\n<rgb(136, 136, 255)>{Legacy of Bismuth}\n<rgb(136, 136, 255)>{Legacy of Quicksilver}",
+   "inventory_id": "Belt1",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "保持暗影幻象 20 级。对照胸甲上的孔和增强物。影爆有效半径 4.4 米。\n装备授予 暗影幻象，手动连 元素军械 II、元素集中、沃拉娜的围城、近战 II、瑞佛的凶猛\n增强  ·  提卡巴的灵核 / 佳华尼的灵核 / 完美身躯符文\n<rgb(175, 96, 37)>{<b>{Gloomform\nRunemastered Waxed Jacket}}\n\n<rgb(184, 218, 241)>{+90 to maximum Life}\n<rgb(184, 218, 241)>{5% increased maximum Life}\n<rgb(184, 218, 241)>{Hits against you have 50% reduced Critical Damage Bonus}\n<rgb(136, 136, 255)>{Grants Skill: Level 20 Shadow Illusion}\n<rgb(136, 136, 255)>{140% increased Evasion and Energy Shield}\n<rgb(136, 136, 255)>{+20 to Dexterity}\n<rgb(136, 136, 255)>{+19% to Fire Resistance}\n<rgb(136, 136, 255)>{20% reduced Light Radius}\n<rgb(136, 136, 255)>{Evasion Rating is doubled while Sprinting}\n<rgb(136, 136, 255)>{Enemies in your Presence are Blinded}",
+   "inventory_id": "BodyArmour1",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "增强  ·  完美身躯符文 / 完美身躯符文 / 完美身躯符文\n<rgb(255, 255, 119)>{<b>{Chimeric Spur\nTotemic Greaves}}\n\n<rgb(184, 218, 241)>{+432 to maximum Life}\n<rgb(162, 145, 96)>{12.4 Life Regeneration per second}\n<rgb(136, 136, 255)>{35% increased Movement Speed}\n<rgb(136, 136, 255)>{+186 to Armour}\n<rgb(136, 136, 255)>{+141 to maximum Life}\n<rgb(136, 136, 255)>{+31 to Strength}\n<rgb(184, 218, 241)>{60% increased effect of Socketed Augment Items}",
+   "inventory_id": "Boots1",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "<rgb(136, 136, 255)>{<b>{Bubbling Ultimate Life Flask of the Bountiful}}\n\n<rgb(136, 136, 255)>{28% of Recovery applied Instantly}\n<rgb(136, 136, 255)>{50% increased maximum Charges}",
+   "inventory_id": "Flask1",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "<rgb(175, 96, 37)>{<b>{Lavianga's Spirits\nGargantuan Mana Flask}}\n\n<rgb(136, 136, 255)>{This Flask cannot be Used but applies its Effect constantly}\n<rgb(136, 136, 255)>{71% reduced Amount Recovered}",
+   "inventory_id": "Flask1",
+   "slot_x": 1
+  },
+  {
+   "additional_text": "<rgb(175, 96, 37)>{<b>{Beira's Anguish\nDousing Charm}}\n\n<rgb(136, 136, 255)>{Used when you become Ignited}\n<rgb(136, 136, 255)>{24% Chance to gain a charge when you kill an enemy}\n<rgb(136, 136, 255)>{Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to 500% of your maximum Life}",
+   "inventory_id": "Flask1",
+   "slot_x": 2
+  },
+  {
+   "additional_text": "海妖之鳞从 18 级升到 21 级。先试虫群命中的自伤能否归零。其他大击中不能照算。\n装备授予 海妖之鳞，手动连 物理专精、乌崔德的预兆\n增强  ·  塔卡提的灵核 / 完美身躯符文\n<rgb(175, 96, 37)>{<b>{Nightscale\nRunemastered Pauascale Gloves}}\n\n<rgb(184, 218, 241)>{+90 to maximum Life}\n<rgb(184, 218, 241)>{+13% to Chaos Resistance}\n<rgb(136, 136, 255)>{Grants Skill: Level 18 Siren's Scales}\n<rgb(136, 136, 255)>{67% increased Energy Shield}\n<rgb(136, 136, 255)>{40% increased Critical Hit Chance}\n<rgb(136, 136, 255)>{+17 to Intelligence}\n<rgb(136, 136, 255)>{+28% to Cold Resistance}\n<rgb(136, 136, 255)>{100% increased Mana Regeneration Rate if you've dealt a Critical Hit Recently}",
+   "inventory_id": "Gloves1",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "必须写着装备没有属性需求。只免头盔自己不行。保留 25 精魂，16 混抗，27% 暴击率。\n双腐实物。核对词条和孔数。\n增强  ·  奎波拉特尔的波流灵核 / 雕琢祸心\n<rgb(175, 96, 37)>{<b>{The Vertex\nTribal Mask}}\n\n<rgb(184, 218, 241)>{+25 to Spirit}\n<rgb(184, 218, 241)>{8% increased Skill Effect Duration}\n<rgb(184, 218, 241)>{8% increased Cooldown Recovery Rate}\n<rgb(184, 218, 241)>{Gain Guard equal to 10% of maximum Life for 4 seconds on taking Savage Hit}\n<rgb(136, 136, 255)>{Has no Attribute Requirements}\n<rgb(136, 136, 255)>{115% increased Evasion and Energy Shield}\n<rgb(136, 136, 255)>{27% increased Critical Hit Chance}\n<rgb(136, 136, 255)>{+16% to Chaos Resistance}\n<rgb(136, 136, 255)>{Equipment has no Attribute Requirements}",
+   "inventory_id": "Helm1",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "第二组副手。神圣之火要让敌人按最低元素抗性承伤。主角与目标距离不超过 4.5 米。\n双腐实物。核对词条和孔数。\n增强  ·  狡兔雕像 / 解放符文\n<rgb(175, 96, 37)>{<b>{Sacred Flame\nShrine Sceptre}}\n\n<rgb(184, 218, 241)>{Allies in your Presence have 8% increased Cast Speed}\n<rgb(184, 218, 241)>{15% increased Spirit}\n<rgb(184, 218, 241)>{+1 Charm Slot}\n<rgb(136, 136, 255)>{Grants Skill: Level 19 Purity of Fire}\n<rgb(136, 136, 255)>{50% reduced Spirit}\n<rgb(136, 136, 255)>{Gain 60% of Damage as Extra Fire Damage}\n<rgb(136, 136, 255)>{Allies in your Presence Regenerate 2.1% of their Maximum Life per second}\n<rgb(136, 136, 255)>{Allies in your Presence Gain 23% of Damage as Extra Fire Damage}\n<rgb(136, 136, 255)>{Enemies in your Presence Resist Elemental Damage based on their Lowest Resistance}",
+   "inventory_id": "Offhand2",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "<rgb(255, 255, 119)>{<b>{Behemoth Spiral\nTopaz Ring}}\n\n<rgb(136, 136, 255)>{+27% to Lightning Resistance}\n<rgb(162, 145, 96)>{+16% to Chaos Resistance}\n<rgb(136, 136, 255)>{Adds 26 to 40 Cold damage to Attacks}\n<rgb(136, 136, 255)>{44% increased Cold Damage}\n<rgb(136, 136, 255)>{+135 to maximum Life}\n<rgb(184, 218, 241)>{8% increased Attack Speed}\n<rgb(136, 136, 255)>{12% increased Cooldown Recovery Rate}",
+   "inventory_id": "Ring1",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "<rgb(255, 255, 119)>{<b>{Foe Spiral\nSapphire Ring}}\n\n<rgb(136, 136, 255)>{+32% to Cold Resistance}\n<rgb(136, 136, 255)>{Adds 16 to 26 Cold damage to Attacks}\n<rgb(136, 136, 255)>{48% increased Cold Damage}\n<rgb(136, 136, 255)>{+112 to maximum Life}\n<rgb(136, 136, 255)>{+14% to all Elemental Resistances}\n<rgb(136, 136, 255)>{+37% to Lightning Resistance}\n<rgb(136, 136, 255)>{12% increased Cooldown Recovery Rate}",
+   "inventory_id": "Ring2",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "第三戒环要在升华中解锁。不要只装两枚戒指。\n<rgb(255, 255, 119)>{<b>{Demon Whorl\nVitalic Ring}}\n\n<rgb(136, 136, 255)>{8% increased maximum Life}\n<rgb(136, 136, 255)>{+187 to maximum Life}\n<rgb(136, 136, 255)>{14% increased Critical Spell Damage Bonus}\n<rgb(136, 136, 255)>{19% increased Cast Speed}\n<rgb(136, 136, 255)>{+22% to Chaos Resistance}\n<rgb(136, 136, 255)>{39% increased effect of Arcane Surge on you}\n<rgb(162, 145, 96)>{20% to Maximum Quality}",
+   "inventory_id": "Ring3",
+   "slot_x": 0
+  },
+  {
+   "additional_text": "装第二组主手。保持巨人之血和这把阿格纳。以每级 4 到 7 冰伤、7.74 基础暴击加成核对。\n增强  ·  萨奇沃的苍空符文 / 奇塔夸雷特的灵核\n<rgb(175, 96, 37)>{<b>{Agnar\nRunemastered Vampiric Longsword}}\n\n<rgb(184, 218, 241)>{20% reduced Attribute Requirements}\n<rgb(184, 218, 241)>{Gain 5% of Damage as Extra Damage of all Elements}\n<rgb(184, 218, 241)>{40% increased Elemental Damage with Attacks}\n<rgb(136, 136, 255)>{Leeches 10.49% of Physical Damage as Life}\n<rgb(136, 136, 255)>{Grants Skill: Level 18 Fangs of Agnar}\n<rgb(136, 136, 255)>{Hits with this Weapon have 4 to 7 Added Cold Damage per Player Level}\n<rgb(136, 136, 255)>{+7.74% to Critical Hit Chance}\n<rgb(136, 136, 255)>{+14% to Critical Damage Bonus}\n<rgb(136, 136, 255)>{Hits with this Weapon Penetrate 50% Cold Resistance against Frozen Enemies}\n<rgb(136, 136, 255)>{76% increased Immobilisation Buildup}\n<rgb(136, 136, 255)>{Life Leech recovers based on your Cold damage as well as Physical damage}",
+   "inventory_id": "Weapon2",
+   "slot_x": 0
+  }
+ ],
+ "name": "RUSH31-K · 仪式师 · 高血偷取",
+ "passives": [
+  {
+   "id": "AscendancyHuntress3Notable1_",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyHuntress3Notable2",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyHuntress3Notable7",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "换宝石只动这里。影衣的元素军械 II 与元素集中都保留。\n先完成女王仪式解锁。未获得女王冲锋时不要买整套。虫群同一轮只算一次自击。\n天赋授予 女王冲锋，手动连 冷却回复 II、范围扩大 II、生命偷取 III、元素集中、终结 II",
+   "id": "AscendancyHuntress3Notable8",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyHuntress3Small1_1",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyHuntress3Small2",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyHuntress3Small7",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyHuntress3Small8",
+   "weapon_set": 0
+  },
+  {
+   "id": "AscendancyHuntress3Start",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "手动选择 Kaom's Lesson  ·  30% increased Armour, Evasion and Energy Shield",
+   "id": "QuestFlagRewardPassiveAct4Totem",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveCroneDropUsed",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveGemcrustSkullUsed",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "手动选择 Goddess of Justice  ·  30% increased Life Recovery from Flasks",
+   "id": "QuestFlagRewardPassiveJusticeScaleActive",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveKinarhaShrineActivated",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveManorGargoyleUsed",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "手动选择 Kabala Clan Relic  ·  +1 Charm Slot / 30% increased Charm Charges gained",
+   "id": "QuestFlagRewardPassiveMedallion",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveNavaliCorpseActivated",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "手动选择 Venom Draught of Stone  ·  25% increased Stun Threshold",
+   "id": "QuestFlagRewardPassiveSnakeLadyPotion_",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveSoulCoreConsumableUsed",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveSpiritDraught1Used",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveSpiritDraught2Used",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "手动选择 Lightning Tattoo of Tawhoa  ·  +5% to Lightning Resistance",
+   "id": "QuestFlagRewardPassiveTattoo1_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "手动选择 Intelligence Tattoo of Tasalio  ·  +5 to Intelligence",
+   "id": "QuestFlagRewardPassiveTattoo2",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "手动选择 Strength Tattoo of Ngamahu  ·  +5 to Strength",
+   "id": "QuestFlagRewardPassiveTattoo3",
+   "weapon_set": 0
+  },
+  {
+   "id": "QuestFlagRewardPassiveWaterWheelVial-TitansHeadUsed",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks11",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks12",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks15",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks18",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks19",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks20",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks21",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks22",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks28",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks29",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks30",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks7",
+   "weapon_set": 0
+  },
+  {
+   "id": "area_attacks8",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion13",
+   "weapon_set": 0
+  },
+  {
+   "id": "armour_and_evasion4",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes17_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes18",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(134, 189, 163)>{敏捷 · Dexterity}",
+   "id": "attributes32",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes48",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes51",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes6",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(134, 189, 163)>{敏捷 · Dexterity}",
+   "id": "attributes67",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes7",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "attributes71",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes81",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "attributes85",
+   "weapon_set": 0
+  },
+  {
+   "id": "cooldowns1",
+   "weapon_set": 0
+  },
+  {
+   "id": "cooldowns2",
+   "weapon_set": 0
+  },
+  {
+   "id": "cooldowns20",
+   "weapon_set": 0
+  },
+  {
+   "id": "criticals61",
+   "weapon_set": 0
+  },
+  {
+   "id": "criticals62",
+   "weapon_set": 0
+  },
+  {
+   "id": "criticals65",
+   "weapon_set": 0
+  },
+  {
+   "id": "criticals66",
+   "weapon_set": 0
+  },
+  {
+   "id": "criticals68",
+   "weapon_set": 0
+  },
+  {
+   "id": "criticals71",
+   "weapon_set": 0
+  },
+  {
+   "id": "criticals72",
+   "weapon_set": 0
+  },
+  {
+   "id": "criticals74",
+   "weapon_set": 0
+  },
+  {
+   "id": "criticals81_",
+   "weapon_set": 0
+  },
+  {
+   "id": "criticals82",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "dexterity23_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(134, 189, 163)>{敏捷 · Dexterity}",
+   "id": "dexterity30_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "dexterity31",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "dexterity33",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "dexterity66",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(134, 189, 163)>{敏捷 · Dexterity}",
+   "id": "dexterity69",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "dexterity70",
+   "weapon_set": 0
+  },
+  {
+   "id": "duelist104",
+   "weapon_set": 0
+  },
+  {
+   "id": "duelist105",
+   "weapon_set": 0
+  },
+  {
+   "id": "duelist106_",
+   "weapon_set": 0
+  },
+  {
+   "id": "duelist110",
+   "weapon_set": 0
+  },
+  {
+   "id": "duelist52",
+   "weapon_set": 0
+  },
+  {
+   "id": "duelist74",
+   "weapon_set": 0
+  },
+  {
+   "id": "duelist76",
+   "weapon_set": 0
+  },
+  {
+   "id": "duelist77",
+   "weapon_set": 0
+  },
+  {
+   "id": "duelist93",
+   "weapon_set": 0
+  },
+  {
+   "id": "duelist_mercenary_notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion11",
+   "weapon_set": 0
+  },
+  {
+   "id": "evasion12",
+   "weapon_set": 0
+  },
+  {
+   "id": "fire55",
+   "weapon_set": 0
+  },
+  {
+   "id": "fire56",
+   "weapon_set": 0
+  },
+  {
+   "id": "fire57",
+   "weapon_set": 0
+  },
+  {
+   "id": "glory13",
+   "weapon_set": 0
+  },
+  {
+   "id": "glory9",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "宝钻  ·  58953\n<rgb(175, 96, 37)>{<b>{Heart of the Well\nDiamond}}\n\n<rgb(136, 136, 255)>{Gain 18% of Damage as Extra Fire Damage}\n<rgb(136, 136, 255)>{Gain 15% of Damage as Extra Lightning Damage}\n<rgb(136, 136, 255)>{7% increased Critical Hit Chance for Spells}\n<rgb(136, 136, 255)>{10% increased Critical Damage Bonus}",
+   "id": "jewel_slot1992",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "宝钻  ·  19598\n<rgb(255, 255, 119)>{<b>{Cataclysm Splinter\nEmerald}}\n\n<rgb(136, 136, 255)>{18% increased Elemental Ailment Threshold}\n<rgb(136, 136, 255)>{10% increased Elemental Damage}\n<rgb(136, 136, 255)>{15% increased Damage with Hits against Rare and Unique Enemies}\n<rgb(136, 136, 255)>{5% increased Cooldown Recovery Rate}",
+   "id": "jewel_slot1993_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "宝钻  ·  24912  ·  低阶 Vitae、中阶 Hunger、高阶 Menace。核对下方三条亲和。\n<rgb(175, 96, 37)>{<b>{Pale Sovereign's Demand\nDiamond}}\n\n<rgb(136, 136, 255)>{Grants Lesser Vitae Affinity}\n<rgb(136, 136, 255)>{Grants Moderate Hunger Affinity}\n<rgb(136, 136, 255)>{Grants Greater Menace Affinity}",
+   "id": "jewel_slot1995",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_leech16",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_leech25",
+   "weapon_set": 0
+  },
+  {
+   "id": "life_leech28_",
+   "weapon_set": 0
+  },
+  {
+   "id": "movement_speed1",
+   "weapon_set": 0
+  },
+  {
+   "id": "movement_speed3",
+   "weapon_set": 0
+  },
+  {
+   "id": "passive_keystone_giants_blood",
+   "weapon_set": 0
+  },
+  {
+   "id": "passive_keystone_iron_reflexes_",
+   "weapon_set": 0
+  },
+  {
+   "id": "rage42",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranger596",
+   "weapon_set": 0
+  },
+  {
+   "id": "ranger_huntress_notable1",
+   "weapon_set": 0
+  },
+  {
+   "id": "slam_area1",
+   "weapon_set": 0
+  },
+  {
+   "id": "slam_area4",
+   "weapon_set": 0
+  },
+  {
+   "id": "slam_area5",
+   "weapon_set": 0
+  },
+  {
+   "id": "slow_attacks10",
+   "weapon_set": 0
+  },
+  {
+   "id": "slow_attacks2_",
+   "weapon_set": 0
+  },
+  {
+   "id": "slow_attacks3",
+   "weapon_set": 0
+  },
+  {
+   "id": "slow_attacks5",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(134, 189, 163)>{敏捷 · Dexterity}",
+   "id": "strength15",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength2",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength21",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength22",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength32",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength35",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength36",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength37",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength38",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength39_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength40_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength41",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength42",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "strength45_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength50",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength59_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength61_",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength67",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(134, 189, 163)>{敏捷 · Dexterity}",
+   "id": "strength68",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(162, 207, 251)>{智慧 · Intelligence}",
+   "id": "strength69",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength70",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength71",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength83",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength84",
+   "weapon_set": 0
+  },
+  {
+   "additional_text": "<rgb(200, 103, 110)>{力量 · Strength}",
+   "id": "strength85",
+   "weapon_set": 0
+  },
+  {
+   "id": "stun_threshold25",
+   "weapon_set": 0
+  },
+  {
+   "id": "stun_threshold27",
+   "weapon_set": 0
+  },
+  {
+   "id": "stun_threshold31",
+   "weapon_set": 0
+  },
+  {
+   "id": "totems47_",
+   "weapon_set": 0
+  },
+  {
+   "id": "totems8",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed1",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed17",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed2",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed20",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed3",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed4",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed5_",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed6",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed7",
+   "weapon_set": 0
+  },
+  {
+   "id": "two_handed8",
+   "weapon_set": 0
+  }
+ ],
+ "skills": [
+  {
+   "additional_text": "宝石 20 级，腐化再加 1 级，品质 20%，整套生效 22 级，品质 25%。\n核对紧急时刻 22 级、25% 品质。保留腐化加一级和达拉的渴望。",
+   "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemClarityTwo",
+    "Metadata/Items/Gems/SupportGemVitalityTwo",
+    "Metadata/Items/Gem/SupportGemDiallasDesire",
+    "Metadata/Items/Gems/SupportGemIngenuityTwo",
+    "Metadata/Items/Gems/SupportGemCannibalismTwo"
+   ]
+  },
+  {
+   "additional_text": "宝石 20 级，品质 20%，整套生效 20 级，品质 20%。\n只统计对同一目标持续在场。换目标重新计。",
+   "id": "Metadata/Items/Gem/SkillGemAttrition",
+   "support_skills": [
+    "Metadata/Items/Gems/SupportGemPrecisionTwo",
+    "Metadata/Items/Gem/SupportGemArbitersReach"
+   ]
+  }
+ ]
+}

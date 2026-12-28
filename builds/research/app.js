@@ -2734,6 +2734,13 @@ function setup(data) {
       '<div class="barline topback">' +
       (inLibrary(p) ? link('#home', '← 返回 BD 库') : link('#research', '← 返回 BD 研发')) +
       '<div class="flow">' +
+      (p.id === 'RUSH31'
+        ? link(
+            'research/rush31/' + (/^RUSH31-[KLM]$/.test(uid) ? '?build=' + uid.slice(-1) : ''),
+            '打开交互试打台',
+            'btn primary',
+          )
+        : '') +
       (usermade ? '<button id="updateNote">编辑补记</button>' : '') +
       star(p) +
       '</div></div><div id="noteMaker"></div><div id="watchMessage" class="wNotice" role="status"></div>' +
